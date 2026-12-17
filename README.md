@@ -30,3 +30,18 @@ It writes `AncientGreece/intro.html` in the site's style. Edit the Markdown and
 run it again; don't edit the generated HTML. It needs `pandoc`. (The site has a
 `.nojekyll` file, so GitHub Pages serves the files as they are and doesn't try to
 render the Markdown itself.)
+
+To make a slide show of a book's episodes, write `SECTION/NAME-outline.md` and
+run `bin/outline`, e.g.
+
+    bin/outline AncientGreece/iliad-outline.md
+
+Each `## Headline` in the Markdown becomes a page, `iliad-01.html`,
+`iliad-02.html`, ..., with that episode's picture as its background and
+Previous / Next links (or the arrow keys) to move between them; the script also
+writes a contents page, `iliad-outline.html`. Under each headline, the lines
+`label:`, `image:` (a file in `images/`), `position:` (its CSS
+`background-position`, optional) and `credit:` (HTML for the footer) describe
+the episode; write your notes below them, replacing the `<!-- ... -->`
+placeholder, and run the script again. The comment at the top of `bin/outline`
+gives the details.

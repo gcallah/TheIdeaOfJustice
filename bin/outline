@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""outline: turn a book's episode outline into a slide show of pages.
+
+Usage: bin/outline SECTION/NAME-outline.md
+
+    bin/outline AncientGreece/iliad-outline.md
+
+This writes SECTION/NAME-outline.html, a contents page, and one page per
+episode, SECTION/NAME-01.html, NAME-02.html, ..., each with the episode's
+picture as its background and "Previous" / "Next" links at the bottom (the
+left and right arrow keys follow them too). The first episode's "Previous"
+and the last one's "Next" lead back to the contents page.
+
+The Markdown looks like this:
+
+    # The Iliad
+    book: iliad.html
+
+    ## Achilles Retreats to His Tent
+    label: Book 1
+    image: iliad-01.jpg
+    position: center 30%
+    credit: Giovanni Battista Tiepolo, <i>The Rage of Achilles</i>, ...
+
+    Your notes on the episode, in ordinary Markdown.
+
+- "# Title" names the book. "book:" is the book's existing page in the same
+  folder; the contents page borrows its background and stylesheet link and
+  links back to it.
+- Each "## Headline" starts an episode. The "key: value" lines right under it
+  give its label (shown small above the headline), its background image (a
+  file in images/), the image's CSS background-position (optional; default
+  "center"), and the image's credit (HTML, shown in the footer).
+- Everything after those lines, up to the next "##", is the episode's text.
+  An HTML comment (<!-- ... -->) there doesn't show on the page, so it makes
+  a good placeholder.
+
+Edit the Markdown, not the HTML: running this again overwrites the pages.
+Requires pandoc.
+"""
+
+import html
+import os
+import re
+import subprocess
+import sys
+
+HOME_LINK = '<a href="https://gcallah.github.io/">Gene Callahan&rsquo;s home page</a>'
+
+KEYS = """    <script>
+    document.addEventListener("keydown", function (e) {
+        if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        var rel = {ArrowLeft: "prev", ArrowRight: "next"}[e.key];
+        var a = rel && document.querySelector('nav.slides a[rel="' + rel + '"]');
+        if (a) location.href = a.href;
+    });
+    </script>
+"""
+
+
+def esc(text):
+    return html.escape(text, quote=False)
+
+
+def die(msg):
+    sys.stderr.write("outline: " + msg + "\n")
+    sys.exit(1)
+
+
+def markdown(text):
+    if not text.strip():
+        return ""
+    out = subprocess.run(["pandoc", "--from", "markdown", "--to", "html5"],
+                         input=text, capture_output=True, text=True, check=True)
+    return "".join("        " + line + "\n" if line else "\n"
+                   for line in out.stdout.rstrip("\n").split("\n"))
+
+
+def parse(path):
+    with open(path, encoding="utf-8") as f:
+        lines = f.read().split("\n")
+    if not lines or not lines[0].startswith("# "):
+        die(path + ' must start with a "# Title" line')
+    title = lines[0][2:].strip()
+    meta = {}
+    episodes = []
+    current = None
+    in_meta = True
+    for n, line in enumerate(lines[1:], start=2):
+        if line.startswith("## "):
+            current = {"headline": line[3:].strip(), "body": [], "line": n}
+            episodes.append(current)
+            in_meta = True
+            continue
+        m = re.match(r"^([a-z]+):\s*(.*)$", line)
+        if in_meta and m:
+            (meta if current is None else current)[m.group(1)] = m.group(2).strip()
+            continue
+        if line.strip():
+            in_meta = False
+        if current is not None:
+            current["body"].append(line)
+        elif line.strip():
+            die("%s:%d: text before the first ## episode" % (path, n))
+    if "book" not in meta:
+        die(path + ': missing "book: PAGE.html" under the title')
+    if not episodes:
+        die(path + ": no ## episodes")
+    for ep in episodes:
+        for key in ("image", "credit"):
+            if key not in ep:
+                die('%s:%d: episode "%s" has no "%s:" line'
+                    % (path, ep["line"], ep["headline"], key))
+    return title, meta, episodes
+
+
+def nav_link(href, rel, text):
+    return '<a href="%s" rel="%s">%s</a>' % (href, rel, text)
+
+
+def main():
+    if len(sys.argv) != 2 or not sys.argv[1].endswith("-outline.md") or "/" not in sys.argv[1]:
+        sys.stderr.write("usage: bin/outline SECTION/NAME-outline.md\n")
+        sys.exit(2)
+    os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+    src = sys.argv[1]
+    if not os.path.isfile(src):
+        die("no such file: " + src)
+    folder = os.path.dirname(src)
+    name = os.path.basename(src)[:-len("-outline.md")]
+    title, meta, episodes = parse(src)
+
+    book_page = os.path.join(folder, meta["book"])
+    if not os.path.isfile(book_page):
+        die(book_page + " not found")
+    with open(book_page, encoding="utf-8") as f:
+        book_html = f.read()
+    css = re.search(r'<link rel="stylesheet" href="[^"]*">', book_html).group(0)
+    body_class = re.search(r'<body class="([^"]*)"', book_html).group(1)
+    book_footer = re.search(r"    <footer>.*?</footer>", book_html, re.S).group(0)
+    book_title = re.search(r"<h1>(.*?)</h1>", book_html).group(1)
+
+    contents = name + "-outline.html"
+    pages = ["%s-%02d.html" % (name, i + 1) for i in range(len(episodes))]
+    esc_title = esc(title)
+
+    def head(page_title):
+        return ('<!DOCTYPE html>\n<html lang="en">\n<head>\n'
+                '    <meta charset="utf-8">\n'
+                '    <meta name="viewport" content="width=device-width, initial-scale=1">\n'
+                "    <title>%s | The Idea of Justice</title>\n"
+                "    %s\n" % (page_title, css))
+
+    # The contents page.
+    items = []
+    for ep, page in zip(episodes, pages):
+        label = ep.get("label")
+        label = '<span class="label">%s</span> ' % esc(label) if label else ""
+        items.append('            <li>%s<a href="%s">%s</a></li>'
+                     % (label, page, esc(ep["headline"])))
+    with open(os.path.join(folder, contents), "w", encoding="utf-8") as f:
+        f.write(head(esc_title + ": Outline") +
+                '</head>\n<body class="%s">\n    <main>\n' % body_class +
+                "        <h1>%s</h1>\n" % esc_title +
+                '        <ol class="outline">\n' + "\n".join(items) + "\n        </ol>\n" +
+                '        <nav class="back"><a href="%s">&larr; %s</a></nav>\n' % (meta["book"], book_title) +
+                "    </main>\n" + book_footer + "\n</body>\n</html>\n")
+    print("wrote " + os.path.join(folder, contents))
+
+    # One page per episode.
+    for i, (ep, page) in enumerate(zip(episodes, pages)):
+        image = ep["image"]
+        if not os.path.isfile(os.path.join("images", image)):
+            die('episode "%s": images/%s not found' % (ep["headline"], image))
+        style = "background-image: url('../images/%s'); background-position: %s;" % (
+            image, ep.get("position", "center"))
+        headline = esc(ep["headline"])
+        if i > 0:
+            prev = nav_link(pages[i - 1], "prev",
+                            "&larr; " + esc(episodes[i - 1]["headline"]))
+        else:
+            prev = nav_link(contents, "prev", "&larr; Contents")
+        if i + 1 < len(episodes):
+            nxt = nav_link(pages[i + 1], "next",
+                           esc(episodes[i + 1]["headline"]) + " &rarr;")
+        else:
+            nxt = nav_link(contents, "next", "Contents &rarr;")
+        label = ep.get("label")
+        kicker = '        <p class="label">%s &middot; %s</p>\n' % (
+            esc_title, esc(label)) if label else ""
+        with open(os.path.join(folder, page), "w", encoding="utf-8") as f:
+            f.write(head(headline + " | " + esc_title) + KEYS +
+                    '</head>\n<body class="episode" style="%s">\n    <main>\n' % style +
+                    kicker +
+                    "        <h1>%s</h1>\n" % headline +
+                    markdown("\n".join(ep["body"])) +
+                    '        <nav class="slides">\n'
+                    '            <span class="prev">%s</span>\n'
+                    '            <span class="contents"><a href="%s">%d / %d</a></span>\n'
+                    '            <span class="next">%s</span>\n'
+                    "        </nav>\n" % (prev, contents, i + 1, len(episodes), nxt) +
+                    "    </main>\n    <footer>\n"
+                    "        Background: %s\n        <br>%s\n    </footer>\n"
+                    "</body>\n</html>\n" % (ep["credit"], HOME_LINK))
+    print("wrote %d episode pages, %s through %s"
+          % (len(pages), os.path.join(folder, pages[0]), pages[-1]))
+
+
+if __name__ == "__main__":
+    main()

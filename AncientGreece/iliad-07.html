@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hector and Ajax Duel | The Iliad | The Idea of Justice</title>
+    <link rel="stylesheet" href="../style.css?v=1d717090">
+    <script>
+    document.addEventListener("keydown", function (e) {
+        if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+        var rel = {ArrowLeft: "prev", ArrowRight: "next"}[e.key];
+        var a = rel && document.querySelector('nav.slides a[rel="' + rel + '"]');
+        if (a) location.href = a.href;
+    });
+    </script>
+</head>
+<body class="episode" style="background-image: url('../images/iliad-07.jpg'); background-position: center 40%;">
+    <main>
+        <p class="label">The Iliad &middot; Book 7</p>
+        <h1>Hector and Ajax Duel</h1>
+        <!-- Your notes on Book 7 go here. -->
+        <nav class="slides">
+            <span class="prev"><a href="iliad-06.html" rel="prev">&larr; Hector Bids Farewell to Andromache</a></span>
+            <span class="contents"><a href="iliad-outline.html">7 / 24</a></span>
+            <span class="next"><a href="iliad-08.html" rel="next">Zeus Turns the Tide Against the Greeks &rarr;</a></span>
+        </nav>
+    </main>
+    <footer>
+        Background: After John Flaxman, <i>Hector and Ajax Separated by the Heralds</i>, colour plate in Alfred J. Church's retelling of the Iliad, 1895. <a href="https://commons.wikimedia.org/wiki/File:Hector_and_Ajax_separated_by_the_Heralds.jpg">Public domain, via Wikimedia Commons</a>.
+        <br><a href="https://gcallah.github.io/">Gene Callahan&rsquo;s home page</a>
+    </footer>
+</body>
+</html>

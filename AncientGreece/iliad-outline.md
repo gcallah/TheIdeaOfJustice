@@ -1,0 +1,194 @@
+# The Iliad
+book: iliad.html
+
+## Achilles Retreats to His Tent
+label: Book 1
+image: iliad-01.jpg
+position: center 40%
+credit: Peter Paul Rubens, <i>The Wrath of Achilles</i>, c. 1630–35. <a href="https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Wrath_of_Achilles_-_Google_Art_Project.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 1 go here. -->
+
+## Agamemnon Tests the Army
+label: Book 2
+image: iliad-02.jpg
+position: center 45%
+credit: John Flaxman (engraved by Tommaso Piroli), <i>Jupiter Sends the Pernicious Dream to Agamemnon</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(3)_Flaxman_Ilias_1793,_gestochen_1795,_183_x_252_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 2 go here. -->
+
+## Paris and Menelaus Duel for Helen
+label: Book 3
+image: iliad-03.jpg
+position: center 35%
+credit: Johann Heinrich Tischbein the Elder, <i>Venus Rescues Paris from His Duel with Menelaus</i>, 1757. <a href="https://commons.wikimedia.org/wiki/File:Venus_rettet_Paris_im_Zweikampf_mit_Menelaos_-_Tischbein_(Gem%C3%A4ldegalerie_Alte_Meister,_Kassel).jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 3 go here. -->
+
+## The Truce Is Broken
+label: Book 4
+image: iliad-04.jpg
+position: center 30%
+credit: John Flaxman (engraved by Tommaso Piroli), <i>The Council of the Gods</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(6)_Flaxman_Ilias_1793,_gestochen_1795,_186_x_358_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 4 go here. -->
+
+## Diomedes Wounds the Gods
+label: Book 5
+image: iliad-05.jpg
+position: center
+credit: Jacques-Louis David, <i>The Combat of Diomedes</i>, 1776. <a href="https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Combat_of_Diomedes,1776_-_Google_Art_Project.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 5 go here. -->
+
+## Hector Bids Farewell to Andromache
+label: Book 6
+image: iliad-06.jpg
+position: 45% center
+credit: Jean Restout, <i>The Farewell of Hector and Andromache</i>, 1727. <a href="https://commons.wikimedia.org/wiki/File:Restout_-_Les_adieux_d%E2%80%99Andromaque_et_d%E2%80%99Hector.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 6 go here. -->
+
+## Hector and Ajax Duel
+label: Book 7
+image: iliad-07.jpg
+position: center 40%
+credit: After John Flaxman, <i>Hector and Ajax Separated by the Heralds</i>, colour plate in Alfred J. Church's retelling of the Iliad, 1895. <a href="https://commons.wikimedia.org/wiki/File:Hector_and_Ajax_separated_by_the_Heralds.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 7 go here. -->
+
+## Zeus Turns the Tide Against the Greeks
+label: Book 8
+image: iliad-08.jpg
+position: center
+credit: After John Flaxman, <i>Hera and Athena Going to Assist the Greeks</i>, colour plate in Alfred J. Church's retelling of the Iliad, 1895. <a href="https://commons.wikimedia.org/wiki/File:Her%C3%A9_and_Athen%C3%A9_going_to_assist_the_Greeks.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 8 go here. -->
+
+## The Embassy to Achilles
+label: Book 9
+image: iliad-09.jpg
+position: center
+credit: Jean-Auguste-Dominique Ingres, <i>Achilles Receiving the Envoys of Agamemnon</i>, 1801. <a href="https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_Achilles_Receiving_the_Ambassadors_of_Agamemnon,_1801.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 9 go here. -->
+
+## Odysseus and Diomedes Raid by Night
+label: Book 10
+image: iliad-10.jpg
+position: center
+credit: Darius Painter, <i>Odysseus and Diomedes Stealing the Horses of Rhesus</i>, red-figure volute krater, 340s BC, Antikensammlung Berlin. <a href="https://commons.wikimedia.org/wiki/File:Rhesos_krater_Antikensammlung_Berlin_1984.39.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 10 go here. -->
+
+## The Greek Champions Are Wounded
+label: Book 11
+image: iliad-11.jpg
+position: center 40%
+credit: John Flaxman (engraved by Tommaso Piroli), <i>Discord Sent by Jove to the Greek Ships</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(16)_Flaxman_Ilias_1795,_Zeichnung_1793,_183_x_244_mm_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 11 go here. -->
+
+## Hector Storms the Wall
+label: Book 12
+image: iliad-12.jpg
+position: center
+credit: John Flaxman (engraved by Tommaso Piroli), <i>Polydamas Advising Hector at the Trench</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(17)_Flaxman_Ilias_1795,_Zeichnung_1793,_187_x_363_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 12 go here. -->
+
+## Poseidon Rallies the Greeks
+label: Book 13
+image: iliad-13.jpg
+position: center 40%
+credit: John Flaxman (engraved by Tommaso Piroli), <i>Neptune in His Chariot</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(18)_Flaxman_Ilias_1795,_Zeichnung_1793,_189_x_341_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 13 go here. -->
+
+## Hera Beguiles Zeus
+label: Book 14
+image: iliad-14.jpg
+position: center 35%
+credit: Andries Cornelis Lens, <i>Zeus and Hera on Mount Ida</i>, 1775. <a href="https://commons.wikimedia.org/wiki/File:Andries_Cornelius_Lens_-_Zeus_wird_von_Hera_auf_dem_Berg_Ida_eingeschl%C3%A4fert_-_GG_1367_-_Kunsthistorisches_Museum.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 14 go here. -->
+
+## The Trojans Reach the Ships
+label: Book 15
+image: iliad-15.jpg
+position: center
+credit: John Flaxman (engraved by Tommaso Piroli), <i>Ajax Defending the Greek Ships</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(20)_Flaxman_Ilias_1795,_Zeichnung_1793,_194_x_338_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 15 go here. -->
+
+## Patroclus Fights and Dies
+label: Book 16
+image: iliad-16.jpg
+position: center 45%
+credit: Euphronios (painter) and Euxitheos (potter), <i>Sleep and Death Carry the Body of Sarpedon</i>, Attic red-figure calyx krater, c. 515 BC. <a href="https://commons.wikimedia.org/wiki/File:Euphronios_krater_side_A_MET_L.2006.10.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 16 go here. -->
+
+## The Battle over Patroclus's Body
+label: Book 17
+image: iliad-17.jpg
+position: center
+credit: Diana Mantuana after Giulio Romano, <i>Menelaus Holding the Body of Patroclus</i>, 16th century. <a href="https://commons.wikimedia.org/wiki/File:Menelaus_Holding_the_Body_of_Patroclus.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 17 go here. -->
+
+## Hephaestus Forges a Shield for Achilles
+label: Book 18
+image: iliad-18.jpg
+position: center 40%
+credit: Antonio Balestra, <i>Vulcan Giving Thetis Armour for Achilles</i>, c. 1710–20. <a href="https://commons.wikimedia.org/wiki/File:Antonio_Balestra_(1666-1740)_-_Vulcan_Giving_Thetis_Armour_for_Achilles_-_RCIN_404980_-_Royal_Collection.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 18 go here. -->
+
+## Achilles and Agamemnon Reconcile
+label: Book 19
+image: iliad-19.jpg
+position: center
+credit: Near the Tyrrhenian Group, <i>Thetis Gives Achilles His New Armor</i>, Attic black-figure hydria, c. 575–550 BC, Louvre. <a href="https://commons.wikimedia.org/wiki/File:Hydria_Achilles_weapons_Louvre_E869.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 19 go here. -->
+
+## Achilles Returns to Battle
+label: Book 20
+image: iliad-20.jpg
+position: center
+credit: John Flaxman (engraved by Tommaso Piroli), <i>The Gods Descend to Battle</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(28)_Flaxman_Ilias_1793,_gestochen_1795,_192_x_343_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 20 go here. -->
+
+## Achilles Fights the River
+label: Book 21
+image: iliad-21.jpg
+position: center 40%
+credit: Auguste Couder, <i>Achilles Fighting the Rivers Xanthus and Simois</i>, 1819, Louvre. <a href="https://commons.wikimedia.org/wiki/File:Achilles_Xanthos_Simoeis_Couder_decoration_Louvre_INV3379.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 21 go here. -->
+
+## Achilles Kills Hector
+label: Book 22
+image: achilles-hector.jpg
+position: center 40%
+credit: Peter Paul Rubens, <i>Achilles Defeating Hector</i>, c. 1630. <a href="https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Achille_vainqueur_d%27Hector_01.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 22 go here. -->
+
+## The Funeral Games for Patroclus
+label: Book 23
+image: iliad-23.jpg
+position: 55% center
+credit: Jacques-Louis David, <i>The Funeral of Patroclus</i>, 1778. <a href="https://commons.wikimedia.org/wiki/File:JL_David_Les_fun%C3%A9railles_de_Patrocle.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 23 go here. -->
+
+## Priam Ransoms Hector's Body
+label: Book 24
+image: iliad-24.jpg
+position: center 40%
+credit: Alexander Ivanov, <i>Priam Asking Achilles to Return Hector's Body</i>, 1824. <a href="https://commons.wikimedia.org/wiki/File:Alexandr_Ivanov_005.jpg">Public domain, via Wikimedia Commons</a>.
+
+<!-- Your notes on Book 24 go here. -->
