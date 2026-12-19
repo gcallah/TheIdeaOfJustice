@@ -19,6 +19,33 @@ Some definitions:
 - **Sminthian:** a title of Apollo (Smintheus), usually taken to mean "mouse god"; Chryses invokes him by it when he prays for the plague.
 - **Danaans:** one of Homer's three names for the Greeks besieging Troy, along with Achaeans and Argives.
 
+Did Homer literally picture Apollo shooting arrows at the Greeks? If he did not, what do you make of lines 52 to 60 of Book 1?
+
+Some definitions:
+
+- **White-armed goddess:** Hera, wife of Zeus; "white-armed" is her standing epithet. In Book 1 she puts it in Achilles' mind to call the assembly, and sends Athena to stop him drawing his sword on Agamemnon.
+- **Myrmidons:** Achilles' own men, the troops he brought to Troy from his homeland of Phthia in Thessaly.
+- **Nereid:** sea nymph
+
+Line 77: "bird-reader supreme": it was thought that certain people could read omens from the flight of birds.
+
+Line 210: What does it mean when Athena "speaks" to Achilles?
+
+"You couldn't find a mortal on Earth who could fight with them now."
+
+The idea that past times were better than the present is very strange to us now, but it was common in many ages of the past.
+
+"A scepter-holding king has honor beyond the rest of men,\
+Power and glory given by Zeus himself."
+
+Here we see a foreshadowing of "the divine right of kings."
+
+Achilles addresses his mother at the seashore because she is a sea nymph.
+
+Note that both Agamemnon and Menelaus are repeatedly described by their lineage.
+
+Lines 447 to 449: The curious idea that the gods take trips. Zeus won't be back for 12 days! Compare that to the omnipresent God of Christianity and Islam.
+
 ## Agamemnon Tests the Army
 label: Book 2
 image: iliad-02.jpg
