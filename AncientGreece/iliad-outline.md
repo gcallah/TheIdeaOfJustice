@@ -61,7 +61,10 @@ image: iliad-02.jpg
 position: center 45%
 credit: John Flaxman (engraved by Tommaso Piroli), <i>Jupiter Sends the Pernicious Dream to Agamemnon</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(3)_Flaxman_Ilias_1793,_gestochen_1795,_183_x_252_mm.jpg">Public domain, via Wikimedia Commons</a>.
 
-<!-- Your notes on Book 2 go here. -->
+At the end of Book 1, Zeus had been overcome by "sweet sleep." But at the start of Book 2, Zeus is lying awake in the dark.
+
+
+Note that dreams are concrete things sent to people to bring them messages. But those messages can be meant to deceive them!
 
 ## Paris and Menelaus Duel for Helen
 label: Book 3
