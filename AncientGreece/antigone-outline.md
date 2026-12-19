@@ -1,5 +1,6 @@
 # Antigone
 book: antigone.html
+contents: book
 
 ## Antigone Asks Ismene to Help Bury Their Brother
 label: Prologue

@@ -5,11 +5,17 @@ Usage: bin/outline SECTION/NAME-outline.md
 
     bin/outline AncientGreece/iliad-outline.md
 
-This writes SECTION/NAME-outline.html, a contents page, and one page per
+This writes a list of the episodes (the contents) and one page per
 episode, SECTION/NAME-01.html, NAME-02.html, ..., each with the episode's
 picture as its background and "Previous" / "Next" links at the bottom (the
 left and right arrow keys follow them too). The first episode's "Previous"
-and the last one's "Next" lead back to the contents page.
+and the last one's "Next" lead back to the contents.
+
+The contents go on a page of their own, SECTION/NAME-outline.html, unless
+the outline says "contents: book": then they go on the book's own page,
+between the lines <!-- outline --> and <!-- /outline --> (put those where
+the list belongs, the first time), and the episodes link back to
+BOOK.html#outline.
 
 The Markdown looks like this:
 
@@ -26,7 +32,8 @@ The Markdown looks like this:
 
 - "# Title" names the book. "book:" is the book's existing page in the same
   folder; the contents page borrows its background and stylesheet link and
-  links back to it.
+  links back to it. "contents: book" (optional) puts the contents on that
+  page instead.
 - Each "## Headline" starts an episode. The "key: value" lines right under it
   give its label (shown small above the headline), its background image (a
   file in images/), the image's CSS background-position (optional; default
@@ -151,21 +158,44 @@ def main():
                 "    <title>%s | The Idea of Justice</title>\n"
                 "    %s\n" % (page_title, css))
 
-    # The contents page.
+    on_book = meta.get("contents") == "book"
+    if on_book:
+        contents = meta["book"] + "#outline"
+
+    # The contents.
     items = []
     for ep, page in zip(episodes, pages):
         label = ep.get("label")
         label = '<span class="label">%s</span> ' % esc(label) if label else ""
         items.append('            <li>%s<a href="%s">%s</a></li>'
                      % (label, page, esc(ep["headline"])))
-    with open(os.path.join(folder, contents), "w", encoding="utf-8") as f:
+    if on_book:
+        marks = re.compile(r"( *)<!-- outline -->\n.*?<!-- /outline -->\n", re.S)
+        m = marks.search(book_html)
+        if not m:
+            die(book_page + " has no <!-- outline --> ... <!-- /outline --> lines")
+        ind = m.group(1)
+        block = (ind + "<!-- outline -->\n" +
+                 ind + '<ol class="outline" id="outline">\n' +
+                 "\n".join(ind + "    " + it.strip() for it in items) + "\n" +
+                 ind + "</ol>\n" + ind + "<!-- /outline -->\n")
+        book_html = book_html[:m.start()] + block + book_html[m.end():]
+        with open(book_page, "w", encoding="utf-8") as f:
+            f.write(book_html)
+        print("wrote the contents into " + book_page)
+        old = os.path.join(folder, name + "-outline.html")
+        if os.path.exists(old):
+            os.remove(old)
+            print("removed " + old)
+    else:
+      with open(os.path.join(folder, contents), "w", encoding="utf-8") as f:
         f.write(head(esc_title + ": Outline") +
                 '</head>\n<body class="%s">\n    <main>\n' % body_class +
                 "        <h1>%s</h1>\n" % esc_title +
                 '        <ol class="outline">\n' + "\n".join(items) + "\n        </ol>\n" +
                 '        <nav class="back"><a href="%s">&larr; %s</a></nav>\n' % (meta["book"], book_title) +
                 "    </main>\n" + book_footer + "\n</body>\n</html>\n")
-    print("wrote " + os.path.join(folder, contents))
+      print("wrote " + os.path.join(folder, contents))
 
     # One page per episode.
     for i, (ep, page) in enumerate(zip(episodes, pages)):
