@@ -1,5 +1,6 @@
 # The Nicomachean Ethics
-book: plato-aristotle.html
+book: ethics.html
+contents: book
 
 ## Happiness Is the Highest Good
 label: Book I

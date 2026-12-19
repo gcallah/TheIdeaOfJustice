@@ -451,6 +451,13 @@ nav.slides .contents {
 }
 
 /* An outline's contents page: a long list of headlines. */
+/* A short list of book titles, e.g. the other works on the Ethics page. */
+ul.works {
+    font-size: 1.15rem;
+    line-height: 1.5;
+    margin-bottom: 1.1em;
+}
+
 /* "Table of Contents" over an outline's list: midway between the page
    title (h1) and the text. */
 h2.contents {

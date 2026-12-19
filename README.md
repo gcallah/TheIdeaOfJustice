@@ -39,10 +39,10 @@ run `bin/outline`, e.g.
 Each `## Headline` in the Markdown becomes a page, `iliad-01.html`,
 `iliad-02.html`, ..., with that episode's picture as its background and
 Previous / Next links (or the arrow keys) to move between them; the script also
-writes the list of episodes. With `contents: book` under the title (as for the
-Iliad and Antigone) the list goes on the book's own page, between its
-`<!-- outline -->` and `<!-- /outline -->` lines; otherwise on a contents page,
-e.g. `ethics-outline.html`. Under each headline, the lines
+writes the list of episodes. With `contents: book` under the title (as for all
+three books so far) the list goes on the book's own page, between its
+`<!-- outline -->` and `<!-- /outline -->` lines; otherwise on a contents page
+of its own, `NAME-outline.html`. Under each headline, the lines
 `label:`, `image:` (a file in `images/`), `position:` (its CSS
 `background-position`, optional) and `credit:` (HTML for the footer) describe
 the episode; write your notes below them, replacing the `<!-- ... -->`
