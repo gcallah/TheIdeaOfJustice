@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """inbox-notes: match notes written on the iPad to outline episodes.
 
-usage: inbox-notes [--place] [dir]   (default: ~/Classes/TheIdeaOfJustice-inbox)
+usage: inbox-notes [--place [--append]] [dir]
+       (dir defaults to ~/Classes/TheIdeaOfJustice-inbox)
 
 Reads every .md and .txt file under dir. A file may hold one note or
 several, each under a heading naming its book and chapter, e.g.
@@ -23,9 +24,15 @@ place of its episode's "<!-- ... go here. -->" comment. Without --place
 the notes are only listed, each under "→ Book, chapter". With --place
 each matched note is written into its outline file and the pages are
 rebuilt with bin/outline. A note is never placed, only reported, when
-its heading is unclear (candidates are listed) or its episode already has
-other text (a replacement?). Notes already placed are skipped: those
-whose first eight words are already in their episode.
+its heading is unclear (candidates are listed). A note for an episode
+that already has text is only reported ("append?") unless --append is
+given; then it is added after that text. Notes already placed are
+skipped: those whose first eight words are in their episode, in order.
+
+A line "Some definitions:" starts a list of terms, one per line, each
+followed by a colon (and perhaps a definition). The list is placed as a
+Markdown list, "- **term:** definition", and the terms with no
+definition yet are printed as "to define: ..." so they can be filled in.
 """
 import re
 import subprocess
@@ -207,11 +214,49 @@ def normal(text):
     return " ".join(words(re.sub(r"<!--.*?-->", "", text, flags=re.S)))
 
 
+def placed(text, body):
+    """Are the note's first eight words in body, in order (definitions
+    filled in after placing may come between them)?"""
+    first, rest = normal(text).split()[:8], iter(normal(body).split())
+    return bool(first) and all(w in rest for w in first)
+
+
+DEFS = re.compile(r"^\s*some definitions\s*:\s*$", re.I)
+TERM = re.compile(r"^\s*(?:[-*]\s*)?(?:\*\*)?([^:*]{1,60}?)(?:\*\*)?\s*:"
+                  r"(?:\*\*)?\s*(.*?)\s*$")
+
+
+def definitions(text):
+    """Format each "Some definitions:" list as a Markdown list (one term
+    per line, "- **term:** definition"); return (text, blank terms)."""
+    out, blank, in_defs = [], [], False
+    for line in text.splitlines():
+        if DEFS.match(line):
+            in_defs = True
+            out.append("Some definitions:\n")
+            continue
+        if in_defs:
+            m = TERM.match(line)
+            if m and len(m.group(1).split()) <= 5:
+                term, meaning = m.group(1).strip(), m.group(2)
+                if not meaning:
+                    blank.append(term)
+                out.append(f"- **{term}:** {meaning}".rstrip())
+                continue
+            if not line.strip():
+                continue
+            in_defs = False
+            out.append("")
+        out.append(line)
+    return "\n".join(out).strip(), blank
+
+
 def main():
     sys.stdout.reconfigure(line_buffering=True)
     args = sys.argv[1:]
     place = "--place" in args
-    args = [a for a in args if a != "--place"]
+    append = "--append" in args
+    args = [a for a in args if a not in ("--place", "--append")]
     inbox = Path(args[0]) if args else INBOX
     books = load_books()
     files = sorted(p for p in inbox.rglob("*")
@@ -236,25 +281,32 @@ def main():
             if len(eps) == 1:
                 ep = eps[0]
                 body = book.body(ep)
-                first = " ".join(normal(text).split()[:8])
-                if first and first in normal(body):
+                if placed(text, body):
                     continue                     # already placed
                 where = f"{book.short()}, {ep.label}: {ep.headline}"
+                text, blank = definitions(text)
                 has_slot = PLACEHOLDER.search(body)
-                if has_slot and place:
-                    blk = body.replace(has_slot.group(0),
-                                       text.strip(), 1)
+                if place and (has_slot or append):
+                    if has_slot:
+                        blk = body.replace(has_slot.group(0), text, 1)
+                    else:
+                        blk = body.rstrip() + "\n\n" + text + "\n\n"
                     book.lines[ep.start:ep.end] = blk.splitlines(keepends=True)
                     book.path.write_text("".join(book.lines))
                     reloaded = Book(book.path)       # line numbers shifted
                     books[books.index(book)] = reloaded
                     book = reloaded
                     touched.add(book.path)
-                    print(f"placed  → {where}   [{f.name}]")
+                    how = "placed " if has_slot else "appended"
+                    print(f"{how} → {where}   [{f.name}]")
+                    if blank:
+                        print(f"    to define: {', '.join(blank)}")
                     continue
                 waiting += 1
-                note = "" if has_slot else "   (already has text: a replacement?)"
+                note = "" if has_slot else "   (already has text: append?)"
                 print(f"→ {where}{note}   [{f.name}]")
+                if blank:
+                    print(f"    to define: {', '.join(blank)}")
             else:
                 waiting += 1
                 if not book:

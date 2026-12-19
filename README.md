@@ -59,5 +59,11 @@ text under it (`# Iliad`) lets the headings after it give just the chapter
     make place    # put them on their episode pages and rebuild the pages
 
 `make place` never overwrites. A note whose heading is unclear, or whose
-episode already has text, is only listed. Notes already placed are skipped.
+episode already has text, is only listed; `bin/icloud-inbox --place --append`
+adds the latter after the text already there. Notes already placed are skipped.
+
+A line `Some definitions:` followed by terms, one per line, each ending in a
+colon, becomes a list; the terms still to define are printed so that they can
+be filled in (only where the meaning in that book is certain; otherwise the
+term stays blank).
 `bin/inbox-notes` documents the heading rules.
