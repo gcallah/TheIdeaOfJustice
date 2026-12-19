@@ -5,8 +5,8 @@ contents: book
 ## Happiness Is the Highest Good
 label: Book I
 image: ethics-01.jpg
-position: center 20%
-credit: Gerard van Honthorst, <i>Solon and Croesus</i>, 1624, Hamburger Kunsthalle. <a href="https://commons.wikimedia.org/wiki/File:Honthorst_solon_and_croesus.jpg">Public domain, via Wikimedia Commons</a>.
+position: center 25%
+credit: Lawrence Alma-Tadema, <i>Ask Me No More</i>, 1906. <a href="https://commons.wikimedia.org/wiki/File:Lawrence_Alma-Tadema_-_Ask_Me_No_More.jpg">Public domain, via Wikimedia Commons</a>.
 
 <!-- Your notes on Book I go here. -->
 
