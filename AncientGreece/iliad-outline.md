@@ -46,6 +46,8 @@ Note that both Agamemnon and Menelaus are repeatedly described by their lineage.
 
 Lines 447 to 449: The curious idea that the gods take trips. Zeus won't be back for 12 days! Compare that to the omnipresent God of Christianity and Islam.
 
+[Eric Voegelin on intracosmic gods versus a transcendent God](https://voegelinview.com/question-of-the-ground-pt-1/) (Glenn Hughes, "Voegelin's Question of the Ground," *VoegelinView*)
+
 Some definitions:
 
 - **Cronus:** the Titan who was father of Zeus, Hera and Poseidon; Zeus overthrew him to become king of the gods. Homer often calls Zeus "son of Cronus."
