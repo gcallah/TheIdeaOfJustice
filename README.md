@@ -49,13 +49,13 @@ gives the details.
 ### Notes from the iPad
 
 Notes for the outlines can be written anywhere and saved to the iCloud Drive
-folder **Justice**, as `.md` or `.txt` files. Head each note with its book and
+folder Documents > **IdeaOfJustice** (`~/Documents/IdeaOfJustice` on the Mac), as `.md` or `.txt` files. Head each note with its book and
 chapter, e.g. `# Iliad, Book 6`, `# Antigone: Second Episode` or
 `# Ethics Book II`. One file may hold several notes. A title heading with no
 text under it (`# Iliad`) lets the headings after it give just the chapter
 (`## Book 22`). Then:
 
-    make inbox    # copy the notes from iCloud and show where each one goes
+    make inbox    # show where each note in the folder goes
     make place    # put them on their episode pages and rebuild the pages
 
 `make place` never overwrites. A note whose heading is unclear, or whose

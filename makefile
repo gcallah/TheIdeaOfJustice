@@ -1,4 +1,4 @@
-# Fetch outline notes from iCloud Drive/Justice (see README).
+# Outline notes from iCloud: ~/Documents/IdeaOfJustice (see README).
 .PHONY: inbox place
 inbox:
 	@bin/icloud-inbox

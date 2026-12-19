@@ -2,7 +2,7 @@
 """inbox-notes: match notes written on the iPad to outline episodes.
 
 usage: inbox-notes [--place [--append]] [dir]
-       (dir defaults to ~/Classes/TheIdeaOfJustice-inbox)
+       (dir defaults to ~/Documents/IdeaOfJustice)
 
 Reads every .md and .txt file under dir. A file may hold one note or
 several, each under a heading naming its book and chapter, e.g.
@@ -41,7 +41,7 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-INBOX = Path.home() / "Classes" / "TheIdeaOfJustice-inbox"
+INBOX = Path.home() / "Documents" / "IdeaOfJustice"
 
 HEADING = re.compile(r"^#+\s*(.*?)\s*#*\s*$")
 DASHES = re.compile(r"^[\s\-\u2010-\u2015]+$")
@@ -231,6 +231,7 @@ def definitions(text):
     per line, "- **term:** definition"); return (text, blank terms)."""
     out, blank, in_defs = [], [], False
     for line in text.splitlines():
+        line = line.rstrip()           # the iPad leaves trailing spaces
         if DEFS.match(line):
             in_defs = True
             out.append("Some definitions:\n")

@@ -7,7 +7,16 @@ image: iliad-01.jpg
 position: center 40%
 credit: Peter Paul Rubens, <i>The Wrath of Achilles</i>, c. 1630–35. <a href="https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Wrath_of_Achilles_-_Google_Art_Project.jpg">Public domain, via Wikimedia Commons</a>.
 
-<!-- Your notes on Book 1 go here. -->
+What does Homer mean when he says "Which of the immortals set these two at each other's throats?" What kind of a view of human action is behind this question?
+
+How had Agamemnon offended Apollo?
+
+Some definitions:
+
+- **Cilla:** a small town near Troy, sacred to Apollo; Chryses calls on Apollo as the god who guards Chryse and holy Cilla.
+- **Tenedos:** an island just off the coast near Troy, over which Apollo rules.
+- **Sminthian:** a title of Apollo (Smintheus), usually taken to mean "mouse god"; Chryses invokes him by it when he prays for the plague.
+- **Danaans:** one of Homer's three names for the Greeks besieging Troy, along with Achaeans and Argives.
 
 ## Agamemnon Tests the Army
 label: Book 2
