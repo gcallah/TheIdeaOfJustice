@@ -176,7 +176,8 @@ def main():
             die(book_page + " has no <!-- outline --> ... <!-- /outline --> lines")
         ind = m.group(1)
         block = (ind + "<!-- outline -->\n" +
-                 ind + '<ol class="outline" id="outline">\n' +
+                 ind + '<h2 class="contents" id="outline">Table of Contents</h2>\n' +
+                 ind + '<ol class="outline">\n' +
                  "\n".join(ind + "    " + it.strip() for it in items) + "\n" +
                  ind + "</ol>\n" + ind + "<!-- /outline -->\n")
         book_html = book_html[:m.start()] + block + book_html[m.end():]
@@ -192,6 +193,7 @@ def main():
         f.write(head(esc_title + ": Outline") +
                 '</head>\n<body class="%s">\n    <main>\n' % body_class +
                 "        <h1>%s</h1>\n" % esc_title +
+                '        <h2 class="contents">Table of Contents</h2>\n' +
                 '        <ol class="outline">\n' + "\n".join(items) + "\n        </ol>\n" +
                 '        <nav class="back"><a href="%s">&larr; %s</a></nav>\n' % (meta["book"], book_title) +
                 "    </main>\n" + book_footer + "\n</body>\n</html>\n")
