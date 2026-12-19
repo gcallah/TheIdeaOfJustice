@@ -4,9 +4,9 @@ contents: book
 
 ## Happiness Is the Highest Good
 label: Book I
-image: school-of-athens.jpg
-position: center 40%
-credit: Raphael, <i>The School of Athens</i>, 1509&ndash;1511, Vatican Museums. <a href="https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg">Public domain, via Wikimedia Commons</a>.
+image: ethics-01.jpg
+position: center 20%
+credit: Gerard van Honthorst, <i>Solon and Croesus</i>, 1624, Hamburger Kunsthalle. <a href="https://commons.wikimedia.org/wiki/File:Honthorst_solon_and_croesus.jpg">Public domain, via Wikimedia Commons</a>.
 
 <!-- Your notes on Book I go here. -->
 
