@@ -46,6 +46,13 @@ Note that both Agamemnon and Menelaus are repeatedly described by their lineage.
 
 Lines 447 to 449: The curious idea that the gods take trips. Zeus won't be back for 12 days! Compare that to the omnipresent God of Christianity and Islam.
 
+Some definitions:
+
+- **Cronus:** the Titan who was father of Zeus, Hera and Poseidon; Zeus overthrew him to become king of the gods. Homer often calls Zeus "son of Cronus."
+- **Sintians:** the people of the island of Lemnos who took care of Hephaestus when Zeus threw him down from Olympus, as Hephaestus recalls near the end of Book 1.
+
+Notice that the gods go to sleep!
+
 ## Agamemnon Tests the Army
 label: Book 2
 image: iliad-02.jpg
