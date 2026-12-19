@@ -1,0 +1,279 @@
+#!/usr/bin/env python3
+"""inbox-notes: match notes written on the iPad to outline episodes.
+
+usage: inbox-notes [--place] [dir]   (default: ~/Classes/TheIdeaOfJustice-inbox)
+
+Reads every .md and .txt file under dir. A file may hold one note or
+several, each under a heading naming its book and chapter, e.g.
+
+    # Iliad, Book 6
+    ## Antigone: Second Episode      (or "Antigone 5": the fifth scene)
+    # Ethics Book II                 (or "Nicomachean Ethics 2", "NE II")
+
+Notes are divided by their headings ("# ...") and by marker lines of
+seven or more dashes. Just after a marker, a short first line that names
+a book or chapter is a heading too, with or without "#". A heading with
+no text under it ("# Iliad") is a title: its book carries on to the
+headings after it, so they may give just the chapter ("## Book 6").
+A chapter may also be named by words from its headline ("Antigone:
+Haemon pleads").
+
+The books are the *-outline.md files (see bin/outline); a note goes in
+place of its episode's "<!-- ... go here. -->" comment. Without --place
+the notes are only listed, each under "→ Book, chapter". With --place
+each matched note is written into its outline file and the pages are
+rebuilt with bin/outline. A note is never placed, only reported, when
+its heading is unclear (candidates are listed) or its episode already has
+other text (a replacement?). Notes already placed are skipped: those
+whose first eight words are already in their episode.
+"""
+import re
+import subprocess
+import sys
+import unicodedata
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+INBOX = Path.home() / "Classes" / "TheIdeaOfJustice-inbox"
+
+HEADING = re.compile(r"^#+\s*(.*?)\s*#*\s*$")
+DASHES = re.compile(r"^[\s\-\u2010-\u2015]+$")
+PLACEHOLDER = re.compile(r"<!--.*?go here\.\s*-->", re.S)
+META = re.compile(r"^([a-z]+):\s*(.*)$")
+ROMAN = re.compile(r"^(x{0,2})(ix|iv|v?i{0,3})$")
+ORDINALS = ["first", "second", "third", "fourth", "fifth", "sixth",
+            "seventh", "eighth", "ninth", "tenth"]
+ORD_NUM = {"1st": "first", "2nd": "second", "3rd": "third", "4th": "fourth",
+           "5th": "fifth", "6th": "sixth"}
+SPELLING = {"parode": "parodos", "exodus": "exodo", "exode": "exodo",
+            "prologos": "prologue", "nichomachean": "nicomachean"}
+KEYWORDS = {"book", "bk", "chapter", "ch", "part", "scene", "section"}
+STOP = set("""the a an of on in at to for and by with from notes note
+    his her its this that about my""".split()) | KEYWORDS
+
+
+def words(text):
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(c for c in text if not unicodedata.combining(c)).lower()
+    out = []
+    for w in re.findall(r"[a-z0-9]+", text):
+        w = ORD_NUM.get(w, w)
+        w = SPELLING.get(w, w)
+        if len(w) > 4 and w.endswith("s") and not w.endswith("ss"):
+            w = w[:-1]                     # exodos -> exodo, stasimons
+        out.append(w)
+    return out
+
+
+def number(w):
+    """Arabic or Roman numeral (lowercased) to int, else None."""
+    if w.isdigit():
+        return int(w)
+    m = ROMAN.match(w)
+    if w and m:
+        vals = {"i": 1, "v": 5, "x": 10}
+        n = 0
+        for a, b in zip(w, w[1:] + " "):
+            n += -vals[a] if vals.get(b, 0) > vals[a] else vals[a]
+        return n
+    return None
+
+
+class Episode:
+    def __init__(self, book, index, headline, label, start, end):
+        self.book, self.index = book, index
+        self.headline, self.label = headline, label
+        self.start, self.end = start, end          # body line range
+        lw = words(label)
+        nums = [number(w) for w in lw if number(w) is not None]
+        self.num = nums[0] if nums and len(lw) == 2 else None
+        self.label_words = {w for w in lw if w not in STOP}
+        self.headline_words = {w for w in words(headline) if w not in STOP}
+
+
+class Book:
+    def __init__(self, path):
+        self.path = path
+        self.lines = path.read_text().splitlines(keepends=True)
+        self.title = ""
+        self.episodes = []
+        heads = [i for i, l in enumerate(self.lines) if l.startswith("## ")]
+        for i, l in enumerate(self.lines):
+            if l.startswith("# "):
+                self.title = l[2:].strip()
+                break
+        for k, h in enumerate(heads):
+            end = heads[k + 1] if k + 1 < len(heads) else len(self.lines)
+            j, label = h + 1, ""
+            while j < end and META.match(self.lines[j]):
+                key, val = META.match(self.lines[j]).groups()
+                if key == "label":
+                    label = val.strip()
+                j += 1
+            self.episodes.append(Episode(self, k + 1,
+                                         self.lines[h][3:].strip(),
+                                         label, j, end))
+        self.names = {w for w in words(self.title) if w not in STOP}
+        if "ethic" in self.names:
+            self.names |= {"ne"}
+
+    def body(self, ep):
+        return "".join(self.lines[ep.start:ep.end])
+
+    def short(self):
+        return self.title.removeprefix("The ")
+
+
+def load_books():
+    return [Book(p) for p in sorted(ROOT.glob("*/*-outline.md"))]
+
+
+def find_book(hw, books):
+    hits = [b for b in books if b.names & set(hw)]
+    return hits[0] if len(hits) == 1 else None
+
+
+def find_episodes(hw, book):
+    """Episodes of book that heading words hw name: one, or candidates."""
+    rest = [w for w in hw if w not in book.names]
+    if not rest:
+        return []
+    eps = book.episodes
+    # A number, preferably right after "book", "chapter", ...
+    n = None
+    for a, b in zip(rest, rest[1:]):
+        if a in KEYWORDS and number(b) is not None:
+            n = number(b)
+            break
+    if n is None:
+        nums = [number(w) for w in rest if number(w) is not None]
+        n = nums[0] if nums else None
+    numbered = all(e.num is not None for e in eps)
+    if n is not None and numbered:
+        return [e for e in eps if e.num == n]
+    # Named parts (Prologue, Second Episode ...): all label words present.
+    rw = set(rest)
+    named = [e for e in eps if e.label_words and e.label_words <= rw]
+    if named:
+        return named
+    partial = [e for e in eps if e.label_words & rw]
+    if partial and n is None:
+        return partial                           # "stasimon": which one?
+    if n is not None and 1 <= n <= len(eps):
+        return [eps[n - 1]]                      # "scene 5": fifth part
+    # Words from the headline.
+    scores = [(len(e.headline_words & rw), e) for e in eps]
+    best = max(s for s, _ in scores)
+    if best == 0:
+        return []
+    return [e for s, e in scores if s == best]
+
+
+def split_notes(path, books):
+    """[(heading, text)] from one inbox file."""
+    notes, head, buf, after_marker = [], None, [], True
+
+    def flush():
+        text = "".join(buf).strip()
+        if head is not None or text:
+            notes.append((head, text))
+
+    for line in path.read_text(errors="replace").splitlines(keepends=True):
+        s = line.strip()
+        m = HEADING.match(s)
+        if len(s) >= 7 and DASHES.match(s) and s.count("-") + 2 * len(
+                re.findall("[\u2010-\u2015]", s)) >= 7:
+            flush()
+            head, buf, after_marker = None, [], True
+            continue
+        if m:
+            flush()
+            head, buf, after_marker = m.group(1), [], False
+            continue
+        if after_marker and s:
+            after_marker = False
+            hw = words(s)
+            if (not buf and len(hw) <= 8 and not re.search(r"[.?!\"”]$", s)
+                    and (find_book(hw, books) or any(
+                        w in KEYWORDS for w in hw))):
+                head = s
+                continue
+        buf.append(line)
+    flush()
+    return notes
+
+
+def normal(text):
+    return " ".join(words(re.sub(r"<!--.*?-->", "", text, flags=re.S)))
+
+
+def main():
+    sys.stdout.reconfigure(line_buffering=True)
+    args = sys.argv[1:]
+    place = "--place" in args
+    args = [a for a in args if a != "--place"]
+    inbox = Path(args[0]) if args else INBOX
+    books = load_books()
+    files = sorted(p for p in inbox.rglob("*")
+                   if p.suffix.lower() in (".md", ".txt") and p.is_file())
+    if not files:
+        print(f"no notes in {inbox}")
+        return
+    touched, waiting = set(), 0
+    for f in files:
+        carry = None                             # book of a title heading
+        for head, text in split_notes(f, books):
+            hw = words(head or "")
+            named = find_book(hw, books)
+            book = named or carry
+            if not text:
+                carry = named or carry
+                continue                         # a title heading
+            if named:
+                carry = None
+            label = head or f.name
+            eps = find_episodes(hw, book) if book else []
+            if len(eps) == 1:
+                ep = eps[0]
+                body = book.body(ep)
+                first = " ".join(normal(text).split()[:8])
+                if first and first in normal(body):
+                    continue                     # already placed
+                where = f"{book.short()}, {ep.label}: {ep.headline}"
+                has_slot = PLACEHOLDER.search(body)
+                if has_slot and place:
+                    blk = body.replace(has_slot.group(0),
+                                       text.strip(), 1)
+                    book.lines[ep.start:ep.end] = blk.splitlines(keepends=True)
+                    book.path.write_text("".join(book.lines))
+                    reloaded = Book(book.path)       # line numbers shifted
+                    books[books.index(book)] = reloaded
+                    book = reloaded
+                    touched.add(book.path)
+                    print(f"placed  → {where}   [{f.name}]")
+                    continue
+                waiting += 1
+                note = "" if has_slot else "   (already has text: a replacement?)"
+                print(f"→ {where}{note}   [{f.name}]")
+            else:
+                waiting += 1
+                if not book:
+                    print(f"? no book in heading “{label}”   [{f.name}]")
+                elif not eps:
+                    print(f"? {book.short()}: no chapter in “{label}”"
+                          f"   [{f.name}]")
+                else:
+                    print(f"? “{label}” could be:   [{f.name}]")
+                    for e in eps:
+                        print(f"      {book.short()}, {e.label}: {e.headline}")
+            for l in text.splitlines():
+                print("    " + l)
+            print()
+    for p in sorted(touched):
+        subprocess.run([str(ROOT / "bin" / "outline"), str(p)], check=True)
+    if not waiting and not touched:
+        print("all notes are placed")
+
+
+if __name__ == "__main__":
+    main()

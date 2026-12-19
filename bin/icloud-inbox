@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# icloud-inbox: fetch outline notes written on the iPad from iCloud Drive/Justice.
+#
+# usage: icloud-inbox [-q] [--place]
+#   -q        copy only; don't list the notes
+#   --place   also put each note on its episode page (see bin/inbox-notes)
+#
+# The terminal can't read iCloud Drive (macOS privacy rules), but Finder can,
+# so this asks Finder to copy everything in iCloud Drive/Justice into
+# ~/Classes/TheIdeaOfJustice-inbox (replacing older copies), then lists the
+# notes in the text files there (.md, .txt) with bin/inbox-notes. One file
+# may hold several notes, each under a heading naming its book and chapter
+# ("# Iliad, Book 6", "# Antigone: Second Episode", "# Ethics Book II").
+# Notes already placed are skipped.
+set -euo pipefail
+
+quiet=0
+args=()
+for a in "$@"; do
+    case $a in
+        -q) quiet=1 ;;
+        *) args+=("$a") ;;
+    esac
+done
+
+inbox="$HOME/Classes/TheIdeaOfJustice-inbox"
+mkdir -p "$inbox"
+
+osascript >/dev/null <<EOF
+tell application "Finder"
+    set src to folder "Justice" of folder "com~apple~CloudDocs" ¬
+        of folder "Mobile Documents" of folder "Library" of home
+    duplicate every item of src to (POSIX file "$inbox" as alias) ¬
+        with replacing
+end tell
+EOF
+
+(( quiet )) && { echo "copied to $inbox"; exit 0; }
+
+exec "$(dirname "$0")/inbox-notes" ${args[@]+"${args[@]}"} "$inbox"

@@ -45,3 +45,19 @@ writes a contents page, `iliad-outline.html`. Under each headline, the lines
 the episode; write your notes below them, replacing the `<!-- ... -->`
 placeholder, and run the script again. The comment at the top of `bin/outline`
 gives the details.
+
+### Notes from the iPad
+
+Notes for the outlines can be written anywhere and saved to the iCloud Drive
+folder **Justice**, as `.md` or `.txt` files. Head each note with its book and
+chapter, e.g. `# Iliad, Book 6`, `# Antigone: Second Episode` or
+`# Ethics Book II`. One file may hold several notes. A title heading with no
+text under it (`# Iliad`) lets the headings after it give just the chapter
+(`## Book 22`). Then:
+
+    make inbox    # copy the notes from iCloud and show where each one goes
+    make place    # put them on their episode pages and rebuild the pages
+
+`make place` never overwrites. A note whose heading is unclear, or whose
+episode already has text, is only listed. Notes already placed are skipped.
+`bin/inbox-notes` documents the heading rules.
