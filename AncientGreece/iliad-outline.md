@@ -96,6 +96,31 @@ What do you make of entire passages being repeated? In a modern novel, Hera woul
 
 But Homer has Athena repeat the entire passage that we read just half a page earlier. Why? Is it connected to the fact that the poem was originally transmitted orally?
 
+Note that Odysseus tries to restrain the chieftains with gentle words, but with the ordinary soldiers, he belts them with his staff, and admonishes them:
+
+"You're a weakling, unfit for combat, a nothing in battle and in council."
+
+And once again, we see the idea that they have "one king, the one to whom Zeus... has given the staff and the right to make decisions for his people."
+
+Note further: the "ordinary soldiers" responded to this admonition.
+
+The passages in italics were the translator's choice: he put the similes that Homer provides in italics. He made that choice based on the fact that he often did live performances of the poem, and would treat those passages differently in his live performances.
+
+It is interesting that Homer notes that Thersites is "the ugliest soldier at the siege of Troy." The Greeks did not object to "lookism."
+
+When he "razzes" Agamemnon, Odysseus threatens to "strip his ass naked."
+
+---
+
+Some definitions:
+
+- **Odysseus, destroyer of cities:** Odysseus, son of Laertes and king of Ithaca, famous for his cunning. "Destroyer" (or "sacker") "of cities" is one of his standing epithets; it was his stratagem of the wooden horse that finally took Troy.
+- **Hecatombs:** great public sacrifices to the gods; the word originally meant an offering of a hundred oxen, but came to mean any large sacrifice of cattle.
+
+---
+
+The Greeks have now been besieging Troy for 9 years.
+
 ## Paris and Menelaus Duel for Helen
 label: Book 3
 image: iliad-03.jpg
