@@ -310,8 +310,9 @@ main p {
 main hr {
     border: none;
     height: 1.1rem;
-    margin: 1.6em 0;
-    background: url("images/wave-border.png") repeat-x left center / auto 100%;
+    max-width: 22rem;              /* as wide as the key under the headline */
+    margin: 1.6em auto;
+    background: url("images/wave-border.png") repeat-x center / auto 100%;
 }
 
 /* Pictures in an essay, with their credits underneath. */
