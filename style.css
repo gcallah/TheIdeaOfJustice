@@ -423,6 +423,16 @@ body.episode h1 {
     line-height: 1.2;
 }
 
+/* A Greek key border, edged in gold, under each episode's headline. */
+body.episode h1::after {
+    content: "";
+    display: block;
+    height: 1rem;
+    max-width: 22rem;
+    margin: 0.7rem auto 0;
+    background: url("images/greek-key-border.svg") repeat-x center / auto 100%;
+}
+
 /* The small "The Iliad · Book 1" line above an episode's headline. */
 main p.label {
     text-align: center;
