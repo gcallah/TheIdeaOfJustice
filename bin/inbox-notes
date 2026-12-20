@@ -292,6 +292,10 @@ def main():
                     continue                     # already placed
                 where = f"{book.short()}, {ep.label}: {ep.headline}"
                 text, blank = definitions(text)
+                # Pictures pasted into a note (Notes' "Attachments") are
+                # not placed; any wanted on the site are added by hand.
+                text = re.sub(r"(?m)^\s*!\[[^\]]*\]\([^)]*\)\s*\n?", "",
+                              text).strip()
                 has_slot = PLACEHOLDER.search(body)
                 if place and (has_slot or append):
                     if has_slot:

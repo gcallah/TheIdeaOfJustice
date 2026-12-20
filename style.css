@@ -306,6 +306,14 @@ main p {
     margin: 0 0 1.1em;
 }
 
+/* Section dividers: a thin strip of Greek wave border instead of a line. */
+main hr {
+    border: none;
+    height: 1.1rem;
+    margin: 1.6em 0;
+    background: url("images/wave-border.png") repeat-x left center / auto 100%;
+}
+
 /* Pictures in an essay, with their credits underneath. */
 main figure {
     margin: 1.5em 0 2em;

@@ -90,6 +90,12 @@ Some definitions:
 
 ---
 
+What does it mean that Odysseus's mind is like Zeus's own?
+
+What do you make of entire passages being repeated? In a modern novel, Hera would give Athena that paragraph-long set of instructions as to what to tell the Greeks. But then, when Athena found Odysseus, a modern novelist would say, "Athena relayed Hera's instructions to Odysseus."
+
+But Homer has Athena repeat the entire passage that we read just half a page earlier. Why? Is it connected to the fact that the poem was originally transmitted orally?
+
 ## Paris and Menelaus Duel for Helen
 label: Book 3
 image: iliad-03.jpg
