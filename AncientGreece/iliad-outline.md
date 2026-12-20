@@ -63,8 +63,16 @@ credit: John Flaxman (engraved by Tommaso Piroli), <i>Jupiter Sends the Pernicio
 
 At the end of Book 1, Zeus had been overcome by "sweet sleep." But at the start of Book 2, Zeus is lying awake in the dark.
 
-
 Note that dreams are concrete things sent to people to bring them messages. But those messages can be meant to deceive them!
+
+(As opposed to today, when most people see dreams as arising from the dreamer's own subconscious, or something of the sort.)
+
+Some definitions:
+
+- **Ilion:** another name for Troy (also spelled Ilium), after its founder Ilus; it is the source of the poem's title, the *Iliad*.
+- **Hermes:** the messenger god, son of Zeus. In Book 2 he appears in the history of Agamemnon's sceptre: Hephaestus made it for Zeus, Zeus gave it to Hermes, and Hermes gave it to Pelops.
+- **Pelops:** Agamemnon's grandfather, father of Atreus. The sceptre passed from Pelops to Atreus, then to Atreus's brother Thyestes, and then to Agamemnon.
+- **Aegis-Holder:** a title of Zeus. The aegis is his terrifying goatskin shield or cape, which he shakes to spread panic; Athena sometimes carries it too.
 
 ## Paris and Menelaus Duel for Helen
 label: Book 3
