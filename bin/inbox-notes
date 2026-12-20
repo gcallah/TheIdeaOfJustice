@@ -31,7 +31,8 @@ skipped: those whose first eight words are in their episode, in order.
 
 A line "Some definitions:" starts a list of terms, one per line, each
 followed by a colon (and perhaps a definition). The list is placed as a
-Markdown list, "- **term:** definition", and the terms with no
+Markdown list, "- **term:** definition", set off by a horizontal rule
+above and below, and the terms with no
 definition yet are printed as "to define: ..." so they can be filled in.
 """
 import re
@@ -234,7 +235,9 @@ def definitions(text):
         line = line.rstrip()           # the iPad leaves trailing spaces
         if DEFS.match(line):
             in_defs = True
-            out.append("Some definitions:\n")
+            # A horizontal rule above and below sets the list off (the
+            # blank line first keeps "---" from making the text a heading).
+            out += ["", "---", "", "Some definitions:\n"]
             continue
         if in_defs:
             m = TERM.match(line)
@@ -247,9 +250,12 @@ def definitions(text):
             if not line.strip():
                 continue
             in_defs = False
-            out.append("")
+            out += ["", "---", ""]
         out.append(line)
-    return "\n".join(out).strip(), blank
+    if in_defs:
+        out += ["", "---"]
+    text = re.sub(r"\n{3,}", "\n\n", "\n".join(out))
+    return text.strip(), blank
 
 
 def main():

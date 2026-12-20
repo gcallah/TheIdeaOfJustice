@@ -12,6 +12,8 @@ What does Homer mean when he says "Which of the immortals set these two at each 
 
 How had Agamemnon offended Apollo?
 
+---
+
 Some definitions:
 
 - **Cilla:** a small town near Troy, sacred to Apollo; Chryses calls on Apollo as the god who guards Chryse and holy Cilla.
@@ -19,13 +21,19 @@ Some definitions:
 - **Sminthian:** a title of Apollo (Smintheus), usually taken to mean "mouse god"; Chryses invokes him by it when he prays for the plague.
 - **Danaans:** one of Homer's three names for the Greeks besieging Troy, along with Achaeans and Argives.
 
+---
+
 Did Homer literally picture Apollo shooting arrows at the Greeks? If he did not, what do you make of lines 52 to 60 of Book 1?
+
+---
 
 Some definitions:
 
 - **White-armed goddess:** Hera, wife of Zeus; "white-armed" is her standing epithet. In Book 1 she puts it in Achilles' mind to call the assembly, and sends Athena to stop him drawing his sword on Agamemnon.
 - **Myrmidons:** Achilles' own men, the troops he brought to Troy from his homeland of Phthia in Thessaly.
 - **Nereid:** sea nymph
+
+---
 
 Line 77: "bird-reader supreme": it was thought that certain people could read omens from the flight of birds.
 
@@ -48,10 +56,14 @@ Lines 447 to 449: The curious idea that the gods take trips. Zeus won't be back 
 
 [Eric Voegelin on intracosmic gods versus a transcendent God](https://voegelinview.com/question-of-the-ground-pt-1/) (Glenn Hughes, "Voegelin's Question of the Ground," *VoegelinView*)
 
+---
+
 Some definitions:
 
 - **Cronus:** the Titan who was father of Zeus, Hera and Poseidon; Zeus overthrew him to become king of the gods. Homer often calls Zeus "son of Cronus."
 - **Sintians:** the people of the island of Lemnos who took care of Hephaestus when Zeus threw him down from Olympus, as Hephaestus recalls near the end of Book 1.
+
+---
 
 Notice that the gods go to sleep!
 
@@ -67,12 +79,16 @@ Note that dreams are concrete things sent to people to bring them messages. But 
 
 (As opposed to today, when most people see dreams as arising from the dreamer's own subconscious, or something of the sort.)
 
+---
+
 Some definitions:
 
 - **Ilion:** another name for Troy (also spelled Ilium), after its founder Ilus; it is the source of the poem's title, the *Iliad*.
 - **Hermes:** the messenger god, son of Zeus. In Book 2 he appears in the history of Agamemnon's sceptre: Hephaestus made it for Zeus, Zeus gave it to Hermes, and Hermes gave it to Pelops.
 - **Pelops:** Agamemnon's grandfather, father of Atreus. The sceptre passed from Pelops to Atreus, then to Atreus's brother Thyestes, and then to Agamemnon.
 - **Aegis-Holder:** a title of Zeus. The aegis is his terrifying goatskin shield or cape, which he shakes to spread panic; Athena sometimes carries it too.
+
+---
 
 ## Paris and Menelaus Duel for Helen
 label: Book 3
