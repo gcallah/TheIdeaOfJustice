@@ -312,7 +312,7 @@ main hr {
     height: 1.1rem;
     max-width: 22rem;              /* as wide as the key under the headline */
     margin: 1.6em auto;
-    background: url("images/wave-border.png") repeat-x center / auto 100%;
+    background: url("images/wave-border.png?v=2") repeat-x center / auto 100%;
 }
 
 /* Pictures in an essay, with their credits underneath. */
@@ -431,7 +431,7 @@ body.episode h1::after {
     height: 1rem;
     max-width: 22rem;
     margin: 0.7rem auto 0;
-    background: url("images/greek-key-border.svg") repeat-x center / auto 100%;
+    background: url("images/greek-key-border.svg?v=2") repeat-x center / auto 100%;
 }
 
 /* The small "The Iliad · Book 1" line above an episode's headline. */
