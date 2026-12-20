@@ -108,7 +108,7 @@ The passages in italics were the translator's choice: he put the similes that Ho
 
 It is interesting that Homer notes that Thersites is "the ugliest soldier at the siege of Troy." The Greeks did not object to "lookism."
 
-When he "razzes" Agamemnon, Odysseus threatens to "strip his ass naked."
+When Thersites razzes Agamemnon, Odysseus threatens to "strip his ass naked."
 
 ---
 
