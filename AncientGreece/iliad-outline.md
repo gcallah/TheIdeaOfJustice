@@ -20,6 +20,10 @@ What does Homer mean when he says "Which of the immortals set these two at each 
 
 How had Agamemnon offended Apollo?
 
+<figure>
+<img src="../images/iliad-01-chryses.jpg" class="smaller" alt="Vase painting of an old priest with a staff pleading before a seated king" /><figcaption>Chryses, staff in hand, pleads with Agamemnon for the return of his daughter. Apulian red-figure volute krater by the Painter of Athens 1714, c. 360–350 B.C., Louvre. <a href="https://commons.wikimedia.org/wiki/File:Chryses_attempting_to_ransom_his_daughter_Chryseis_and_Agamemnon_depicted_on_an_Apulian_red-figure_volute-crater_ca_360_BC%E2%80%93350_BCE_by_Painter_of_Athens_pdwc_2185px.jpg">CC0, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 ---
 
 Some definitions:
@@ -47,6 +51,10 @@ Line 77: "bird-reader supreme": it was thought that certain people could read om
 
 Line 210: What does it mean when Athena "speaks" to Achilles?
 
+<figure>
+<img src="../images/iliad-01-athena.jpg" class="smaller" alt="Baroque painting of Achilles reaching for his sword before Agamemnon while Athena swoops down from the clouds" /><figcaption>Giovanni Battista Gaulli, <i>The Quarrel between Agamemnon and Achilles</i>, 1695: Athena descends from the sky to check Achilles' hand. <a href="https://commons.wikimedia.org/wiki/File:Contesa_tra_Achille_ed_Agamennone_-_Gaulli.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 "You couldn't find a mortal on Earth who could fight with them now."
 
 The idea that past times were better than the present is very strange to us now, but it was common in many ages of the past.
@@ -56,9 +64,18 @@ Power and glory given by Zeus himself."
 
 Here we see a foreshadowing of "the divine right of kings."
 
+
+<figure>
+<img src="../images/iliad-01-briseis.jpg" class="smaller" alt="Fresco of the heralds leading the girl Briseis out between tents while Achilles stands apart" /><figcaption>Giovanni Battista Tiepolo, <i>Eurybates and Talthybius Lead Briseis to Agamemnon</i>, 1757, fresco, Villa Valmarana ai Nani, Vicenza. <a href="https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Tiepolo_-_Eurybates_and_Talthybios_Lead_Briseis_to_Agamemmon_-_WGA22334.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 Achilles addresses his mother at the seashore because she is a sea nymph.
 
 Note that both Agamemnon and Menelaus are repeatedly described by their lineage.
+
+<figure>
+<img src="../images/iliad-01-thetis.jpg" class="smaller" alt="Zeus enthroned in the clouds while the sea nymph Thetis kneels and reaches up to touch his chin" /><figcaption>Jean-Auguste-Dominique Ingres, <i>Jupiter and Thetis</i>, 1811, Musée Granet, Aix-en-Provence: Thetis clasps Zeus's knee and touches his chin, the suppliant's gestures, as she begs him to honor her son. <a href="https://commons.wikimedia.org/wiki/File:Jupiter_and_Thetis_(Ingres).jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
 
 Lines 447 to 449: The curious idea that the gods take trips. Zeus won't be back for 12 days! Compare that to the omnipresent God of Christianity and Islam.
 
@@ -69,6 +86,10 @@ Lines 447 to 449: The curious idea that the gods take trips. Zeus won't be back 
 Some definitions:
 
 - **Cronus:** the Titan who was father of Zeus, Hera and Poseidon; Zeus overthrew him to become king of the gods. Homer often calls Zeus "son of Cronus."
+
+<figure>
+<img src="../images/iliad-01-cronus.jpg" class="smaller" alt="An old bearded man with a scythe biting into the chest of a baby" /><figcaption>Peter Paul Rubens, <i>Saturn</i>, 1636–38, Prado, Madrid: Cronus (the Romans' Saturn) devouring one of his children, as he did to keep any of them from overthrowing him. <a href="https://commons.wikimedia.org/wiki/File:Rubens_saturn.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
 - **Sintians:** the people of the island of Lemnos who took care of Hephaestus when Zeus threw him down from Olympus, as Hephaestus recalls near the end of Book 1.
 
 ---
@@ -104,6 +125,10 @@ Some definitions:
 - **Pelops:** Agamemnon's grandfather, father of Atreus. The sceptre passed from Pelops to Atreus, then to Atreus's brother Thyestes, and then to Agamemnon.
 - **Aegis-Holder:** a title of Zeus. The aegis is his terrifying goatskin shield or cape, which he shakes to spread panic; Athena sometimes carries it too.
 
+<figure>
+<img src="../images/iliad-02-hermes.jpg" class="smaller" alt="A young nude man in a winged hat sits holding a staff, with a rooster at his feet" /><figcaption>Hendrick Goltzius, <i>Mercury</i>, 1611, Frans Hals Museum, Haarlem: Hermes (the Romans' Mercury) in his winged cap, with the herald's staff. <a href="https://commons.wikimedia.org/wiki/File:Mercury_by_Hendrick_Goltzius.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 ---
 
 What does it mean that Odysseus's mind is like Zeus's own?
@@ -126,6 +151,10 @@ It is interesting that Homer notes that Thersites is "the ugliest soldier at the
 
 When Thersites razzes Agamemnon, Odysseus threatens to "strip his ass naked."
 
+<figure>
+<img src="../images/iliad-02-thersites.jpg" class="smaller" alt="Drawing of an armored Odysseus raising a staff over a cowering Thersites in a crowded camp" /><figcaption>Niccolò dell'Abbate, <i>Odysseus and Thersites</i>, drawing, 16th century, British Museum. <a href="https://commons.wikimedia.org/wiki/File:Odysseus_and_Thersites_by_Niccol%C3%B2_dell'Abbate_(British_Museum).jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 ---
 
 Some definitions:
@@ -146,6 +175,10 @@ Some definitions:
 - **Ares:** the god of war, son of Zeus and Hera, who fights on the Trojan side; Homer often uses his name to mean war or battle itself.
 - **Skirling:** shrill and piercing, like the sound of bagpipes.
 - **Scamander:** the chief river of the plain of Troy, also called Xanthus by the gods; the Greek army musters in its meadows at the end of Book 2.
+
+<figure>
+<img src="../images/iliad-02-ares.jpg" class="smaller" alt="A bearded, nearly nude man in a helmet sits on a bed with armor at his feet" /><figcaption>Diego Velázquez, <i>Mars</i>, c. 1640, Prado, Madrid: the war god (Homer's Ares) shown at rest and rather weary. <a href="https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_Dios_Marte_(Museo_del_Prado,_1639-41).jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
 
 ---
 
@@ -171,12 +204,20 @@ Line 525: It is interesting that the Muses "know all things."
 
 Line 587: The Greek ships were literally dark because they were smeared with pine resin. It is also a formula Homer uses to get his rhythm working, and makes the ships register as ominous.
 
+<figure>
+<img src="../images/iliad-02-scamander.jpg" class="smaller" alt="Painting of Achilles fighting in a river while river gods rise against him" /><figcaption>Auguste Couder, <i>Achilles Fighting the Rivers Scamander and Simoeis</i>, Louvre. The Scamander, where the Greeks muster in Book 2, will rise up against Achilles himself in Book 21. Photo by Marie-Lan Nguyen, <a href="https://commons.wikimedia.org/wiki/File:Achilles_Xanthos_Simoeis_Couder_decoration_Louvre_INV3379.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 **The two Ajaxes.** The Catalogue of Ships lists two Greek leaders named Ajax, and they are easy to confuse.
 
 - **Great Ajax**, son of Telamon, leads twelve ships from the island of Salamis. He is huge, carries an enormous shield "like a tower," and is the best fighter among the Greeks after Achilles. He is steady and defensive rather than brilliant: he duels Hector in Book 7 and nearly single-handedly holds the Trojans off the ships in Book 15. His later story, his loss of Achilles' armor to Odysseus and his suicide, is not told in the *Iliad*; it is the subject of Sophocles' *Ajax*.
 - **Lesser Ajax**, son of Oileus, leads forty ships of Locrians. Homer says he is "not as great as Telamonian Ajax, but far smaller," that he wears a linen breastplate, and that he is outstanding with the spear and fast on his feet. He is also arrogant and impious: in the later epic tradition he drags Cassandra away from Athena's altar, and on the voyage home Poseidon drowns him for boasting that he escaped the sea in spite of the gods (*Odyssey* 4).
 
 When Homer speaks of "the two Ajaxes" (*Aiantes*), he usually means the pair fighting side by side, the big man and the quick one.
+
+<figure>
+<img src="../images/iliad-02-ajax.jpg" class="smaller" alt="Lesser Ajax seizes Cassandra as she clings to the statue of Athena" /><figcaption>Solomon Joseph Solomon, <i>Ajax and Cassandra</i>, 1886: the Lesser Ajax drags Cassandra from Athena's statue during the sack of Troy. <a href="https://commons.wikimedia.org/wiki/File:Solomon_Ajax_and_Cassandra.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
 
 ## Paris and Menelaus Duel for Helen
 label: Book 3
