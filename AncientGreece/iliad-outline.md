@@ -8,6 +8,12 @@ image: iliad-01.jpg
 position: center 40%
 credit: Peter Paul Rubens, <i>The Wrath of Achilles</i>, c. 1630–35. <a href="https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Wrath_of_Achilles_-_Google_Art_Project.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+Chryses, a priest of Apollo, comes to the Greek camp to ransom his daughter Chryseis, whom Agamemnon has taken as a prize. Agamemnon sends him away with threats, and Apollo, answering his priest's prayer, rains plague on the army for nine days. Achilles calls an assembly, where the prophet Calchas names the cause. Agamemnon agrees to give the girl back, but demands another prize in her place, and in the quarrel that follows he takes Achilles' own prize, Briseis. Achilles nearly draws his sword on him, but Athena holds him back. He withdraws from the fighting and asks his mother, the sea goddess Thetis, to persuade Zeus to give the Trojans the upper hand until the Greeks learn what they have lost. Odysseus returns Chryseis and the plague ends; Zeus grants Thetis's request with a nod, Hera quarrels with him over it, Hephaestus makes peace, and the gods feast and go to bed.
+
+---
+
 What does Homer mean when he says "Which of the immortals set these two at each other's throats?" What kind of a view of human action is behind this question?
 
 How had Agamemnon offended Apollo?
@@ -73,6 +79,12 @@ image: iliad-02.jpg
 position: center 45%
 credit: John Flaxman (engraved by Tommaso Piroli), <i>Jupiter Sends the Pernicious Dream to Agamemnon</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(3)_Flaxman_Ilias_1793,_gestochen_1795,_183_x_252_mm.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+Zeus sends Agamemnon a lying Dream, telling him he can take Troy now. Agamemnon decides to test the army first by proposing that they give up and sail home, and the men stampede for the ships. Prompted by Athena, Odysseus turns them back, coaxing the chieftains and beating the common soldiers into line. When Thersites jeers at Agamemnon, Odysseus thrashes him with the royal staff, to the army's delight. Odysseus reminds them of the omen at Aulis, which promised that Troy would fall in the tenth year, and Nestor advises Agamemnon to marshal the men by tribe and clan. The book closes with the Catalogue of Ships, a long roll call of the Greek contingents and their leaders, followed by a shorter list of the Trojans and their allies.
+
+---
+
 At the end of Book 1, Zeus had been overcome by "sweet sleep." But at the start of Book 2, Zeus is lying awake in the dark.
 
 Note that dreams are concrete things sent to people to bring them messages. But those messages can be meant to deceive them!
@@ -127,6 +139,12 @@ image: iliad-03.jpg
 position: center 35%
 credit: Johann Heinrich Tischbein the Elder, <i>Venus Rescues Paris from His Duel with Menelaus</i>, 1757. <a href="https://commons.wikimedia.org/wiki/File:Venus_rettet_Paris_im_Zweikampf_mit_Menelaos_-_Tischbein_(Gem%C3%A4ldegalerie_Alte_Meister,_Kassel).jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+As the armies close, Paris swaggers out in front, then shrinks back at the sight of Menelaus, the husband he wronged. Shamed by Hector, he offers to settle the war in single combat: the winner takes Helen and her treasure, and the rest make peace. On the walls of Troy, Helen points out the Greek leaders to Priam and the elders, who marvel at her beauty and still wish her gone. Oaths are sworn and the duel begins. Menelaus has the better of it, breaks his sword on Paris's helmet and drags him off by the chin strap, but Aphrodite snaps the strap and whisks Paris away to his bedroom. She forces a scornful Helen to go to him there, while Agamemnon claims the victory on the field.
+
+---
+
 <!-- Your notes on Book 3 go here. -->
 
 ## The Truce Is Broken
@@ -134,6 +152,12 @@ label: Book 4
 image: iliad-04.jpg
 position: center 30%
 credit: John Flaxman (engraved by Tommaso Piroli), <i>The Council of the Gods</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(6)_Flaxman_Ilias_1793,_gestochen_1795,_186_x_358_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+On Olympus, Zeus teases Hera and Athena by suggesting that the war might end in peace. Hera insists that Troy must fall, and Zeus gives way, though he loves the city, in return for a free hand against cities dear to her. Athena goes down in disguise and persuades the Trojan archer Pandarus to shoot at Menelaus, breaking the sworn truce. The wound is slight, and the healer Machaon tends it, but Agamemnon swears that Troy will pay for the broken oath. He moves through the ranks praising some commanders and goading others into battle, among them Odysseus and Diomedes. The armies clash, and the first general slaughter of the poem begins, with the gods urging on both sides.
+
+---
 
 <!-- Your notes on Book 4 go here. -->
 
@@ -143,6 +167,12 @@ image: iliad-05.jpg
 position: center
 credit: Jacques-Louis David, <i>The Combat of Diomedes</i>, 1776. <a href="https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Combat_of_Diomedes,1776_-_Google_Art_Project.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+Athena fills Diomedes with strength and daring, and he storms through the Trojan ranks. Wounded by Pandarus, he prays to her and is healed, and she lets him see the gods on the battlefield, telling him to fight none of them except Aphrodite. He kills Pandarus, crushes Aeneas's hip with a stone, and wounds Aphrodite in the hand when she carries her son away; Apollo saves Aeneas instead. Ares rallies the Trojans, and the Lycian Sarpedon kills Tlepolemus, a son of Heracles. Hera and Athena then come down themselves. With Athena driving his chariot, Diomedes wounds Ares, who flees bellowing to Olympus, where Zeus tells him he is the most hateful of all the gods.
+
+---
+
 <!-- Your notes on Book 5 go here. -->
 
 ## Hector Bids Farewell to Andromache
@@ -150,6 +180,12 @@ label: Book 6
 image: iliad-06.jpg
 position: 45% center
 credit: Jean Restout, <i>The Farewell of Hector and Andromache</i>, 1727. <a href="https://commons.wikimedia.org/wiki/File:Restout_-_Les_adieux_d%E2%80%99Andromaque_et_d%E2%80%99Hector.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+With the Greeks pressing hard, the seer Helenus sends Hector back into the city to have the women pray and offer a robe to Athena; she refuses their prayer. On the field, Diomedes and the Lycian Glaucus meet to fight, discover that their grandfathers were guest-friends, and exchange armour instead, Glaucus giving gold for bronze. In Troy, Hector finds Paris lounging at home and shames him into returning to battle, and speaks gently with Helen. At the Scaean Gates he meets his wife Andromache and their infant son, Astyanax. She begs him to fight from the walls; he answers that honour will not let him, though he foresees the fall of Troy and her slavery. The baby is frightened by his father's crested helmet, and Hector laughs, takes it off, and prays for his son before going back to the war.
+
+---
 
 <!-- Your notes on Book 6 go here. -->
 
@@ -159,6 +195,12 @@ image: iliad-07.jpg
 position: center 40%
 credit: After John Flaxman, <i>Hector and Ajax Separated by the Heralds</i>, colour plate in Alfred J. Church's retelling of the Iliad, 1895. <a href="https://commons.wikimedia.org/wiki/File:Hector_and_Ajax_separated_by_the_Heralds.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+Athena and Apollo arrange a lull in the fighting, and Hector challenges the best of the Greeks to single combat. At first no one answers, until Nestor shames them and nine champions step forward; the lot falls to Ajax. The two fight until nightfall, Ajax getting the better of it, and the heralds part them; they exchange gifts, Hector's sword for Ajax's belt. The Trojan Antenor proposes giving Helen back, but Paris will return only her treasure, and the Greeks refuse the offer. Both sides agree to a truce to burn their dead, and the Greeks, on Nestor's advice, build a wall and dig a trench to protect their ships, which Poseidon resents.
+
+---
+
 <!-- Your notes on Book 7 go here. -->
 
 ## Zeus Turns the Tide Against the Greeks
@@ -166,6 +208,12 @@ label: Book 8
 image: iliad-08.jpg
 position: center
 credit: After John Flaxman, <i>Hera and Athena Going to Assist the Greeks</i>, colour plate in Alfred J. Church's retelling of the Iliad, 1895. <a href="https://commons.wikimedia.org/wiki/File:Her%C3%A9_and_Athen%C3%A9_going_to_assist_the_Greeks.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+Zeus forbids the gods to take part in the war and watches from Mount Ida. At midday he weighs the fates of the two armies on his golden scales, and the Greeks' fate sinks. His thunderbolts drive them back toward their ships. Diomedes rescues the old Nestor, but a thunderbolt turns him back too, and Teucer, shooting arrows from behind his half-brother Ajax's shield, is felled by Hector with a rock. Hera and Athena set out to help the Greeks, but Zeus sends Iris to turn them back with threats. He declares that Hector will not stop until Achilles rises to fight over the body of Patroclus. As night falls, the Trojans camp out on the plain, close to the Greek ships, and their watch-fires burn like stars.
+
+---
 
 <!-- Your notes on Book 8 go here. -->
 
@@ -175,6 +223,12 @@ image: iliad-09.jpg
 position: center
 credit: Jean-Auguste-Dominique Ingres, <i>Achilles Receiving the Envoys of Agamemnon</i>, 1801. <a href="https://commons.wikimedia.org/wiki/File:Jean-Auguste-Dominique_Ingres_-_Achilles_Receiving_the_Ambassadors_of_Agamemnon,_1801.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+In despair, Agamemnon proposes giving up the war. Diomedes refuses to leave, and Nestor urges Agamemnon to make amends to Achilles. Agamemnon offers enormous gifts: Briseis returned untouched, gold, horses and women, one of his daughters in marriage, and seven cities. Odysseus, Ajax and the old tutor Phoenix take the offer to Achilles, who receives them kindly. But he rejects it, saying that no gifts can buy back a life and that he has the choice of two fates: to die young at Troy with undying glory, or to go home to a long and obscure life. Phoenix pleads with him, telling the story of Meleager, who held out too long against his people's pleas. Ajax rebukes Achilles bluntly. Achilles softens only so far as to say he will not fight until Hector reaches his own ships and sets them on fire.
+
+---
+
 <!-- Your notes on Book 9 go here. -->
 
 ## Odysseus and Diomedes Raid by Night
@@ -182,6 +236,12 @@ label: Book 10
 image: iliad-10.jpg
 position: center
 credit: Darius Painter, <i>Odysseus and Diomedes Stealing the Horses of Rhesus</i>, red-figure volute krater, 340s BC, Antikensammlung Berlin. <a href="https://commons.wikimedia.org/wiki/File:Rhesos_krater_Antikensammlung_Berlin_1984.39.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+That night, unable to sleep, Agamemnon and Menelaus rouse the other leaders, and Nestor asks for a volunteer to spy on the Trojans. Diomedes goes, choosing Odysseus as his companion. The Trojans have had the same idea, and send out Dolon, who was promised Achilles' horses as his reward. Odysseus and Diomedes catch him, get him to tell them everything about the Trojan camp, and then Diomedes kills him. Acting on his information, they creep into the camp of the newly arrived Thracians, kill their king Rhesus and twelve of his men in their sleep, and drive off his splendid horses back to the Greek camp.
+
+---
 
 <!-- Your notes on Book 10 go here. -->
 
@@ -191,6 +251,12 @@ image: iliad-11.jpg
 position: center 40%
 credit: John Flaxman (engraved by Tommaso Piroli), <i>Discord Sent by Jove to the Greek Ships</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(16)_Flaxman_Ilias_1795,_Zeichnung_1793,_183_x_244_mm_mm.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+Agamemnon fights brilliantly at dawn, until he is wounded and has to leave the field. Hector, told by Zeus to hold back until then, now attacks in force. One after another the Greek champions are wounded and withdraw: Diomedes, shot in the foot by Paris; Odysseus, surrounded and rescued by Ajax and Menelaus; the healer Machaon; and Eurypylus. Ajax retreats step by step, like a stubborn donkey being beaten out of a field. Watching from his ship, Achilles sends Patroclus to find out who has been wounded. Nestor tells Patroclus a long story of his own youthful exploits and urges him to persuade Achilles to fight, or else to borrow his armour and lead the Myrmidons himself. On his way back, Patroclus stops to tend the wounded Eurypylus.
+
+---
+
 <!-- Your notes on Book 11 go here. -->
 
 ## Hector Storms the Wall
@@ -198,6 +264,12 @@ label: Book 12
 image: iliad-12.jpg
 position: center
 credit: John Flaxman (engraved by Tommaso Piroli), <i>Polydamas Advising Hector at the Trench</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(17)_Flaxman_Ilias_1795,_Zeichnung_1793,_187_x_363_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+The poet looks ahead to the day when Poseidon and Apollo will wash away the Greek wall after the war. Now the Trojans storm it. An eagle flies over carrying a snake, which bites it and is dropped, and Polydamas reads this as a warning to retreat. Hector scorns him: "One omen is best: to fight for one's country." Sarpedon explains to Glaucus why kings must fight in the front ranks, since they are honoured above other men, and since, if they must die someday anyway, they might as well win glory. Sarpedon tears down part of the battlements, Hector smashes the gate with a boulder, and the Trojans pour through toward the ships.
+
+---
 
 <!-- Your notes on Book 12 go here. -->
 
@@ -207,6 +279,12 @@ image: iliad-13.jpg
 position: center 40%
 credit: John Flaxman (engraved by Tommaso Piroli), <i>Neptune in His Chariot</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(18)_Flaxman_Ilias_1795,_Zeichnung_1793,_189_x_341_mm.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+While Zeus looks away, Poseidon comes from the sea in the guise of the prophet Calchas and puts heart into the two Ajaxes and the rest of the Greeks. The battle by the ships rages on. The Cretan king Idomeneus, with his comrade Meriones, kills one Trojan after another, including Othryoneus, who had been promised Priam's daughter Cassandra. Menelaus kills Peisander. Polydamas persuades Hector to regroup his scattered forces; Hector finds many of his leaders dead or wounded and rebukes Paris, who brings him back to the fight. Ajax and Hector trade taunts, and an eagle on the right is taken as a good omen for the Greeks.
+
+---
+
 <!-- Your notes on Book 13 go here. -->
 
 ## Hera Beguiles Zeus
@@ -214,6 +292,12 @@ label: Book 14
 image: iliad-14.jpg
 position: center 35%
 credit: Andries Cornelis Lens, <i>Zeus and Hera on Mount Ida</i>, 1775. <a href="https://commons.wikimedia.org/wiki/File:Andries_Cornelius_Lens_-_Zeus_wird_von_Hera_auf_dem_Berg_Ida_eingeschl%C3%A4fert_-_GG_1367_-_Kunsthistorisches_Museum.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+Nestor meets the wounded kings, Agamemnon, Odysseus and Diomedes, and Agamemnon once again proposes flight, until Odysseus rebukes him. Hera, meanwhile, decides to put Zeus out of the way. She borrows Aphrodite's embroidered band, which holds all the powers of love and desire, and bribes Sleep to help her by promising him one of the Graces as a wife. On Mount Ida she seduces Zeus, who wraps them in a golden cloud, and he falls asleep. Poseidon then leads the Greeks openly. Ajax strikes Hector down with a stone, Hector is carried from the field unconscious, and the Trojans are routed.
+
+---
 
 <!-- Your notes on Book 14 go here. -->
 
@@ -223,6 +307,12 @@ image: iliad-15.jpg
 position: center
 credit: John Flaxman (engraved by Tommaso Piroli), <i>Ajax Defending the Greek Ships</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(20)_Flaxman_Ilias_1795,_Zeichnung_1793,_194_x_338_mm.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+Zeus wakes, sees the Trojans in flight and Hector wounded, and furiously threatens Hera. He tells her what is coming: Hector will drive the Greeks to their ships, Patroclus will be killed, Achilles will kill Hector, and Troy will fall. Iris orders Poseidon out of the battle, and he goes, grumbling that he and Zeus are equals. Apollo revives Hector, shakes the aegis to terrify the Greeks, and knocks down part of their wall, and Patroclus, seeing the Trojans pour through, hurries back to Achilles. The Trojans reach the ships, Zeus snaps Teucer's bowstring, and Ajax, leaping from deck to deck, holds them off with a long pike. Hector seizes the stern of a ship and calls for fire.
+
+---
+
 <!-- Your notes on Book 15 go here. -->
 
 ## Patroclus Fights and Dies
@@ -230,6 +320,12 @@ label: Book 16
 image: iliad-16.jpg
 position: center 45%
 credit: Euphronios (painter) and Euxitheos (potter), <i>Sleep and Death Carry the Body of Sarpedon</i>, Attic red-figure calyx krater, c. 515 BC. <a href="https://commons.wikimedia.org/wiki/File:Euphronios_krater_side_A_MET_L.2006.10.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+Patroclus begs Achilles to let him lead the Myrmidons in Achilles' armour. Achilles agrees, but tells him only to save the ships and not to attack Troy itself. As a Greek ship goes up in flames, Patroclus charges out and drives the Trojans from the camp. He kills the Lycian king Sarpedon, Zeus's own son. Zeus considers saving him, but Hera persuades him to let fate take its course, and he has Sleep and Death carry the body home. Forgetting Achilles' warning, Patroclus pursues the Trojans to the walls of Troy, until Apollo stuns him and strips off his armour, Euphorbus wounds him, and Hector finishes him off. As he dies, Patroclus tells Hector that he too will soon die, at Achilles' hands.
+
+---
 
 <!-- Your notes on Book 16 go here. -->
 
@@ -239,6 +335,12 @@ image: iliad-17.jpg
 position: center
 credit: Diana Mantuana after Giulio Romano, <i>Menelaus Holding the Body of Patroclus</i>, 16th century. <a href="https://commons.wikimedia.org/wiki/File:Menelaus_Holding_the_Body_of_Patroclus.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+Menelaus kills Euphorbus as he tries to strip Patroclus's body, and a long and desperate fight for the corpse begins. Hector takes Achilles' armour from Patroclus and puts it on, and Zeus, watching, pities him, knowing he will not live to come home in it. Ajax and Menelaus stand over the body against wave after wave of Trojans. Achilles' immortal horses stand apart and weep for their driver, and Zeus regrets that he ever gave such creatures to a mortal. At last Menelaus sends Antilochus to tell Achilles that Patroclus is dead. Menelaus and Meriones carry the body toward the ships, while the two Ajaxes hold off the Trojans behind them.
+
+---
+
 <!-- Your notes on Book 17 go here. -->
 
 ## Hephaestus Forges a Shield for Achilles
@@ -246,6 +348,12 @@ label: Book 18
 image: iliad-18.jpg
 position: center 40%
 credit: Antonio Balestra, <i>Vulcan Giving Thetis Armour for Achilles</i>, c. 1710–20. <a href="https://commons.wikimedia.org/wiki/File:Antonio_Balestra_(1666-1740)_-_Vulcan_Giving_Thetis_Armour_for_Achilles_-_RCIN_404980_-_Royal_Collection.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+Antilochus brings Achilles the news, and Achilles throws himself in the dust in grief. Thetis and her sea nymphs come up from the sea to mourn with him. He resolves to kill Hector, even though she tells him that his own death will soon follow. Unarmed, he stands at the trench with a flame from Athena blazing around his head and shouts three times, and the Trojans panic, letting the Greeks recover the body. Hector rejects Polydamas's advice to retreat into the city. Thetis goes to Hephaestus, who forges new armour for her son, above all a great shield. On it he shows the earth, the sea and the heavens; a city at peace, with a wedding and a trial over the price of a man's death; a city at war; ploughing, harvest and vintage; herds, a dance, and the river Ocean running around the rim.
+
+---
 
 <!-- Your notes on Book 18 go here. -->
 
@@ -255,6 +363,12 @@ image: iliad-19.jpg
 position: center
 credit: Near the Tyrrhenian Group, <i>Thetis Gives Achilles His New Armor</i>, Attic black-figure hydria, c. 575–550 BC, Louvre. <a href="https://commons.wikimedia.org/wiki/File:Hydria_Achilles_weapons_Louvre_E869.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+Thetis brings Achilles his new armour and preserves Patroclus's body from decay. Achilles calls an assembly and renounces his anger. Agamemnon admits his wrong but blames Ate, the goddess of blind folly, together with Zeus and the Furies, for having taken his wits, and hands over the promised gifts and Briseis, who mourns over Patroclus. Achilles wants to fight at once, but Odysseus insists that the army must eat first. Achilles refuses food himself, and Athena secretly nourishes him with nectar and ambrosia. As he arms and mounts his chariot, his horse Xanthus, given a voice by Hera, warns him that his death is near. Achilles answers that he knows it, and drives into battle.
+
+---
+
 <!-- Your notes on Book 19 go here. -->
 
 ## Achilles Returns to Battle
@@ -262,6 +376,12 @@ label: Book 20
 image: iliad-20.jpg
 position: center
 credit: John Flaxman (engraved by Tommaso Piroli), <i>The Gods Descend to Battle</i>, 1793 (engraved 1795). <a href="https://commons.wikimedia.org/wiki/File:(28)_Flaxman_Ilias_1793,_gestochen_1795,_192_x_343_mm.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+Zeus summons the gods to an assembly and lets them join the fighting, for fear that Achilles in his fury will take Troy before its time. The gods take sides, and the earth shakes so violently that Hades fears his realm will be laid open. Apollo urges Aeneas to face Achilles. After a long exchange in which Aeneas recites his family tree, they fight, and Poseidon, though he favours the Greeks, snatches Aeneas away, because he is destined to survive and rule the Trojans. Achilles kills many Trojans, among them Polydorus, Priam's youngest son. When Hector comes to face him, Apollo hides Hector in a mist, and Achilles rages on.
+
+---
 
 <!-- Your notes on Book 20 go here. -->
 
@@ -271,6 +391,12 @@ image: iliad-21.jpg
 position: center 40%
 credit: Auguste Couder, <i>Achilles Fighting the Rivers Xanthus and Simois</i>, 1819, Louvre. <a href="https://commons.wikimedia.org/wiki/File:Achilles_Xanthos_Simoeis_Couder_decoration_Louvre_INV3379.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+Achilles drives half the Trojans into the river Scamander and fills it with corpses. He takes twelve young men alive, to be killed at Patroclus's funeral, and kills Priam's son Lycaon, who begs for his life, telling him that Patroclus died, and so must he. The river god, choked with bodies, complains and then rises against Achilles, nearly drowning him, until Hera sends Hephaestus to boil the river into submission with fire. The gods then fight among themselves: Athena fells Ares and Aphrodite with stones, Poseidon challenges Apollo, who declines to fight his uncle for the sake of mortals, and Hera boxes Artemis's ears. Apollo, disguised as the Trojan Agenor, lures Achilles away so the fleeing Trojans can reach the safety of the city.
+
+---
+
 <!-- Your notes on Book 21 go here. -->
 
 ## Achilles Kills Hector
@@ -278,6 +404,12 @@ label: Book 22
 image: achilles-hector.jpg
 position: center 40%
 credit: Peter Paul Rubens, <i>Achilles Defeating Hector</i>, c. 1630. <a href="https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Achille_vainqueur_d%27Hector_01.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+The Trojans shelter inside the walls, but Hector stays outside the Scaean Gates. His father Priam and mother Hecuba beg him to come in, but he is ashamed to face the people after ignoring Polydamas's advice. As Achilles approaches, Hector's nerve fails and he runs, and Achilles chases him three times around the walls. Zeus weighs their fates on his golden scales, and Hector's sinks. Athena, disguised as Hector's brother Deiphobus, tricks him into standing to fight, then vanishes. Hector asks that the winner return the loser's body; Achilles refuses, and drives his spear through Hector's throat. Dying, Hector foretells Achilles' death at the hands of Paris and Apollo. Achilles drags the body behind his chariot before the eyes of Troy, and Priam, Hecuba and Andromache lament.
+
+---
 
 <!-- Your notes on Book 22 go here. -->
 
@@ -287,6 +419,12 @@ image: iliad-23.jpg
 position: 55% center
 credit: Jacques-Louis David, <i>The Funeral of Patroclus</i>, 1778. <a href="https://commons.wikimedia.org/wiki/File:JL_David_Les_fun%C3%A9railles_de_Patrocle.jpg">Public domain, via Wikimedia Commons</a>.
 
+### Summary
+
+That night Patroclus's ghost comes to Achilles in a dream and asks to be buried quickly, and to have their bones lie in the same urn. Achilles builds a huge pyre, cuts his hair as an offering, and slaughters animals and the twelve Trojan captives on it. When the fire is slow to catch, the winds come at his prayer to fan it. Achilles then holds funeral games, generously giving prizes to the contestants. Antilochus wins second place in the chariot race by a reckless trick on Menelaus, and is reconciled with him; Ajax and Odysseus wrestle to a draw; and Ajax son of Oileus slips in dung in the footrace, letting Odysseus win. Finally, Achilles awards Agamemnon first prize in the spear-throw without a contest.
+
+---
+
 <!-- Your notes on Book 23 go here. -->
 
 ## Priam Ransoms Hector's Body
@@ -294,5 +432,11 @@ label: Book 24
 image: iliad-24.jpg
 position: center 40%
 credit: Alexander Ivanov, <i>Priam Asking Achilles to Return Hector's Body</i>, 1824. <a href="https://commons.wikimedia.org/wiki/File:Alexandr_Ivanov_005.jpg">Public domain, via Wikimedia Commons</a>.
+
+### Summary
+
+Every day Achilles drags Hector's body around Patroclus's tomb, and every day Apollo protects it from harm. The gods, troubled by this, send Thetis to tell Achilles to accept a ransom, and Iris to tell Priam to bring one. Guided through the night by Hermes, the old king enters Achilles' hut, clasps his knees, and kisses the hands that killed his sons, asking him to remember his own father, Peleus. The two weep together, Priam for Hector, Achilles for his father and Patroclus. Achilles tells him of the two jars of good and evil that Zeus deals out to mortals, they eat together, and he grants an eleven-day truce for Hector's funeral. Andromache, Hecuba and Helen lead the laments, and the poem ends: "And so the Trojans buried Hector, breaker of horses."
+
+---
 
 <!-- Your notes on Book 24 go here. -->
