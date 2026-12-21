@@ -174,7 +174,7 @@ Line 587: The Greek ships were literally dark because they were smeared with pin
 **The two Ajaxes.** The Catalogue of Ships lists two Greek leaders named Ajax, and they are easy to confuse.
 
 - **Great Ajax**, son of Telamon, leads twelve ships from the island of Salamis. He is huge, carries an enormous shield "like a tower," and is the best fighter among the Greeks after Achilles. He is steady and defensive rather than brilliant: he duels Hector in Book 7 and nearly single-handedly holds the Trojans off the ships in Book 15. His later story, his loss of Achilles' armor to Odysseus and his suicide, is not told in the *Iliad*; it is the subject of Sophocles' *Ajax*.
-- **Lesser Ajax**, son of Oileus, leads forty ships of Locrians. Homer says he is "not as great as Telamonian Ajax, but far smaller," that he wears a linen breastplate, and that he is outstanding with the spear and fast on his feet. He is also arrogant and impious: during the sack of Troy he drags Cassandra away from Athena's altar, and on the voyage home Poseidon drowns him for boasting that he escaped the sea in spite of the gods (*Odyssey* 4).
+- **Lesser Ajax**, son of Oileus, leads forty ships of Locrians. Homer says he is "not as great as Telamonian Ajax, but far smaller," that he wears a linen breastplate, and that he is outstanding with the spear and fast on his feet. He is also arrogant and impious: in the later epic tradition he drags Cassandra away from Athena's altar, and on the voyage home Poseidon drowns him for boasting that he escaped the sea in spite of the gods (*Odyssey* 4).
 
 When Homer speaks of "the two Ajaxes" (*Aiantes*), he usually means the pair fighting side by side, the big man and the quick one.
 
