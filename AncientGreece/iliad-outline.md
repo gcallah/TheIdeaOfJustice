@@ -137,6 +137,40 @@ Some definitions:
 
 The Greeks have now been besieging Troy for 9 years.
 
+---
+
+Some definitions:
+
+- **Gerenian rider:** a standing epithet of Nestor, the old king of Pylos, usually explained by Gerenia in Messenia, where he was said to have been raised. "Rider" (or "horseman") marks him as a charioteer of the old school.
+- **Argives:** one of Homer's three names for the Greeks at Troy, along with Achaeans and Danaans; strictly, the people of Argos and the country around it in the Peloponnese.
+- **Ares:** the god of war, son of Zeus and Hera, who fights on the Trojan side; Homer often uses his name to mean war or battle itself.
+- **Skirling:** shrill and piercing, like the sound of bagpipes.
+- **Scamander:** the chief river of the plain of Troy, also called Xanthus by the gods; the Greek army musters in its meadows at the end of Book 2.
+
+---
+
+"Unless he has spent the night with some Trojan's wife"
+
+The Greeks are not shy about using sex as a tool of domination.
+
+"Divide the men by tribes and clans."
+
+This is a clan-oriented society.
+
+"The dogs and birds will have him by nightfall."
+
+His corpse will be eaten by animals.
+
+"And each made a sacrifice to his favorite god."
+
+The prayer from line 440 to 449 probably strikes most modern ears as strange.
+
+"To die in battle was sweeter than going home."
+
+Line 525: It is interesting that the Muses "know all things."
+
+Line 587: The Greek ships were literally dark because they were smeared with pine resin. It is also a formula Homer uses to get his rhythm working, and makes the ships register as ominous.
+
 ## Paris and Menelaus Duel for Helen
 label: Book 3
 image: iliad-03.jpg
