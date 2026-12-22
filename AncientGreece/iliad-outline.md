@@ -55,6 +55,10 @@ Line 210: What does it mean when Athena "speaks" to Achilles?
 <img src="../images/iliad-01-athena.jpg" class="smaller" alt="Baroque painting of Achilles reaching for his sword before Agamemnon while Athena swoops down from the clouds" /><figcaption>Giovanni Battista Gaulli, <i>The Quarrel between Agamemnon and Achilles</i>, 1695: Athena descends from the sky to check Achilles' hand. <a href="https://commons.wikimedia.org/wiki/File:Contesa_tra_Achille_ed_Agamennone_-_Gaulli.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
 </figure>
 
+<figure>
+<img src="../images/iliad-01-athena-fresco.jpg" class="smaller" alt="Fragment of a Roman wall painting: Achilles strides forward drawing his sword while Athena, with shield and spear, grips him from behind" /><figcaption>The same moment in a Roman wall painting from Pompeii (House of the Dioscuri), now in the National Archaeological Museum, Naples: Achilles draws his sword, and Athena, standing behind him with shield and spear, takes hold of him. Photo by ArchaiOptix, <a href="https://commons.wikimedia.org/wiki/File:Wall_painting_-_Achilles_restrained_by_Athena_-_Pompeii_(VI_9_6-7)_-_Napoli_MAN_9104.jpg">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
+</figure>
+
 "You couldn't find a mortal on Earth who could fight with them now."
 
 The idea that past times were better than the present is very strange to us now, but it was common in many ages of the past.
@@ -214,6 +218,10 @@ Line 587: The Greek ships were literally dark because they were smeared with pin
 - **Lesser Ajax**, son of Oileus, leads forty ships of Locrians. Homer says he is "not as great as Telamonian Ajax, but far smaller," that he wears a linen breastplate, and that he is outstanding with the spear and fast on his feet. He is also arrogant and impious: in the later epic tradition he drags Cassandra away from Athena's altar, and on the voyage home Poseidon drowns him for boasting that he escaped the sea in spite of the gods (*Odyssey* 4).
 
 When Homer speaks of "the two Ajaxes" (*Aiantes*), he usually means the pair fighting side by side, the big man and the quick one.
+
+<figure>
+<img src="../images/iliad-02-dice.jpg" class="smaller" alt="Black-figure vase painting of two armed warriors bent over a board game" /><figcaption>Exekias, Achilles and Great Ajax playing a board game, Athenian black-figure amphora, c. 540–530 B.C., Vatican Museums. Achilles is on the left, still wearing his helmet; Ajax has set his aside. Photo by Daderot, <a href="https://commons.wikimedia.org/wiki/File:Achilles_and_Ajax_playing_dice,_detail,_Attic_black-figured_amphora,_signed_by_Exekias_as_both_painter_and_potter,_540-530_BC,_inv._16757_-_Museo_Gregoriano_Etrusco_-_Vatican_Museums_-_DSC01051_(cropped).jpg">public domain</a>, via Wikimedia Commons.</figcaption>
+</figure>
 
 <figure>
 <img src="../images/iliad-02-ajax.jpg" class="smaller" alt="Lesser Ajax seizes Cassandra as she clings to the statue of Athena" /><figcaption>Solomon Joseph Solomon, <i>Ajax and Cassandra</i>, 1886: the Lesser Ajax drags Cassandra from Athena's statue during the sack of Troy. <a href="https://commons.wikimedia.org/wiki/File:Solomon_Ajax_and_Cassandra.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
