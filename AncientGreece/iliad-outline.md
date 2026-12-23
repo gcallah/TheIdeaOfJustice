@@ -265,6 +265,10 @@ credit: Johann Heinrich Tischbein the Elder, <i>Venus Rescues Paris from His Due
 
 As the armies close, Paris swaggers out in front, then shrinks back at the sight of Menelaus, the husband he wronged. Shamed by Hector, he offers to settle the war in single combat: the winner takes Helen and her treasure, and the rest make peace. On the walls of Troy, Helen points out the Greek leaders to Priam and the elders, who marvel at her beauty and still wish her gone. Oaths are sworn and the duel begins. Menelaus has the better of it, breaks his sword on Paris's helmet and drags him off by the chin strap, but Aphrodite snaps the strap and whisks Paris away to his bedroom. She forces a scornful Helen to go to him there, while Agamemnon claims the victory on the field.
 
+<figure>
+<img src="../images/iliad-03-helen.jpg" class="smaller" alt="Helen, wrapped in a white and gold robe, walks along the walls of Troy with two attendants" /><figcaption>Frederic Leighton, <i>Helen on the Walls of Troy</i>: Helen goes out to the walls to watch the duel, with her attendants behind her. <a href="https://commons.wikimedia.org/wiki/File:Frederic_Leighton_-_Helen_On_The_Walls_Of_Troy.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 ---
 
 ### Justice in Book 3
@@ -296,6 +300,11 @@ Some definitions:
 - **Son of Laomedon:** Priam. Laomedon, his father, was king of Troy before him.
 - **Helios:** the Sun, invoked as a witness to the oaths because he sees and hears everything.
 - **Bronze-kneed Greeks:** the Greeks in their bronze greaves, armor covering the shins and knees.
+
+
+<figure>
+<img src="../images/iliad-03-amazons.jpg" alt="Greek warriors fighting Amazons, painted in orange figures on a black vase" /><figcaption>Greeks battle Amazons on an Athenian red-figure calyx-krater (a bowl for mixing wine and water) by the Painter of the Berlin Hydria, c. 460&ndash;450 BC. The Metropolitan Museum of Art, New York. <a href="https://commons.wikimedia.org/wiki/File:Terracotta_calyx-krater_(bowl_for_mixing_wine_and_water)_MET_DP116942.jpg">CC0, via Wikimedia Commons</a>.</figcaption>
+</figure>
 
 ---
 
