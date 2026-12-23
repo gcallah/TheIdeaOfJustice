@@ -7,9 +7,9 @@ Usage: bin/outline SECTION/NAME-outline.md
 
 This writes a list of the episodes (the contents) and one page per
 episode, SECTION/NAME-01.html, NAME-02.html, ..., each with the episode's
-picture as its background and "Previous" / "Next" links at the bottom (the
-left and right arrow keys follow them too). The first episode's "Previous"
-and the last one's "Next" lead back to the contents.
+picture as its background and "Previous" / "Contents" / "Next" links at the
+bottom (the left and right arrow keys follow Previous and Next). The first
+episode has no "Previous" and the last no "Next".
 
 The contents go on a page of their own, SECTION/NAME-outline.html, unless
 the outline says "contents: book": then they go on the book's own page,
@@ -238,12 +238,12 @@ def main():
             prev = nav_link(pages[i - 1], "prev",
                             "&larr; " + esc(episodes[i - 1]["headline"]))
         else:
-            prev = nav_link(contents, "prev", "&larr; Contents")
+            prev = ""
         if i + 1 < len(episodes):
             nxt = nav_link(pages[i + 1], "next",
                            esc(episodes[i + 1]["headline"]) + " &rarr;")
         else:
-            nxt = nav_link(contents, "next", "Contents &rarr;")
+            nxt = ""
         label = ep.get("label")
         kicker = '        <p class="label">%s &middot; %s</p>\n' % (
             esc_title, esc(label)) if label else ""
@@ -255,9 +255,9 @@ def main():
                     markdown("\n".join(ep["body"])) +
                     '        <nav class="slides">\n'
                     '            <span class="prev">%s</span>\n'
-                    '            <span class="contents"><a href="%s">%d / %d</a></span>\n'
+                    '            <span class="contents"><a href="%s">Contents</a></span>\n'
                     '            <span class="next">%s</span>\n'
-                    "        </nav>\n" % (prev, contents, i + 1, len(episodes), nxt) +
+                    "        </nav>\n" % (prev, contents, nxt) +
                     "    </main>\n    <footer>\n"
                     "        Background: %s\n        <br>%s\n    </footer>\n"
                     "</body>\n</html>\n" % (ep["credit"], HOME_LINK))
