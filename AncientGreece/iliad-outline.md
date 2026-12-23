@@ -263,7 +263,37 @@ Here justice looks like an agreed procedure, a way for two sides to end a disput
 
 ### Notes and Definitions
 
-<!-- Your notes on Book 3 go here. -->
+69: "We don't get to choose what the gods give us, you know,
+And we can't just toss their gifts aside."
+
+103: "Whichever of us is due to die, let him die."
+The idea of fate.
+
+111: "An old man looks ahead and behind."
+
+125: What does it mean for a god or goddess to appear "disguised" as a human?
+
+---
+
+Some definitions:
+
+- **Cow-eyed:** large-eyed (Greek *boōpis*), a compliment; usually Hera's epithet, here given to Helen's handmaid Clymene.
+- **Amazons:** a race of warrior women; Priam recalls fighting them in Phrygia when he was young.
+- **Son of Laomedon:** Priam. Laomedon, his father, was king of Troy before him.
+- **Helios:** the Sun, invoked as a witness to the oaths because he sees and hears everything.
+- **Bronze-kneed Greeks:** the Greeks in their bronze greaves, armor covering the shins and knees.
+
+---
+
+172-173: "You are not to blame
+For this war with the Greeks. The gods are."
+What sort of understanding of human action do we see here?
+
+331: "whose death is destined"
+Fate again
+
+369: "half-mad with jealousy"
+These soldiers watching *wish* they were fighting.
 
 ## The Truce Is Broken
 label: Book 4
