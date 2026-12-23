@@ -20,7 +20,7 @@ Chryses, a priest of Apollo, comes to the Greek camp to ransom his daughter Chry
 
 The *Iliad* opens with a quarrel about who deserves what. The army has given Achilles the captive Briseis as his prize of honor (*geras*), a public sign of his worth. When Agamemnon must give up his own prize, he takes Achilles' instead, because he is the more powerful king. Achilles complains that he does most of the fighting while Agamemnon takes the larger share. Ask yourself: is a prize the army awarded something a king may take back? Is Agamemnon's power the same thing as a right?
 
-Notice too that the whole crisis begins with a wrong done to a suppliant. Chryses comes humbly, with ransom, to ask for his daughter, and Agamemnon drives him off with threats. Apollo answers the wrong with a plague. Watch also the staff Achilles swears by: Homer calls it the staff carried by the judges "who guard the laws (*themistes*) that come from Zeus." Justice is in this poem from its first scene.
+Notice too that the whole crisis begins with a wrong done to a suppliant. Chryses comes humbly, with ransom, to ask for his daughter, and Agamemnon drives him off with threats. Apollo answers the wrong with a plague. Watch also the staff Achilles swears by: Homer calls it the staff carried by the judges "who guard the laws (*themistes*) that come from Zeus."
 
 ---
 
