@@ -34,6 +34,8 @@ followed by a colon (and perhaps a definition). The list is placed as a
 Markdown list, "- **term:** definition", set off by a horizontal rule
 above and below, and the terms with no
 definition yet are printed as "to define: ..." so they can be filled in.
+A number or two numbers joined by a dash before the colon ("172-173:")
+is always a line number, never a term; it ends the list.
 """
 import re
 import subprocess
@@ -225,7 +227,8 @@ def placed(text, body):
 DEFS = re.compile(r"^\s*some definitions\s*:\s*$", re.I)
 TERM = re.compile(r"^\s*(?:[-*]\s*)?(?:\*\*)?([^:*]{1,60}?)(?:\*\*)?\s*:"
                   r"(?:\*\*)?\s*(.*?)\s*$")
-LINENO = re.compile(r"^\s*(?:lines?\s*)?\d", re.I)
+# A number, or two joined by a dash ("172-173"), perhaps after "Line".
+LINENO = re.compile(r"^\s*(?:lines?\s*)?\d+(?:\s*[-\u2013]\s*\d+)?\s*$", re.I)
 
 
 def definitions(text):
