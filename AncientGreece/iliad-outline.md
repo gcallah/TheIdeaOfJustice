@@ -2,6 +2,7 @@
 book: iliad.html
 contents: book
 assigned: 1 2 3 4 6 7 9 16 18 19 22 23 24
+others: They should read the summaries for the Books not read in full so they can follow the plot of the poem.
 
 ## Achilles Retreats to His Tent
 label: Book 1

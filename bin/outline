@@ -44,7 +44,8 @@ The Markdown looks like this:
 - "assigned: 1 2 3 ..." (optional, under the title) lists the episode
   numbers students must read: they show brighter in the contents, and a
   sentence under the list names them ("Students are expected to read
-  Books 1, 2 and 3 this semester.").
+  Books 1, 2 and 3 this semester."). "others:" (optional) adds a sentence
+  after that one, such as what to do about the rest.
 
 Edit the Markdown, not the HTML: running this again overwrites the pages.
 Requires pandoc.
@@ -190,7 +191,9 @@ def main():
         noun = (first[0] if len(first) > 1 else "Episode") + ("s" if len(nums) > 1 else "")
         listed = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
         note = ('<p class="assigned-note">Students are expected to read %s %s '
-                'this semester.</p>\n' % (esc(noun), esc(listed)))
+                'this semester.%s</p>\n'
+                % (esc(noun), esc(listed),
+                   " " + meta["others"] if meta.get("others") else ""))
     if on_book:
         marks = re.compile(r"( *)<!-- outline -->\n.*?<!-- /outline -->\n", re.S)
         m = marks.search(book_html)
