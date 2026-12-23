@@ -55,10 +55,6 @@ Line 210: What does it mean when Athena "speaks" to Achilles?
 <img src="../images/iliad-01-athena.jpg" class="smaller" alt="Baroque painting of Achilles reaching for his sword before Agamemnon while Athena swoops down from the clouds" /><figcaption>Giovanni Battista Gaulli, <i>The Quarrel between Agamemnon and Achilles</i>, 1695: Athena descends from the sky to check Achilles' hand. <a href="https://commons.wikimedia.org/wiki/File:Contesa_tra_Achille_ed_Agamennone_-_Gaulli.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
 </figure>
 
-<figure>
-<img src="../images/iliad-01-athena-fresco.jpg" class="smaller" alt="Fragment of a Roman wall painting: Achilles strides forward drawing his sword while Athena, with shield and spear, grips him from behind" /><figcaption>The same moment in a Roman wall painting from Pompeii (House of the Dioscuri), now in the National Archaeological Museum, Naples: Achilles draws his sword, and Athena, standing behind him with shield and spear, takes hold of him. Photo by ArchaiOptix, <a href="https://commons.wikimedia.org/wiki/File:Wall_painting_-_Achilles_restrained_by_Athena_-_Pompeii_(VI_9_6-7)_-_Napoli_MAN_9104.jpg">CC BY-SA 4.0</a>, via Wikimedia Commons.</figcaption>
-</figure>
-
 "You couldn't find a mortal on Earth who could fight with them now."
 
 The idea that past times were better than the present is very strange to us now, but it was common in many ages of the past.
