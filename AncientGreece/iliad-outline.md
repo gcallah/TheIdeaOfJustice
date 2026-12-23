@@ -16,6 +16,14 @@ Chryses, a priest of Apollo, comes to the Greek camp to ransom his daughter Chry
 
 ---
 
+### Justice in Book 1
+
+The *Iliad* opens with a quarrel about who deserves what. The army has given Achilles the captive Briseis as his prize of honor (*geras*), a public sign of his worth. When Agamemnon must give up his own prize, he takes Achilles' instead, because he is the more powerful king. Achilles complains that he does most of the fighting while Agamemnon takes the larger share. Ask yourself: is a prize the army awarded something a king may take back? Is Agamemnon's power the same thing as a right?
+
+Notice too that the whole crisis begins with a wrong done to a suppliant. Chryses comes humbly, with ransom, to ask for his daughter, and Agamemnon drives him off with threats. Apollo answers the wrong with a plague. Watch also the staff Achilles swears by: Homer calls it the staff carried by the judges "who guard the laws (*themistes*) that come from Zeus." Justice is in this poem from its first scene.
+
+---
+
 ### Notes and Definitions
 
 What does Homer mean when he says "Which of the immortals set these two at each other's throats?" What kind of a view of human action is behind this question?
@@ -107,6 +115,14 @@ credit: John Flaxman (engraved by Tommaso Piroli), <i>Jupiter Sends the Pernicio
 ### Summary
 
 Zeus sends Agamemnon a lying Dream, telling him he can take Troy now. Agamemnon decides to test the army first by proposing that they give up and sail home, and the men stampede for the ships. Prompted by Athena, Odysseus turns them back, coaxing the chieftains and beating the common soldiers into line. When Thersites jeers at Agamemnon, Odysseus thrashes him with the royal staff, to the army's delight. Odysseus reminds them of the omen at Aulis, which promised that Troy would fall in the tenth year, and Nestor advises Agamemnon to marshal the men by tribe and clan. The book closes with the Catalogue of Ships, a long roll call of the Greek contingents and their leaders, followed by a shorter list of the Trojans and their allies.
+
+---
+
+### Justice in Book 2
+
+Agamemnon tests the army by proposing that they all go home, and the army nearly takes him at his word. Odysseus restores order with the royal scepter. He speaks gently to the leaders but beats the common soldiers, telling them that "the rule of many is not good: let there be one ruler, one king," to whom Zeus has given the scepter and the right to judge.
+
+Then Thersites, an ugly common soldier, stands up and says to Agamemnon's face much of what Achilles said in Book 1: that the king hoards the spoils others win. Odysseus beats him, and the army laughs. Consider: was Thersites wrong? Does it matter who says something, or only whether it is true? Is the order Odysseus restores the same thing as justice?
 
 ---
 
@@ -237,6 +253,14 @@ As the armies close, Paris swaggers out in front, then shrinks back at the sight
 
 ---
 
+### Justice in Book 3
+
+For a moment the war looks as if it might be settled the way a lawsuit is settled. Paris and Menelaus agree to fight a duel: the winner takes Helen and her treasure, and both armies go home in peace. Agamemnon and Priam seal the agreement with sacrifices and solemn oaths before Zeus, and the soldiers pray that whoever breaks the oaths first may have his brains spilled on the ground like the wine they pour out.
+
+Here justice looks like an agreed procedure, a way for two sides to end a dispute without destroying each other. But Aphrodite snatches Paris from the field before the duel is finished. Agamemnon claims victory and demands Helen and compensation. Think about what a procedure like this needs in order to work, and what happens when one party can escape it.
+
+---
+
 ### Notes and Definitions
 
 <!-- Your notes on Book 3 go here. -->
@@ -250,6 +274,14 @@ credit: John Flaxman (engraved by Tommaso Piroli), <i>The Council of the Gods</i
 ### Summary
 
 On Olympus, Zeus teases Hera and Athena by suggesting that the war might end in peace. Hera insists that Troy must fall, and Zeus gives way, though he loves the city, in return for a free hand against cities dear to her. Athena goes down in disguise and persuades the Trojan archer Pandarus to shoot at Menelaus, breaking the sworn truce. The wound is slight, and the healer Machaon tends it, but Agamemnon swears that Troy will pay for the broken oath. He moves through the ranks praising some commanders and goading others into battle, among them Odysseus and Diomedes. The armies clash, and the first general slaughter of the poem begins, with the gods urging on both sides.
+
+---
+
+### Justice in Book 4
+
+The gods decide that the truce must fail. Hera will accept nothing less than the destruction of Troy, and Athena persuades the Trojan archer Pandarus to shoot at Menelaus in the middle of the truce. The oaths of Book 3 are broken.
+
+Agamemnon responds that oaths are never sworn in vain: even if Zeus does not punish oath-breakers at once, he punishes them in the end, and "a day will come when sacred Troy will perish." Is the Trojans' guilt real if a goddess prompted the shot? Do the gods in this book look like guardians of justice, or like parties to a feud? Hold on to Agamemnon's confidence that Zeus punishes broken oaths; it will be tested.
 
 ---
 
@@ -285,6 +317,14 @@ With the Greeks pressing hard, the seer Helenus sends Hector back into the city 
 
 ---
 
+### Justice in Book 6
+
+This book shows obligations that cross the battle lines. The Greek Diomedes and the Trojan Glaucus meet to fight, discover that their grandfathers were guest-friends, and refuse to fight each other. They exchange armor as a pledge instead. The bond of *xenia*, the sacred obligation between host and guest, outweighs the war itself.
+
+Contrast an earlier scene. The Trojan Adrastus clasps Menelaus' knees and begs to be taken alive for ransom, and Menelaus is willing. Agamemnon stops him: no Trojan should escape, not even the child in its mother's womb. Homer says that Agamemnon "spoke rightly." What does that judgment tell you about the justice of the warrior world? Then, in Troy, watch Hector explain to Andromache why he must go back to battle: he would feel shame before the Trojans if he held back. What does he owe his city, and what does he owe his family?
+
+---
+
 ### Notes and Definitions
 
 <!-- Your notes on Book 6 go here. -->
@@ -298,6 +338,14 @@ credit: After John Flaxman, <i>Hector and Ajax Separated by the Heralds</i>, col
 ### Summary
 
 Athena and Apollo arrange a lull in the fighting, and Hector challenges the best of the Greeks to single combat. At first no one answers, until Nestor shames them and nine champions step forward; the lot falls to Ajax. The two fight until nightfall, Ajax getting the better of it, and the heralds part them; they exchange gifts, Hector's sword for Ajax's belt. The Trojan Antenor proposes giving Helen back, but Paris will return only her treasure, and the Greeks refuse the offer. Both sides agree to a truce to burn their dead, and the Greeks, on Nestor's advice, build a wall and dig a trench to protect their ships, which Poseidon resents.
+
+---
+
+### Justice in Book 7
+
+Hector and Ajax fight a duel that ends, as night falls, not in a death but in an exchange of gifts and praise. The two sides also agree to a truce to burn their dead. Even enemies, it seems, share some rules.
+
+The most important scene for us takes place in the Trojan assembly. The elder Antenor says plainly that Troy is fighting in the wrong: "we are fighting now as men who have broken faithful oaths," and he urges the Trojans to give back Helen and her treasure. Paris refuses to give up Helen, though he offers to return the treasure and add more of his own. The Greeks reject the offer. Notice that the Trojans themselves know which side justice is on. Why doesn't that knowledge end the war?
 
 ---
 
@@ -330,6 +378,14 @@ credit: Jean-Auguste-Dominique Ingres, <i>Achilles Receiving the Envoys of Agame
 ### Summary
 
 In despair, Agamemnon proposes giving up the war. Diomedes refuses to leave, and Nestor urges Agamemnon to make amends to Achilles. Agamemnon offers enormous gifts: Briseis returned untouched, gold, horses and women, one of his daughters in marriage, and seven cities. Odysseus, Ajax and the old tutor Phoenix take the offer to Achilles, who receives them kindly. But he rejects it, saying that no gifts can buy back a life and that he has the choice of two fates: to die young at Troy with undying glory, or to go home to a long and obscure life. Phoenix pleads with him, telling the story of Meleager, who held out too long against his people's pleas. Ajax rebukes Achilles bluntly. Achilles softens only so far as to say he will not fight until Hector reaches his own ships and sets them on fire.
+
+---
+
+### Justice in Book 9
+
+This is the heart of the poem for a course on justice. Agamemnon admits he was wrong and offers Achilles enormous compensation: tripods, gold, horses, women, the return of Briseis with a sworn oath that he never touched her, one of his daughters in marriage, and seven cities. Odysseus, Phoenix and Ajax carry the offer to Achilles' tent.
+
+Achilles refuses. He says that the coward and the brave man receive the same honor, that he hates a man who says one thing and hides another in his heart, and that no amount of goods can pay back the insult. Phoenix answers with the story of the Prayers, the daughters of Zeus who follow behind Ruin (*Atē*) to heal the harm she does; whoever rejects them is punished. Ajax makes the bluntest point: a man accepts blood-price even from the killer of his brother or his son, yet Achilles will not be appeased over one girl. Ask yourself: can goods ever make up for an injury to honor? Is Achilles standing on principle, or has his anger become an injustice of its own?
 
 ---
 
@@ -445,6 +501,14 @@ Patroclus begs Achilles to let him lead the Myrmidons in Achilles' armour. Achil
 
 ---
 
+### Justice in Book 16
+
+Patroclus goes into battle wearing Achilles' armor, drives the Trojans back from the ships, and is killed by Hector with the help of Apollo. The price of Achilles' refusal in Book 9 is now paid by his dearest friend.
+
+In the middle of the fighting Homer gives us his clearest picture of divine justice. The Trojan horses flee, he says, like the torrents of an autumn storm, when Zeus pours down rain in anger at men who give crooked judgments in the assembly by force and drive out justice (*dikē*), with no regard for the gods. Compare that picture with what you have seen the gods actually do in this poem. Watch, too, Zeus's grief over his son Sarpedon, whom he could save but will not, because the other gods would not approve. Even Zeus seems bound by some order beyond his own wishes.
+
+---
+
 ### Notes and Definitions
 
 <!-- Your notes on Book 16 go here. -->
@@ -477,6 +541,14 @@ Antilochus brings Achilles the news, and Achilles throws himself in the dust in 
 
 ---
 
+### Justice in Book 18
+
+Achilles learns that Patroclus is dead and chooses to avenge him, knowing that his own death will follow soon after Hector's. Hephaestus then forges him a new shield, and on it he puts the whole world, including the earliest picture of a lawsuit in Greek literature.
+
+In a city at peace, two men quarrel in the marketplace over the blood-price (*poinē*) for a man who has been killed. One says he has paid it all; the other says he has received nothing (the Greek can also mean that he refuses to accept anything). Both want the matter decided by a judge. The people cheer for one side or the other, heralds hold them back, and the elders sit on polished stones in a sacred circle, each rising in turn, staff in hand, to give his judgment. Two talents of gold lie in the middle for the one who speaks the straightest judgment. Compare this scene with the quarrel of Book 1. What does this city have that the Greek camp lacked? What does it mean that killing can be settled by payment and judgment here, while Achilles is going out to settle Patroclus' death with blood?
+
+---
+
 ### Notes and Definitions
 
 <!-- Your notes on Book 18 go here. -->
@@ -490,6 +562,14 @@ credit: Near the Tyrrhenian Group, <i>Thetis Gives Achilles His New Armor</i>, A
 ### Summary
 
 Thetis brings Achilles his new armour and preserves Patroclus's body from decay. Achilles calls an assembly and renounces his anger. Agamemnon admits his wrong but blames Ate, the goddess of blind folly, together with Zeus and the Furies, for having taken his wits, and hands over the promised gifts and Briseis, who mourns over Patroclus. Achilles wants to fight at once, but Odysseus insists that the army must eat first. Achilles refuses food himself, and Athena secretly nourishes him with nectar and ambrosia. As he arms and mounts his chariot, his horse Xanthus, given a voice by Hera, warns him that his death is near. Achilles answers that he knows it, and drives into battle.
+
+---
+
+### Justice in Book 19
+
+Achilles and Agamemnon are formally reconciled. Agamemnon delivers the gifts he promised in Book 9 and swears, over a sacrificed boar, that he never touched Briseis. But his speech is a strange apology. "I am not to blame," he says, but Zeus, Fate and the Fury who walks in darkness, who put savage folly (*Atē*) into his mind on the day he took Achilles' prize. He then tells how Zeus himself was once deceived by Atē and threw her out of heaven.
+
+Is this an apology at all, or an excuse? Can someone be responsible for an act that a god put in his mind? Notice also how little Achilles now cares about the gifts that mattered so much in Book 1. He wants only to fight, and Odysseus has to insist that the army eat first. What has changed in him?
 
 ---
 
@@ -541,6 +621,14 @@ The Trojans shelter inside the walls, but Hector stays outside the Scaean Gates.
 
 ---
 
+### Justice in Book 22
+
+Before they fight, Hector offers Achilles an agreement: whoever wins will strip the loser's armor but give his body back to his people for burial. Achilles refuses. "There are no oaths between lions and men," he says, nor between wolves and lambs. When Hector lies dying and begs him to accept ransom for his body, Achilles answers that he would not give it back even for its weight in gold, and he drags the body behind his chariot.
+
+Here justice breaks down completely. Achilles denies that any agreement or rule can bind him to Hector, and he refuses the very custom of ransom and burial that the poem has treated as sacred. Notice too what the gods do in this book: Zeus weighs the two men's fates in his golden scales, and Athena tricks Hector, disguised as his brother, into standing and fighting. Is Hector's death just? Is anything in this book just?
+
+---
+
 ### Notes and Definitions
 
 <!-- Your notes on Book 22 go here. -->
@@ -557,6 +645,14 @@ That night Patroclus's ghost comes to Achilles in a dream and asks to be buried 
 
 ---
 
+### Justice in Book 23
+
+After the breakdown of Book 22, the funeral games for Patroclus show justice working again among the Greeks, almost like a small court. The prizes are honor, as Briseis was, and disputes over them break out at once. In the chariot race, young Antilochus wins second place by cutting dangerously in front of Menelaus at a narrow point in the road. Menelaus accuses him before the assembled leaders and asks them to judge between the two of them without favor. Then he proposes a test: let Antilochus stand by his horses, take his whip in hand, and swear by Poseidon that he did not foul him on purpose.
+
+Antilochus will not swear. He apologizes and hands over the prize, and Menelaus, satisfied, gives it back to him. Meanwhile Achilles keeps adjusting prizes so that everyone is treated fairly, even giving a gift to old Nestor, who did not compete. Compare this with Book 1, where a quarrel over a prize nearly destroyed the army. What makes the difference here?
+
+---
+
 ### Notes and Definitions
 
 <!-- Your notes on Book 23 go here. -->
@@ -570,6 +666,14 @@ credit: Alexander Ivanov, <i>Priam Asking Achilles to Return Hector's Body</i>, 
 ### Summary
 
 Every day Achilles drags Hector's body around Patroclus's tomb, and every day Apollo protects it from harm. The gods, troubled by this, send Thetis to tell Achilles to accept a ransom, and Iris to tell Priam to bring one. Guided through the night by Hermes, the old king enters Achilles' hut, clasps his knees, and kisses the hands that killed his sons, asking him to remember his own father, Peleus. The two weep together, Priam for Hector, Achilles for his father and Patroclus. Achilles tells him of the two jars of good and evil that Zeus deals out to mortals, they eat together, and he grants an eleven-day truce for Hector's funeral. Andromache, Hecuba and Helen lead the laments, and the poem ends: "And so the Trojans buried Hector, breaker of horses."
+
+---
+
+### Justice in Book 24
+
+The gods are disgusted by Achilles' treatment of Hector's body. Apollo says that Achilles has destroyed pity and has no shame (*aidōs*), and Zeus decides that the body must be returned for ransom. Guided by Hermes, old King Priam goes alone to Achilles' tent, kneels, and kisses "the terrible, murderous hands" that killed his sons. He asks Achilles to remember his own father.
+
+Achilles weeps with him, for his father and for Patroclus, and tells him of the two jars of Zeus, from which the god hands out good and evil to men. He accepts the ransom, has the body washed and covered so that Priam will not see it and provoke him to anger, and grants a truce of eleven days for Hector's funeral. Set this scene beside Book 1, where a father came to ransom his child and was driven away. What has Achilles learned? Is what he finally gives Priam justice, or something beyond justice?
 
 ---
 
