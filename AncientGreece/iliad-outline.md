@@ -241,6 +241,20 @@ When Homer speaks of "the two Ajaxes" (*Aiantes*), he usually means the pair fig
 <img src="../images/iliad-02-ajax.jpg" class="smaller" alt="Lesser Ajax seizes Cassandra as she clings to the statue of Athena" /><figcaption>Solomon Joseph Solomon, <i>Ajax and Cassandra</i>, 1886: the Lesser Ajax drags Cassandra from Athena's statue during the sack of Troy. <a href="https://commons.wikimedia.org/wiki/File:Solomon_Ajax_and_Cassandra.jpg">Public domain, via Wikimedia Commons</a>.</figcaption>
 </figure>
 
+---
+
+Some definitions:
+
+- **Thamyris:** a Thracian singer who boasted he could beat the Muses in song; they maimed him and took away his gift.
+- **Arimi:** the place where Typhoeus lies under the earth, lashed by Zeus' lightning; where it actually was has been disputed since antiquity.
+- **Typhoeus:** a monster Zeus defeated and buried under the earth.
+- **Myrine the Dancer:** the gods' name for the burial mound outside Troy where the Trojans and their allies muster; men call it Batieia.
+- **Dardanian:** of the Dardanians, Trojan allies led by Aeneas, descended from Dardanus.
+- **Aphrodite:** goddess of love, and Aeneas' mother.
+- **Paeonia:** a region north of Greece, along the Axius river; its people fought for Troy.
+
+---
+
 ## Paris and Menelaus Duel for Helen
 label: Book 3
 image: iliad-03.jpg
