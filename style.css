@@ -505,6 +505,19 @@ ol.outline .label {
     margin-right: 0.4em;
 }
 
+/* Episodes students must read: a little brighter than the rest. */
+ol.outline li.assigned a {
+    color: #ffeab0;
+}
+
+ol.outline li.assigned .label {
+    color: #f2e8d4;
+}
+
+p.assigned-note {
+    text-align: center;
+}
+
 /* Phones: use more of the narrow screen for text. */
 @media (max-width: 600px) {
     main, main:has(p) {

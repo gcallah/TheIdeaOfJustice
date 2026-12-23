@@ -1,6 +1,7 @@
 # The Iliad
 book: iliad.html
 contents: book
+assigned: 1 2 3 4 6 7 9 16 18 19 22 23 24
 
 ## Achilles Retreats to His Tent
 label: Book 1

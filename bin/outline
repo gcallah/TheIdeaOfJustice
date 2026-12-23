@@ -41,6 +41,10 @@ The Markdown looks like this:
 - Everything after those lines, up to the next "##", is the episode's text.
   An HTML comment (<!-- ... -->) there doesn't show on the page, so it makes
   a good placeholder.
+- "assigned: 1 2 3 ..." (optional, under the title) lists the episode
+  numbers students must read: they show brighter in the contents, and a
+  sentence under the list names them ("Students are expected to read
+  Books 1, 2 and 3 this semester.").
 
 Edit the Markdown, not the HTML: running this again overwrites the pages.
 Requires pandoc.
@@ -163,12 +167,30 @@ def main():
         contents = meta["book"] + "#outline"
 
     # The contents.
+    assigned = set()
+    for num in meta.get("assigned", "").replace(",", " ").split():
+        if not num.isdigit() or not 1 <= int(num) <= len(episodes):
+            die('"assigned:" lists %r, which is not an episode number' % num)
+        assigned.add(int(num))
     items = []
-    for ep, page in zip(episodes, pages):
+    for i, (ep, page) in enumerate(zip(episodes, pages), start=1):
         label = ep.get("label")
         label = '<span class="label">%s</span> ' % esc(label) if label else ""
-        items.append('            <li>%s<a href="%s">%s</a></li>'
-                     % (label, page, esc(ep["headline"])))
+        cls = ' class="assigned"' if i in assigned else ""
+        items.append('            <li%s>%s<a href="%s">%s</a></li>'
+                     % (cls, label, page, esc(ep["headline"])))
+    note = ""
+    if assigned:
+        nums = sorted(assigned)
+        names = []
+        for n in nums:
+            words = episodes[n - 1].get("label", "").split()
+            names.append(words[-1] if words else str(n))
+        first = episodes[nums[0] - 1].get("label", "").split()
+        noun = (first[0] if len(first) > 1 else "Episode") + ("s" if len(nums) > 1 else "")
+        listed = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
+        note = ('<p class="assigned-note">Students are expected to read %s %s '
+                'this semester.</p>\n' % (esc(noun), esc(listed)))
     if on_book:
         marks = re.compile(r"( *)<!-- outline -->\n.*?<!-- /outline -->\n", re.S)
         m = marks.search(book_html)
@@ -179,7 +201,8 @@ def main():
                  ind + '<h2 class="contents" id="outline">Table of Contents</h2>\n' +
                  ind + '<ol class="outline">\n' +
                  "\n".join(ind + "    " + it.strip() for it in items) + "\n" +
-                 ind + "</ol>\n" + ind + "<!-- /outline -->\n")
+                 ind + "</ol>\n" + (ind + note if note else "") +
+                 ind + "<!-- /outline -->\n")
         book_html = book_html[:m.start()] + block + book_html[m.end():]
         with open(book_page, "w", encoding="utf-8") as f:
             f.write(book_html)
@@ -195,6 +218,7 @@ def main():
                 "        <h1>%s</h1>\n" % esc_title +
                 '        <h2 class="contents">Table of Contents</h2>\n' +
                 '        <ol class="outline">\n' + "\n".join(items) + "\n        </ol>\n" +
+                ("        " + note if note else "") +
                 '        <nav class="back"><a href="%s">&larr; %s</a></nav>\n' % (meta["book"], book_title) +
                 "    </main>\n" + book_footer + "\n</body>\n</html>\n")
       print("wrote " + os.path.join(folder, contents))
