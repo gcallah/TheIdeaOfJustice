@@ -514,6 +514,11 @@ ol.outline li.assigned .label {
     color: #f2e8d4;
 }
 
+/* ...and the rest faded, like an inactive button. */
+ol.outline:has(li.assigned) li:not(.assigned) {
+    opacity: 0.5;
+}
+
 p.assigned-note {
     text-align: center;
 }
