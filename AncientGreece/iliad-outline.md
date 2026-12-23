@@ -340,7 +340,13 @@ Agamemnon responds that oaths are never sworn in vain: even if Zeus does not pun
 
 ### Notes and Definitions
 
-<!-- Your notes on Book 4 go here. -->
+---
+
+Some definitions:
+
+- **Hebe:** goddess of youth, daughter of Zeus and Hera; she pours the nectar for the gods as they sit in council at the start of the book.
+
+---
 
 ## Diomedes Wounds the Gods
 label: Book 5
