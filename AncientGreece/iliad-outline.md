@@ -285,6 +285,7 @@ Here justice looks like an agreed procedure, a way for two sides to end a disput
 And we can't just toss their gifts aside."
 
 103: "Whichever of us is due to die, let him die."
+
 The idea of fate.
 
 111: "An old man looks ahead and behind."
@@ -310,12 +311,15 @@ Some definitions:
 
 172-173: "You are not to blame
 For this war with the Greeks. The gods are."
+
 What sort of understanding of human action do we see here?
 
 331: "whose death is destined"
+
 Fate again
 
 369: "half-mad with jealousy"
+
 These soldiers watching *wish* they were fighting.
 
 ## The Truce Is Broken
@@ -352,10 +356,12 @@ Some definitions:
 ---
 
 21: "If somehow we could all agree to do this"
+
 These individual gods must negotiate and reach agreements.
 
 25-26: "Athena and Hera were whispering
 To each other with their heads together."
+
 Plato criticizes the mythic stories for showing the gods doing such disreputable things, such as here secretly conspiring.
 
 38: "Zeus brooded like a thunderhead"

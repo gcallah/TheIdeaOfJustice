@@ -36,6 +36,10 @@ above and below, and the terms with no
 definition yet are printed as "to define: ..." so they can be filled in.
 A number or two numbers joined by a dash before the colon ("172-173:")
 is always a line number, never a term; it ends the list.
+
+A quotation and the comment on the line after it are never one
+paragraph: a blank line is put after any line that ends a quotation
+(closing quote mark, perhaps with punctuation) when text follows it.
 """
 import re
 import subprocess
@@ -231,6 +235,22 @@ TERM = re.compile(r"^\s*(?:[-*]\s*)?(?:\*\*)?([^:*]{1,60}?)(?:\*\*)?\s*:"
 LINENO = re.compile(r"^\s*(?:lines?\s*)?\d+(?:\s*[-\u2013]\s*\d+)?\s*$", re.I)
 
 
+QUOTE_END = re.compile(r'["\u201d][.,;:!?]?\s*$')
+
+
+def split_quotes(text):
+    """Put a blank line after each line that ends a quotation, so the
+    comment that follows starts its own paragraph."""
+    lines = text.splitlines()
+    out = []
+    for i, line in enumerate(lines):
+        out.append(line)
+        nxt = lines[i + 1] if i + 1 < len(lines) else ""
+        if QUOTE_END.search(line) and nxt.strip():
+            out.append("")
+    return "\n".join(out)
+
+
 def definitions(text):
     """Format each "Some definitions:" list as a Markdown list (one term
     per line, "- **term:** definition"); return (text, blank terms)."""
@@ -298,7 +318,7 @@ def main():
                 if placed(text, body):
                     continue                     # already placed
                 where = f"{book.short()}, {ep.label}: {ep.headline}"
-                text, blank = definitions(text)
+                text, blank = definitions(split_quotes(text))
                 # Pictures pasted into a note (Notes' "Attachments") are
                 # not placed; any wanted on the site are added by hand.
                 text = re.sub(r"(?m)^\s*!\[[^\]]*\]\([^)]*\)\s*\n?", "",
