@@ -345,8 +345,20 @@ Agamemnon responds that oaths are never sworn in vain: even if Zeus does not pun
 Some definitions:
 
 - **Hebe:** goddess of youth, daughter of Zeus and Hera; she pours the nectar for the gods as they sit in council at the start of the book.
+- **Devious Cronus:** Cronus, Zeus' father, "of crooked counsel" (Greek *ankylomētēs*): he swallowed his children and was overthrown by Zeus. Zeus is often called his son.
+- **Horse-breaking Trojans:** horse-tamers (Greek *hippodamoi*), a stock epithet of the Trojans, who were famous for their horses.
+- **Wolf-born archer:** Apollo (Greek *Lykēgenēs*). Ancient readers took the word as "wolf-born" or "born in Lycia". Pandarus prays to him before he shoots at Menelaus.
 
 ---
+
+21: "If somehow we could all agree to do this"
+These individual gods must negotiate and reach agreements.
+
+25-26: "Athena and Hera were whispering
+To each other with their heads together."
+Plato criticizes the mythic stories for showing the gods doing such disreputable things, such as here secretly conspiring.
+
+38: "Zeus brooded like a thunderhead"
 
 ## Diomedes Wounds the Gods
 label: Book 5
