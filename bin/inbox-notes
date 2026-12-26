@@ -29,9 +29,9 @@ that already has text is only reported ("append?") unless --append is
 given; then it is added after that text. Notes already placed are
 skipped: those whose first eight words are in their episode, in order.
 
-A line "Some definitions:" starts a list of terms, one per line, each
+A line "Some definitions:" (or "Definitions:") starts a list of terms, one per line, each
 followed by a colon (and perhaps a definition). The list is placed as a
-Markdown list, "- **term:** definition", set off by a horizontal rule
+Markdown list headed "Definitions:", "- **term:** definition", set off by a horizontal rule
 above and below, and the terms with no
 definition yet are printed as "to define: ..." so they can be filled in.
 A number or two numbers joined by a dash before the colon ("172-173:")
@@ -224,11 +224,13 @@ def normal(text):
 def placed(text, body):
     """Are the note's first eight words in body, in order (definitions
     filled in after placing may come between them)?"""
-    first, rest = normal(text).split()[:8], iter(normal(body).split())
+    # "Some definitions:" is placed as "Definitions:".
+    norm = lambda t: re.sub(r"\bsome (?=definitions?\b)", "", normal(t))
+    first, rest = norm(text).split()[:8], iter(norm(body).split())
     return bool(first) and all(w in rest for w in first)
 
 
-DEFS = re.compile(r"^\s*some definitions\s*:\s*$", re.I)
+DEFS = re.compile(r"^\s*(?:some\s+)?definitions\s*:\s*$", re.I)
 TERM = re.compile(r"^\s*(?:[-*]\s*)?(?:\*\*)?([^:*]{1,60}?)(?:\*\*)?\s*:"
                   r"(?:\*\*)?\s*(.*?)\s*$")
 # A number, or two joined by a dash ("172-173"), perhaps after "Line".
@@ -261,7 +263,7 @@ def definitions(text):
             in_defs = True
             # A horizontal rule above and below sets the list off (the
             # blank line first keeps "---" from making the text a heading).
-            out += ["", "---", "", "Some definitions:\n"]
+            out += ["", "---", "", "Definitions:\n"]
             continue
         if in_defs:
             m = TERM.match(line)
