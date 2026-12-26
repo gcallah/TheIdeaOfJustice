@@ -36,7 +36,7 @@ How had Agamemnon offended Apollo?
 
 ---
 
-Some definitions:
+Definitions:
 
 - **Cilla:** a small town near Troy, sacred to Apollo; Chryses calls on Apollo as the god who guards Chryse and holy Cilla.
 - **Tenedos:** an island just off the coast near Troy, over which Apollo rules.
@@ -49,7 +49,7 @@ Did Homer literally picture Apollo shooting arrows at the Greeks? If he did not,
 
 ---
 
-Some definitions:
+Definitions:
 
 - **White-armed goddess:** Hera, wife of Zeus; "white-armed" is her standing epithet. In Book 1 she puts it in Achilles' mind to call the assembly, and sends Athena to stop him drawing his sword on Agamemnon.
 - **Myrmidons:** Achilles' own men, the troops he brought to Troy from his homeland of Phthia in Thessaly.
@@ -93,7 +93,7 @@ Lines 447 to 449: The curious idea that the gods take trips. Zeus won't be back 
 
 ---
 
-Some definitions:
+Definitions:
 
 - **Cronus:** the Titan who was father of Zeus, Hera and Poseidon; Zeus overthrew him to become king of the gods. Homer often calls Zeus "son of Cronus."
 
@@ -136,7 +136,7 @@ Note that dreams are concrete things sent to people to bring them messages. But 
 
 ---
 
-Some definitions:
+Definitions:
 
 - **Ilion:** another name for Troy (also spelled Ilium), after its founder Ilus; it is the source of the poem's title, the *Iliad*.
 - **Hermes:** the messenger god, son of Zeus. In Book 2 he appears in the history of Agamemnon's sceptre: Hephaestus made it for Zeus, Zeus gave it to Hermes, and Hermes gave it to Pelops.
@@ -175,7 +175,7 @@ When Thersites razzes Agamemnon, Odysseus threatens to "strip his ass naked."
 
 ---
 
-Some definitions:
+Definitions:
 
 - **Odysseus, destroyer of cities:** Odysseus, son of Laertes and king of Ithaca, famous for his cunning. "Destroyer" (or "sacker") "of cities" is one of his standing epithets; it was his stratagem of the wooden horse that finally took Troy.
 - **Hecatombs:** great public sacrifices to the gods; the word originally meant an offering of a hundred oxen, but came to mean any large sacrifice of cattle.
@@ -186,7 +186,7 @@ The Greeks have now been besieging Troy for 9 years.
 
 ---
 
-Some definitions:
+Definitions:
 
 - **Gerenian rider:** a standing epithet of Nestor, the old king of Pylos, usually explained by Gerenia in Messenia, where he was said to have been raised. "Rider" (or "horseman") marks him as a charioteer of the old school.
 - **Argives:** one of Homer's three names for the Greeks at Troy, along with Achaeans and Danaans; strictly, the people of Argos and the country around it in the Peloponnese.
@@ -243,7 +243,7 @@ When Homer speaks of "the two Ajaxes" (*Aiantes*), he usually means the pair fig
 
 ---
 
-Some definitions:
+Definitions:
 
 - **Thamyris:** a Thracian singer who boasted he could beat the Muses in song; they maimed him and took away his gift.
 - **Arimi:** the place where Typhoeus lies under the earth, lashed by Zeus' lightning; where it actually was has been disputed since antiquity.
@@ -294,7 +294,7 @@ The idea of fate.
 
 ---
 
-Some definitions:
+Definitions:
 
 - **Cow-eyed:** large-eyed (Greek *boōpis*), a compliment; usually Hera's epithet, here given to Helen's handmaid Clymene.
 - **Amazons:** a race of warrior women; Priam recalls fighting them in Phrygia when he was young.
@@ -346,7 +346,7 @@ Agamemnon responds that oaths are never sworn in vain: even if Zeus does not pun
 
 ---
 
-Some definitions:
+Definitions:
 
 - **Hebe:** goddess of youth, daughter of Zeus and Hera; she pours the nectar for the gods as they sit in council at the start of the book.
 - **Devious Cronus:** Cronus, Zeus' father, "of crooked counsel" (Greek *ankylomētēs*): he swallowed his children and was overthrown by Zeus. Zeus is often called his son.
