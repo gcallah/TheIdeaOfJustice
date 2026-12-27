@@ -370,6 +370,10 @@ Plato criticizes the mythic stories for showing the gods doing such disreputable
 
 163: Why is Menelaus's blood black? The Greeks looked more to light versus dark when describing colors than to the exact hue. Thus, Homer talks about the "wine-dark sea", even though we typically would not describe the color of the sea as being anything like the color of wine.
 
+<figure>
+<img src="../images/iliad-04-machaon.jpg" class="smaller" alt="Woodcut of a kneeling man tending a seated, armored warrior's wound while soldiers crowd around" /><figcaption>Adolfo De Carolis, woodcut for Book 4 of Ettore Romagnoli's Italian translation of the <i>Iliad</i>, 1923: the healer Machaon kneels to tend the wounded Menelaus while the chieftains gather round. <a href="https://commons.wikimedia.org/wiki/File:Iliade_(Romagnoli)_I_canto_IV.png">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 230-232: We now have the third description of Menelaus's belt and bronze kilt piece. In a piece of modern literature, this would be surprising. But think of how often we repeat lines in our pop songs!
 
 ## Diomedes Wounds the Gods
