@@ -366,6 +366,19 @@ Plato criticizes the mythic stories for showing the gods doing such disreputable
 
 38: "Zeus brooded like a thunderhead"
 
+163: Why is Menelaus's blood black? The Greeks looked more to light versus dark when describing colors than to the exact hue. Thus, Homer talks about the "wine-dark sea", even though we typically would not describe the color of the sea as being anything like the color of wine.
+
+230-232: We now have the third description of Menelaus's belt and bronze kilt piece. In a piece of modern literature, this would be surprising. But think of how often we repeat lines in our pop songs!
+
+---
+
+Definitions:
+
+- **Palpate:** to examine by touch, pressing and feeling around the wound to see how deep it is and whether anything is lodged in it (Latin *palpare*, "to touch gently"). It is what the healer Machaon does when he reaches Menelaus.
+- **Tricca:** a town in Thessaly, in northern Greece, home of Machaon and his brother Podalirius, the sons of Asclepius; Machaon's men came with him from there.
+
+---
+
 ## Diomedes Wounds the Gods
 label: Book 5
 image: iliad-05.jpg
