@@ -338,7 +338,7 @@ On Olympus, Zeus teases Hera and Athena by suggesting that the war might end in 
 
 The gods decide that the truce must fail. Hera will accept nothing less than the destruction of Troy, and Athena persuades the Trojan archer Pandarus to shoot at Menelaus in the middle of the truce. The oaths of Book 3 are broken.
 
-Agamemnon responds that oaths are never sworn in vain: even if Zeus does not punish oath-breakers at once, he punishes them in the end, and "a day will come when sacred Troy will perish." Is the Trojans' guilt real if a goddess prompted the shot? Do the gods in this book look like guardians of justice, or like parties to a feud? Hold on to Agamemnon's confidence that Zeus punishes broken oaths; it will be tested.
+Agamemnon responds that oaths are never sworn in vain: even if Zeus does not punish oath-breakers at once, he punishes them in the end, and "a day will come when sacred Troy will perish." Is the Trojans' guilt real if a goddess prompted the shot? Do the gods in this book look like guardians of justice, or like parties to a feud? But Agamemnon's confidence that Zeus punishes broken oaths will be tested in the future.
 
 ---
 
