@@ -37,6 +37,10 @@ definition yet are printed as "to define: ..." so they can be filled in.
 A number or two numbers joined by a dash before the colon ("172-173:")
 is always a line number, never a term; it ends the list.
 
+A line wholly in [square brackets] is an instruction to Claude: it is
+placed as written, for Claude to carry out and replace, and is ignored
+when deciding whether a note has already been placed.
+
 A quotation and the comment on the line after it are never one
 paragraph: a blank line is put after any line that ends a quotation
 (closing quote mark, perhaps with punctuation) when text follows it.
@@ -224,12 +228,15 @@ def normal(text):
 def placed(text, body):
     """Are the note's first eight words in body, in order (definitions
     filled in after placing may come between them)?"""
-    # "Some definitions:" is placed as "Definitions:".
+    # "Some definitions:" is placed as "Definitions:", and a [bracketed]
+    # instruction line is replaced by what it asked for.
+    text = INSTRUCTION.sub("", text)
     norm = lambda t: re.sub(r"\bsome (?=definitions?\b)", "", normal(t))
     first, rest = norm(text).split()[:8], iter(norm(body).split())
     return bool(first) and all(w in rest for w in first)
 
 
+INSTRUCTION = re.compile(r"(?m)^\s*\[[^\]\n]*\]\s*$")
 DEFS = re.compile(r"^\s*(?:some\s+)?definitions\s*:\s*$", re.I)
 TERM = re.compile(r"^\s*(?:[-*]\s*)?(?:\*\*)?([^:*]{1,60}?)(?:\*\*)?\s*:"
                   r"(?:\*\*)?\s*(.*?)\s*$")

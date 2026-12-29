@@ -16,7 +16,23 @@ Before dawn, outside the royal palace of Thebes, Antigone tells her sister Ismen
 
 ### Notes and Definitions
 
-<!-- Your notes on the Prologue go here. -->
+Antigone and Ismene are the daughters of Oedipus, and the play opens in the wreckage of his story. An oracle warned King Laius of Thebes that his son would kill him, so Laius and his wife Jocasta had their baby left on a mountainside to die. The child was saved and raised as the son of the king and queen of Corinth. As a young man, Oedipus heard from the oracle at Delphi that he would kill his father and marry his mother, and fled Corinth to escape that fate. On the road he quarreled with a stranger at a crossroads and killed him: it was Laius. He went on to Thebes, freed the city from the Sphinx by answering her riddle, and as his reward became king and married the widowed queen, Jocasta. They had four children: Eteocles, Polyneices, Antigone and Ismene. Years later, when a plague struck Thebes, Oedipus's own investigation revealed the truth. Jocasta hanged herself, and Oedipus blinded himself and went into exile. His sons then quarreled over the throne; Polyneices, driven out by Eteocles, raised an army at Argos and marched against Thebes, and the brothers killed each other at the seventh gate. Creon, Jocasta's brother, is now king. (Sophocles tells the central part of this story in *Oedipus the King*.)
+
+25: "So he has honor among the dead."
+
+There is no idea that Eteoclês might achieve salvation; instead, he achieves honor. This is very much in keeping with the ethos of the warrior clan.
+
+45-46: "Or not, he's our brother. They'll never catch me betraying him."
+
+The importance of family!
+
+79: "I cannot possibly take arms against the city."
+
+Ismene invokes the emerging civic ethos, opposing it to Antigone's clan-based ethos.
+
+92: "But it's the highest wrong to chase after what's impossible."
+
+Is Ismene right about this?
 
 ## The Chorus Celebrates Thebes's Deliverance
 label: Parodos
