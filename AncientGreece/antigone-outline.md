@@ -121,7 +121,22 @@ In one of the most famous odes in Greek tragedy, the Chorus sings that there are
 
 ### Notes and Definitions
 
-<!-- Your notes on the First Stasimon go here. -->
+---
+
+Definitions:
+
+- **Stasimon:** a choral song sung between episodes, once the Chorus has taken its place in the orchestra; the name means "standing" or "stationary", as opposed to the Parodos, sung as it marches in.
+
+---
+
+354-355: "Language and a mind swift as the wind\
+For making plans"
+
+Sophocles notes the importance of language, and particularly its importance for formulating plans of action.
+
+357: "And the character to live in cities under law"
+
+The ability to live in a city, or, as the Greeks would have called it, a polis, for them is an important differentiator of humans from all other animals.
 
 ## Antigone Defies Creon
 label: Second Episode
