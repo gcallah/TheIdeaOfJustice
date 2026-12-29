@@ -83,7 +83,7 @@ Creon addresses the elders in his first speech as king. The city, he says, is th
 
 ### Notes and Definitions
 
-182-183: "It's even worse when he plays favorites, /
+182-183: "It's even worse when he plays favorites,\
 Puts family or friends ahead of fatherland."
 
 Creon here clearly states the idea that one's highest obligation is to one's polis, not to one's family.
@@ -100,7 +100,8 @@ Once again, as so often in the *Iliad*, we see that the Greeks had a view of hum
 
 298: "Money teaches good minds to go bad"
 
-313-314: "Those who take from a source that is wicked, you'll see, /Are ruined far more often than saved."
+313-314: "Those who take from a source that is wicked, you'll see,\
+Are ruined far more often than saved."
 
 ## The Chorus Sings of Man's Wonders
 label: First Stasimon
