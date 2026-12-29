@@ -56,7 +56,18 @@ The Chorus of Theban elders greets the rising sun and celebrates the city's deli
 
 ### Notes and Definitions
 
-<!-- Your notes on the Parodos go here. -->
+---
+
+Definitions:
+
+- **Parodos:** the Chorus's entrance song, sung as it marches into the orchestra (the dancing floor) by one of the side passages, which were also called *parodoi*.
+- **Strophe:** "turn": a stanza sung and danced by the Chorus.
+- **Antistrophe:** "counter-turn": the stanza that answers a strophe, in the same metre, as the Chorus dances back.
+- **White Shield of Argos:** the Argive army that Polyneices led against Thebes; Argive warriors were pictured carrying white shields.
+- **Hephaestus:** god of fire and the forge; here his name stands for fire itself, the flames the Argives never managed to set to the towers of Thebes.
+- **Polis:** the Greek city-state: a self-governing city and the community of its citizens, the root of our word "politics".
+
+---
 
 ## Creon Forbids the Burial
 label: First Episode
@@ -72,7 +83,24 @@ Creon addresses the elders in his first speech as king. The city, he says, is th
 
 ### Notes and Definitions
 
-<!-- Your notes on the First Episode go here. -->
+182-183: "It's even worse when he plays favorites, /
+Puts family or friends ahead of fatherland."
+
+Creon here clearly states the idea that one's highest obligation is to one's polis, not to one's family.
+
+189: "The city is our lifeboat."
+
+Socrates will echo this idea in *Crito*, when he is condemned to death by the people of Athens: since he owes his life to the polis, he should not resist if the polis votes to take it away.
+
+279: "Somehow the gods are behind this piece of work."
+
+Once again, as so often in the *Iliad*, we see that the Greeks had a view of human agency that might be described as "fuzzy": when a human being does something, we can always question whether it was really the human themselves acting, or if it was actually some god acting through them.
+
+292: "Pull out of the yoke of justice"
+
+298: "Money teaches good minds to go bad"
+
+313-314: "Those who take from a source that is wicked, you'll see, /Are ruined far more often than saved."
 
 ## The Chorus Sings of Man's Wonders
 label: First Stasimon
