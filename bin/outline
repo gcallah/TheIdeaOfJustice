@@ -41,8 +41,9 @@ The Markdown looks like this:
 - Everything after those lines, up to the next "##", is the episode's text.
   An HTML comment (<!-- ... -->) there doesn't show on the page, so it makes
   a good placeholder.
-- A "### Notes and Definitions" heading is shown as just "Notes" when its
-  section has no definitions list (a "Definitions:" line).
+- A "### Notes and Definitions" heading is shown as "Notes" when its
+  section has no definitions list (a "Definitions:" line), and as
+  "Definitions" when it has nothing else.
 - "assigned: 1 2 3 ..." (optional, under the title) lists the episode
   numbers students must read: they show brighter in the contents, and a
   sentence under the list names them ("You are expected to read
@@ -95,16 +96,34 @@ DEFS_LINE = re.compile(r"^\s*(?:some\s+)?definitions\s*:\s*$", re.I)
 
 
 def notes_heading(lines):
-    """Show "### Notes and Definitions" as "### Notes" when its section
-    (up to the next heading) has no definitions list."""
+    """Head the "### Notes and Definitions" section by what it holds:
+    "Notes", "Definitions" or both. A horizontal rule right under the
+    heading, or at the very end of the episode, is dropped (the
+    definitions list brings its own rules, which are only wanted
+    between it and notes)."""
     lines = list(lines)
     for i, line in enumerate(lines):
-        if NOTES_DEFS.match(line):
-            j = i + 1
-            while j < len(lines) and not lines[j].startswith("#"):
-                j += 1
-            if not any(DEFS_LINE.match(l) for l in lines[i + 1:j]):
-                lines[i] = "### Notes"
+        if not NOTES_DEFS.match(line):
+            continue
+        j = i + 1
+        while j < len(lines) and not lines[j].startswith("#"):
+            j += 1
+        body = [l.strip() for l in lines[i + 1:j]]
+        defs = any(DEFS_LINE.match(l) for l in body)
+        notes = any(l and l != "---" and not DEFS_LINE.match(l)
+                    and not l.startswith(("- **", "<"))
+                    for l in body)
+        lines[i] = ("### Notes and Definitions" if defs and notes else
+                    "### Definitions" if defs else "### Notes")
+        if not notes:                    # the heading says it already
+            for k in range(i + 1, j):
+                if DEFS_LINE.match(lines[k]):
+                    lines[k] = ""
+        filled = [k for k in range(i + 1, j) if lines[k].strip()]
+        if filled and lines[filled[0]].strip() == "---":
+            lines[filled[0]] = ""
+        if j == len(lines) and filled and lines[filled[-1]].strip() == "---":
+            lines[filled[-1]] = ""
     return lines
 
 
