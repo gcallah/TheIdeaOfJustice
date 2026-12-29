@@ -82,6 +82,11 @@ credit: Eugène Lenepveu, <i>Antigone Gives Token Burial to the Body of Her Brot
 
 Creon addresses the elders in his first speech as king. The city, he says, is the ship that carries us all, and no one who puts a friend above his country is a friend of his. On this principle he repeats his decree: Eteoclês, who died for Thebes, will be honoured, while the traitor Polyneices will lie unburied. The Chorus accepts it without enthusiasm. A Guard arrives, reluctant and long-winded, to report that someone has sprinkled dust over the body and performed the rites, leaving no trace. When the Chorus leader wonders whether the gods did it, Creon flies into a rage, insists that his enemies have bribed the guards with money, and threatens them with death if they do not find the culprit.
 
+
+<figure>
+<img src="../images/antigone-03-lytras.jpg" alt="A cloaked young woman stands grieving over the body of a young man lying on the bare ground at night, with a bird overhead" /><figcaption>Nikiforos Lytras, <i>Antigone in Front of the Dead Polynices</i>, 1865, National Gallery, Athens. <a href="https://commons.wikimedia.org/wiki/File:Lytras_nikiforos_antigone_polynices.jpeg">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 ---
 
 ### Notes and Definitions
@@ -117,6 +122,11 @@ credit: Antoon Derkinderen, <i>The Building of the Argo</i>, c. 1901–1911, Rij
 
 In one of the most famous odes in Greek tragedy, the Chorus sings that there are many wonders in the world, but none more wonderful, or more terrible, than man. He crosses the stormy sea, ploughs the earth year after year, snares birds, fish and beasts, and tames the horse and the mountain bull. He has taught himself speech and the ways of living in cities, and has found a cure for every ill except death. But his skill can lead him to evil as well as good. The man who honours the laws of the land and the justice of the gods stands high in his city; the man who recklessly does wrong is a man without a city. As the ode ends, the elders are astonished to see Antigone brought in under guard.
 
+
+<figure>
+<img src="../images/antigone-04-ship.jpg" alt="Woodcut of a Greek ship with a painted eye on its prow, its rowers pulling through the waves" /><figcaption>Man crosses the stormy sea: Adolfo De Carolis, woodcut for Ettore Romagnoli's Italian translation of Sophocles. <a href="https://commons.wikimedia.org/wiki/File:Sofocle-69.png">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
+
 ---
 
 ### Notes and Definitions
@@ -148,6 +158,11 @@ credit: Henri de Toulouse-Lautrec, <i>Bartet and Mounet-Sully in Antigone</i>, 1
 ### Summary
 
 The Guard brings Antigone in. The guards had swept the dust from the body, and she was caught in a dust storm returning to bury it again and pour libations, crying out like a bird that finds its nest empty. She freely admits what she has done. Creon's decree, she says, was not proclaimed by Zeus, nor by Justice who dwells with the gods below, and no mortal's decree can override the unwritten and unfailing laws of the gods, which are not of today or yesterday but live forever. Creon vows that no woman will rule him while he lives. Ismene is brought in and tries to share the blame, but Antigone will not let her. When Ismene asks whether Creon will really kill his own son's bride, he answers that his son can plough other fields.
+
+
+<figure>
+<img src="../images/antigone-05-guards.jpg" class="smaller" alt="Woodcut of a young woman in a striped robe reaching out her arms, with two armed guards behind her" /><figcaption>Antigone with two armed guards behind her: Adolfo De Carolis, title woodcut for <i>Antigone</i> in Ettore Romagnoli's Italian translation of Sophocles. <a href="https://commons.wikimedia.org/wiki/File:Sofocle-60.png">Public domain, via Wikimedia Commons</a>.</figcaption>
+</figure>
 
 ---
 
