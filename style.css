@@ -505,6 +505,13 @@ ol.outline .label {
     margin-right: 0.4em;
 }
 
+ol.outline .lines {
+    color: #d8ccb4;
+    font-size: 0.8em;
+    margin-left: 0.5em;
+    white-space: nowrap;
+}
+
 /* Episodes students must read: a little brighter than the rest. */
 ol.outline li.assigned a {
     color: #ffeab0;

@@ -8,6 +8,8 @@
 # can be read directly). A note may sit in a subfolder, and one file (.md,
 # .txt) may hold several notes, each under a heading naming its book and
 # chapter ("# Iliad, Book 6", "# Antigone: Second Episode", "# Ethics Book
-# II"). See bin/inbox-notes. Notes already placed are skipped.
+# II"). For Antigone, "# Antigone" is enough: line notes ("182: ...") are
+# filed by the line ranges in the outline. See bin/inbox-notes. Notes
+# already placed are skipped.
 set -euo pipefail
 exec "$(dirname "$0")/inbox-notes" "$@" "$HOME/Documents/IdeaOfJustice"

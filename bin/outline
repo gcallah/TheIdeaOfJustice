@@ -41,6 +41,9 @@ The Markdown looks like this:
 - Everything after those lines, up to the next "##", is the episode's text.
   An HTML comment (<!-- ... -->) there doesn't show on the page, so it makes
   a good placeholder.
+- "lines: 162-331" (optional) gives the episode's line numbers in the
+  translation we read. They are shown with its label, on its page and in
+  the contents, and bin/inbox-notes files each line note by them.
 - A "### Notes and Definitions" heading is shown as "Notes" when its
   section has no definitions list (a "Definitions:" line), and as
   "Definitions" when it has nothing else.
@@ -165,6 +168,15 @@ def parse(path):
     return title, meta, episodes
 
 
+def line_range(ep):
+    """The episode's "lines: 162-331" as "162&ndash;331", or ""."""
+    m = re.match(r"^(\d+)\s*[-\u2013]\s*(\d+)$", ep.get("lines", ""))
+    if ep.get("lines") and not m:
+        die('episode "%s": "lines:" should look like "162-331"'
+            % ep["headline"])
+    return "%s&ndash;%s" % m.groups() if m else ""
+
+
 def nav_link(href, rel, text):
     return '<a href="%s" rel="%s">%s</a>' % (href, rel, text)
 
@@ -217,8 +229,10 @@ def main():
         label = ep.get("label")
         label = '<span class="label">%s</span> ' % esc(label) if label else ""
         cls = ' class="assigned"' if i in assigned else ""
-        items.append('            <li%s>%s<a href="%s">%s</a></li>'
-                     % (cls, label, page, esc(ep["headline"])))
+        span = line_range(ep)
+        span = ' <span class="lines">lines %s</span>' % span if span else ""
+        items.append('            <li%s>%s<a href="%s">%s</a>%s</li>'
+                     % (cls, label, page, esc(ep["headline"]), span))
     note = ""
     if assigned:
         nums = sorted(assigned)
@@ -284,8 +298,10 @@ def main():
         else:
             nxt = ""
         label = ep.get("label")
-        kicker = '        <p class="label">%s &middot; %s</p>\n' % (
-            esc_title, esc(label)) if label else ""
+        span = line_range(ep)
+        kicker = '        <p class="label">%s &middot; %s%s</p>\n' % (
+            esc_title, esc(label),
+            " &middot; lines " + span if span else "") if label else ""
         with open(os.path.join(folder, page), "w", encoding="utf-8") as f:
             f.write(head(headline + " | " + esc_title) + KEYS +
                     '</head>\n<body class="episode" style="%s">\n    <main>\n' % style +

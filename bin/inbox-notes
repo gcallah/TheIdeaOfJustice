@@ -30,6 +30,13 @@ given; then it is added after that text. Notes already placed are
 skipped: those whose first eight words are in their episode, in order
 (one may differ, so a typo fixed after placing does not matter).
 
+When the book's episodes have "lines:" ranges (Antigone), each paragraph
+that starts with a line number ("182:", "313-314:") is filed in the
+episode whose range holds it, whatever the heading says; a heading
+naming just the book ("# Antigone") is enough. Paragraphs without a
+number go with the one before them (or, at the start of the note, to
+the episode the heading names).
+
 A line "Some definitions:" (or "Definitions:", "Notes and definitions:") starts a list of terms, one per line, each
 followed by a colon (and perhaps a definition). The list is placed as a
 Markdown list headed "Definitions:", "- **term:** definition", set off by a horizontal rule
@@ -61,6 +68,10 @@ HEADING = re.compile(r"^#+\s*(.*?)\s*#*\s*$")
 DASHES = re.compile(r"^[\s\-\u2010-\u2015]+$")
 PLACEHOLDER = re.compile(r"<!--.*?go here\.\s*-->", re.S)
 META = re.compile(r"^([a-z]+):\s*(.*)$")
+SPAN = re.compile(r"^\s*(\d+)\s*[-\u2013]\s*(\d+)\s*$")
+# A note that starts with a line number: "182:", "182-183:", "Line 525:".
+LINE_NOTE = re.compile(r"^\s*(?:lines?\s*)?(\d+)(?:\s*[-\u2013]\s*\d+)?\s*:",
+                       re.I)
 ROMAN = re.compile(r"^(x{0,2})(ix|iv|v?i{0,3})$")
 ORDINALS = ["first", "second", "third", "fourth", "fifth", "sixth",
             "seventh", "eighth", "ninth", "tenth"]
@@ -125,18 +136,29 @@ class Book:
                 break
         for k, h in enumerate(heads):
             end = heads[k + 1] if k + 1 < len(heads) else len(self.lines)
-            j, label = h + 1, ""
+            j, label, span = h + 1, "", None
             while j < end and META.match(self.lines[j]):
                 key, val = META.match(self.lines[j]).groups()
                 if key == "label":
                     label = val.strip()
+                m = SPAN.match(val) if key == "lines" else None
+                if m:
+                    span = (int(m.group(1)), int(m.group(2)))
                 j += 1
-            self.episodes.append(Episode(self, k + 1,
-                                         self.lines[h][3:].strip(),
-                                         label, j, end))
+            ep = Episode(self, k + 1, self.lines[h][3:].strip(),
+                         label, j, end)
+            ep.span = span
+            self.episodes.append(ep)
         self.names = {w for w in words(self.title) if w not in STOP}
         if "ethic" in self.names:
             self.names |= {"ne"}
+
+    def by_line(self, n):
+        """The episode whose "lines:" range holds line n, or None."""
+        for e in self.episodes:
+            if e.span and e.span[0] <= n <= e.span[1]:
+                return e
+        return None
 
     def body(self, ep):
         return "".join(self.lines[ep.start:ep.end])
@@ -222,6 +244,32 @@ def split_notes(path, books):
         buf.append(line)
     flush()
     return notes
+
+
+def by_lines(text, book, default):
+    """Split a note among the episodes its line numbers fall in:
+    [(episode, text)], or None when the book has no "lines:" ranges or
+    the note no line numbers. A paragraph without a line number goes with
+    the one before it; those before the first numbered one go to default
+    (the episode the heading names), else to the first numbered one's."""
+    if not book.episodes or not all(e.span for e in book.episodes):
+        return None
+    paras = [p for p in re.split(r"\n\s*\n", text.strip()) if p.strip()]
+    eps = []
+    for p in paras:
+        m = LINE_NOTE.match(p)
+        eps.append(book.by_line(int(m.group(1))) if m else None)
+    found = [e for e in eps if e]
+    if not found:
+        return None
+    cur, groups = default or found[0], []
+    for p, e in zip(paras, eps):
+        cur = e or cur
+        if groups and groups[-1][0] is cur:
+            groups[-1][1].append(p)
+        else:
+            groups.append((cur, [p]))
+    return [(e, "\n\n".join(ps)) for e, ps in groups]
 
 
 def normal(text):
@@ -336,6 +384,48 @@ def main():
         print(f"no notes in {inbox}")
         return
     touched, waiting = set(), 0
+
+    def handle(book, index, text, f, moved):
+        """List, or place, one note for episode number index of book;
+        return the book (reloaded if it was written)."""
+        nonlocal waiting
+        ep = book.episodes[index - 1]
+        body = book.body(ep)
+        if placed(text, body):
+            return book                          # already placed
+        where = f"{book.short()}, {ep.label}: {ep.headline}"
+        if moved:
+            where += "   (filed by line number)"
+        text, blank = definitions(split_quotes(verse_breaks(text)))
+        # Pictures pasted into a note (Notes' "Attachments") are not
+        # placed; any wanted on the site are added by hand.
+        text = re.sub(r"(?m)^\s*!\[[^\]]*\]\([^)]*\)\s*\n?", "",
+                      text).strip()
+        has_slot = PLACEHOLDER.search(body)
+        if place and (has_slot or append):
+            if has_slot:
+                blk = body.replace(has_slot.group(0), text, 1)
+            else:
+                blk = body.rstrip() + "\n\n" + text + "\n\n"
+            book.lines[ep.start:ep.end] = blk.splitlines(keepends=True)
+            book.path.write_text("".join(book.lines))
+            reloaded = Book(book.path)           # line numbers shifted
+            books[books.index(book)] = reloaded
+            touched.add(book.path)
+            how = "placed " if has_slot else "appended"
+            print(f"{how} → {where}   [{f.name}]")
+            if blank:
+                print(f"    to define: {', '.join(blank)}")
+            return reloaded
+        waiting += 1
+        note = "" if has_slot else "   (already has text: append?)"
+        print(f"→ {where}{note}   [{f.name}]")
+        if blank:
+            print(f"    to define: {', '.join(blank)}")
+        for l in text.splitlines():
+            print("    " + l)
+        print()
+        return book
     for f in files:
         carry = None                             # book of a title heading
         for head, text in split_notes(f, books):
@@ -349,50 +439,25 @@ def main():
                 carry = None
             label = head or f.name
             eps = find_episodes(hw, book) if book else []
-            if len(eps) == 1:
-                ep = eps[0]
-                body = book.body(ep)
-                if placed(text, body):
-                    continue                     # already placed
-                where = f"{book.short()}, {ep.label}: {ep.headline}"
-                text, blank = definitions(split_quotes(verse_breaks(text)))
-                # Pictures pasted into a note (Notes' "Attachments") are
-                # not placed; any wanted on the site are added by hand.
-                text = re.sub(r"(?m)^\s*!\[[^\]]*\]\([^)]*\)\s*\n?", "",
-                              text).strip()
-                has_slot = PLACEHOLDER.search(body)
-                if place and (has_slot or append):
-                    if has_slot:
-                        blk = body.replace(has_slot.group(0), text, 1)
-                    else:
-                        blk = body.rstrip() + "\n\n" + text + "\n\n"
-                    book.lines[ep.start:ep.end] = blk.splitlines(keepends=True)
-                    book.path.write_text("".join(book.lines))
-                    reloaded = Book(book.path)       # line numbers shifted
-                    books[books.index(book)] = reloaded
-                    book = reloaded
-                    touched.add(book.path)
-                    how = "placed " if has_slot else "appended"
-                    print(f"{how} → {where}   [{f.name}]")
-                    if blank:
-                        print(f"    to define: {', '.join(blank)}")
-                    continue
-                waiting += 1
-                note = "" if has_slot else "   (already has text: append?)"
-                print(f"→ {where}{note}   [{f.name}]")
-                if blank:
-                    print(f"    to define: {', '.join(blank)}")
+            named_ep = eps[0] if len(eps) == 1 else None
+            groups = by_lines(text, book, named_ep) if book else None
+            if groups is None and named_ep:
+                groups = [(named_ep, text)]
+            if groups:
+                for ep, part in groups:
+                    moved = named_ep is not None and ep is not named_ep
+                    book = handle(book, ep.index, part, f, moved)
+                continue
+            waiting += 1
+            if not book:
+                print(f"? no book in heading “{label}”   [{f.name}]")
+            elif not eps:
+                print(f"? {book.short()}: no chapter in “{label}”"
+                      f"   [{f.name}]")
             else:
-                waiting += 1
-                if not book:
-                    print(f"? no book in heading “{label}”   [{f.name}]")
-                elif not eps:
-                    print(f"? {book.short()}: no chapter in “{label}”"
-                          f"   [{f.name}]")
-                else:
-                    print(f"? “{label}” could be:   [{f.name}]")
-                    for e in eps:
-                        print(f"      {book.short()}, {e.label}: {e.headline}")
+                print(f"? “{label}” could be:   [{f.name}]")
+                for e in eps:
+                    print(f"      {book.short()}, {e.label}: {e.headline}")
             for l in text.splitlines():
                 print("    " + l)
             print()
