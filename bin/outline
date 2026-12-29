@@ -41,6 +41,8 @@ The Markdown looks like this:
 - Everything after those lines, up to the next "##", is the episode's text.
   An HTML comment (<!-- ... -->) there doesn't show on the page, so it makes
   a good placeholder.
+- A "### Notes and Definitions" heading is shown as just "Notes" when its
+  section has no definitions list (a "Definitions:" line).
 - "assigned: 1 2 3 ..." (optional, under the title) lists the episode
   numbers students must read: they show brighter in the contents, and a
   sentence under the list names them ("You are expected to read
@@ -86,6 +88,24 @@ def markdown(text):
                          input=text, capture_output=True, text=True, check=True)
     return "".join("        " + line + "\n" if line else "\n"
                    for line in out.stdout.rstrip("\n").split("\n"))
+
+
+NOTES_DEFS = re.compile(r"^###\s+Notes and Definitions\s*$")
+DEFS_LINE = re.compile(r"^\s*(?:some\s+)?definitions\s*:\s*$", re.I)
+
+
+def notes_heading(lines):
+    """Show "### Notes and Definitions" as "### Notes" when its section
+    (up to the next heading) has no definitions list."""
+    lines = list(lines)
+    for i, line in enumerate(lines):
+        if NOTES_DEFS.match(line):
+            j = i + 1
+            while j < len(lines) and not lines[j].startswith("#"):
+                j += 1
+            if not any(DEFS_LINE.match(l) for l in lines[i + 1:j]):
+                lines[i] = "### Notes"
+    return lines
 
 
 def parse(path):
@@ -252,7 +272,7 @@ def main():
                     '</head>\n<body class="episode" style="%s">\n    <main>\n' % style +
                     kicker +
                     "        <h1>%s</h1>\n" % headline +
-                    markdown("\n".join(ep["body"])) +
+                    markdown("\n".join(notes_heading(ep["body"]))) +
                     '        <nav class="slides">\n'
                     '            <span class="prev">%s</span>\n'
                     '            <span class="contents"><a href="%s">Contents</a></span>\n'

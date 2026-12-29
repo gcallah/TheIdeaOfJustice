@@ -14,9 +14,13 @@ Before dawn, outside the royal palace of Thebes, Antigone tells her sister Ismen
 
 ---
 
-### Notes and Definitions
+### Background
 
 Antigone and Ismene are the daughters of Oedipus, and the play opens in the wreckage of his story. An oracle warned King Laius of Thebes that his son would kill him, so Laius and his wife Jocasta had their baby left on a mountainside to die. The child was saved and raised as the son of the king and queen of Corinth. As a young man, Oedipus heard from the oracle at Delphi that he would kill his father and marry his mother, and fled Corinth to escape that fate. On the road he quarreled with a stranger at a crossroads and killed him: it was Laius. He went on to Thebes, freed the city from the Sphinx by answering her riddle, and as his reward became king and married the widowed queen, Jocasta. They had four children: Eteoclês, Polyneices, Antigone and Ismene. When, years later, a plague struck Thebes, Oedipus investigated the cause, and discovered that he had killed his father and married, and had four children with, his own mother. Jocasta hanged herself, and Oedipus blinded himself and went into exile. His sons then quarreled over the throne; Polyneices, driven out by Eteoclês, raised an army at Argos and marched against Thebes, and the brothers killed each other at the seventh gate. Creon, Jocasta's brother, is now king. (Sophocles tells the central part of this story in *Oedipus the King*.)
+
+---
+
+### Notes
 
 25: "So he has honor among the dead."
 
