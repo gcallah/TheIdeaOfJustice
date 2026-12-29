@@ -153,7 +153,40 @@ The Guard brings Antigone in. The guards had swept the dust from the body, and s
 
 ### Notes and Definitions
 
-<!-- Your notes on the Second Episode go here. -->
+450-457:
+"What laws? I never heard it was Zeus\
+Who made that announcement.\
+And it wasn't justice, either...\
+and I never heard your announcements\
+give you -- a mere human being --\
+Power to trample the gods' unfailing\
+Unwritten laws."
+
+Antigone rejects the idea that some human-made law can overturn what she understands as divine law, for example, her obligation to properly bury her brother.
+
+486: "And I don't care if she's my sister's child"
+
+Creon rejects the claim that kinship should influence the decisions he makes as ruler of the polis.
+
+500-501: "Your words disgust me, I hope they always will.\
+and I'm sure you are disgusted by what I say."
+
+Antigone explicitly recognizes that she and Creon are operating within two different ethical frameworks.
+
+508-509: Antigone claims that "everyone" in Thebes sees things her way, but simply has been silenced by Creon. Do you think she is correct?
+
+523: Antigone says, "I cannot side with hatred. My nature sides with love."
+
+Is she correct? Might obeying the laws of the polis even at an extreme cost, as Socrates does in the *Crito*, not be seen as a kind of love itself?
+
+532-533: "I never realized\
+I was raising a pair of deadly, crazed revolutionaries!"
+
+Following one's own conscience, in defiance of the state, per Creon, is a revolutionary act. Here we hear an early version of Hobbes' argument from *Leviathan*.
+
+What do you make of Ismene's willingness to die along with her sister?
+
+559: Antigone indicates that the dead agree with her. Should they have a vote in whether our actions are just?
 
 ## The Chorus Laments the Curse on the House of Labdacus
 label: Second Stasimon
