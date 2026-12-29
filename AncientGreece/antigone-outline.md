@@ -115,7 +115,7 @@ credit: Antoon Derkinderen, <i>The Building of the Argo</i>, c. 1901–1911, Rij
 
 ### Summary
 
-In one of the most famous odes in Greek tragedy, the Chorus sings that there are many wonders in the world, but none more wonderful, or more terrible, than man. He crosses the stormy sea, ploughs the earth year after year, snares birds, fish and beasts, and tames the horse and the mountain bull. He has taught himself speech, thought, and the ways of living in cities, and has found a cure for every ill except death. But his skill can lead him to evil as well as good. The man who honours the laws of the land and the justice of the gods stands high in his city; the man who recklessly does wrong is a man without a city. As the ode ends, the elders are astonished to see Antigone brought in under guard.
+In one of the most famous odes in Greek tragedy, the Chorus sings that there are many wonders in the world, but none more wonderful, or more terrible, than man. He crosses the stormy sea, ploughs the earth year after year, snares birds, fish and beasts, and tames the horse and the mountain bull. He has taught himself speech and the ways of living in cities, and has found a cure for every ill except death. But his skill can lead him to evil as well as good. The man who honours the laws of the land and the justice of the gods stands high in his city; the man who recklessly does wrong is a man without a city. As the ode ends, the elders are astonished to see Antigone brought in under guard.
 
 ---
 
