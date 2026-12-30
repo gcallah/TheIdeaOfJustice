@@ -418,7 +418,34 @@ Contrast an earlier scene. The Trojan Adrastus clasps Menelaus' knees and begs t
 
 ### Notes and Definitions
 
-<!-- Your notes on Book 6 go here. -->
+---
+
+Definitions:
+
+- **Arisbe:** A town in the Troad, near the Hellespont, an ally of Troy.
+- **Tamarisk:** A shrub or small tree with feathery foliage that grows in sandy, dry or salty ground.
+- **Ferrule:** A metal ring or cap fitted round the end of a shaft; Hector's spear has a gold ring holding its bronze point.
+- **Artemis:** Daughter of Zeus and Leto and twin sister of Apollo, the virgin goddess of the hunt and of wild animals. Her arrows were said to bring sudden death to women, as Apollo's did to men.
+
+---
+
+120-122: Once again, people are identified by noting who they descended from.
+
+231-235: Common hospitality between a Greek's and a Trojan's grandfathers produces a bond that means they will not fight each other.
+
+327: "But Pallas Athena denied her prayer."
+
+The Greek gods were willful, held grudges, and could deny a supplicant's prayer if it suited them to do so.
+
+450: "shot by Artemis's arrows"
+
+Artemis was the goddess of sudden death.
+
+<figure><img src="../images/iliad-06-artemis.jpg" class="smaller" alt="Marble statue of Artemis in a short tunic, reaching over her shoulder for an arrow, with a leaping deer beside her"/><figcaption>Artemis the huntress reaching for an arrow, with a deer: the <i>Diana of Versailles</i>, a Roman marble copy (1st&ndash;2nd century AD) of a Greek bronze perhaps by Leochares, Louvre. Photo by Shonagon, <a href="https://commons.wikimedia.org/wiki/File:Diane_de_Versailles_-_Mus%C3%A9e_du_Louvre_AGER_Ma_589.jpg">CC0, via Wikimedia Commons</a>.</figcaption></figure>
+
+513: "And no man has ever escaped his fate."
+
+Again, we see the importance of fate for the Greeks.
 
 ## Hector and Ajax Duel
 label: Book 7

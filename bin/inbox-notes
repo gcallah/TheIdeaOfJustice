@@ -44,6 +44,8 @@ above and below, and the terms with no
 definition yet are printed as "to define: ..." so they can be filled in.
 A number or two numbers joined by a dash before the colon ("172-173:")
 is always a line number, never a term; it ends the list.
+A term already defined anywhere in the work (or earlier in the same
+note) is left out, and reported as "already defined, left out: ...".
 
 A line wholly in [square brackets] is an instruction to Claude: it is
 placed as written, for Claude to carry out and replace, and is ignored
@@ -276,12 +278,55 @@ def normal(text):
     return " ".join(words(re.sub(r"<!--.*?-->", "", text, flags=re.S)))
 
 
-def placed(text, body):
+def defined(path):
+    """The terms (lower case) already in a definitions list in the file."""
+    return {t.strip().lower() for t in
+            re.findall(r"(?m)^- \*\*([^:*]+):\*\*", path.read_text())}
+
+
+def skip_defined(text, known):
+    """Drop from the note's definitions lists each term that is already
+    defined in the work (or earlier in the same note), and a list left
+    empty; return (text, skipped terms)."""
+    out, skipped, seen, in_defs, head = [], [], set(known), False, None
+    for line in text.splitlines():
+        if DEFS.match(line.rstrip()):
+            in_defs, head = True, line
+            continue
+        if in_defs:
+            m = TERM.match(line)
+            if (m and len(m.group(1).split()) <= 5
+                    and not LINENO.match(m.group(1))):
+                term = m.group(1).strip().lower()
+                if term in seen:
+                    skipped.append(m.group(1).strip())
+                    continue
+                seen.add(term)
+                if head is not None:
+                    out.append(head)
+                    head = None
+                out.append(line)
+                continue
+            if not line.strip():
+                out.append(line)
+                continue
+            in_defs, head = False, None
+        out.append(line)
+    return "\n".join(out), skipped
+
+
+def placed(text, body, known=()):
     """Are the note's first eight words in body, in order (definitions
     filled in after placing may come between them)?"""
     # "Some definitions:" is placed as "Definitions:", and a [bracketed]
-    # instruction line is replaced by what it asked for.
+    # instruction line is replaced by what it asked for.  Terms defined
+    # in the work were left out when the note was placed.
     text = INSTRUCTION.sub("", text)
+    if known and placed(text, body):
+        return True
+    text, skipped = skip_defined(text, known)
+    if skipped and not normal(text).strip():
+        return True                     # nothing but terms already defined
     norm = lambda t: re.sub(r"\b(?:some|note and) (?=definitions?\b)", "",
                                 normal(t))
     # One word may differ, so a typo fixed after placing doesn't matter.
@@ -391,8 +436,11 @@ def main():
         nonlocal waiting
         ep = book.episodes[index - 1]
         body = book.body(ep)
-        if placed(text, body):
+        known = defined(book.path)
+        if placed(text, body, known):
             return book                          # already placed
+        # A term already defined in the work is not defined again.
+        text, skipped = skip_defined(text, known)
         where = f"{book.short()}, {ep.label}: {ep.headline}"
         if moved:
             where += "   (filed by line number)"
@@ -416,12 +464,16 @@ def main():
             print(f"{how} → {where}   [{f.name}]")
             if blank:
                 print(f"    to define: {', '.join(blank)}")
+            if skipped:
+                print(f"    already defined, left out: {', '.join(skipped)}")
             return reloaded
         waiting += 1
         note = "" if has_slot else "   (already has text: append?)"
         print(f"→ {where}{note}   [{f.name}]")
         if blank:
             print(f"    to define: {', '.join(blank)}")
+        if skipped:
+            print(f"    already defined, left out: {', '.join(skipped)}")
         for l in text.splitlines():
             print("    " + l)
         print()
