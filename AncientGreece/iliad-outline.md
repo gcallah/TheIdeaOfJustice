@@ -469,7 +469,25 @@ The most important scene for us takes place in the Trojan assembly. The elder An
 
 ### Notes and Definitions
 
-<!-- Your notes on Book 7 go here. -->
+---
+
+Definitions:
+
+- **Zeus' ancient oak tree:** A great oak sacred to Zeus that stood on the plain near the Scaean Gates of Troy, a landmark in the fighting.
+
+---
+
+4-6: "Zeus sometimes gives a tailwind to sailors.\
+At just the moment their arms and legs\
+Can push no more their polished firwood oars."
+
+The gods intervene in strange ways in the lives of the Greeks.
+
+61-64: "And Athena and silver-bowed Apollo\
+Sat like vultures in Zeus' tall oak\
+Enjoying the warriors"
+
+The gods view the human world as a sort of entertaining play.
 
 ## Zeus Turns the Tide Against the Greeks
 label: Book 8
