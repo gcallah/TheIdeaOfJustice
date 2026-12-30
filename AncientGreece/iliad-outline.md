@@ -463,7 +463,7 @@ Athena and Apollo arrange a lull in the fighting, and Hector challenges the best
 
 Hector and Ajax fight a duel that ends, as night falls, not in a death but in an exchange of gifts and praise. The two sides also agree to a truce to burn their dead. Even enemies, it seems, share some rules.
 
-The most important scene for us takes place in the Trojan assembly. The elder Antenor says plainly that Troy is fighting in the wrong: "we are fighting now as men who have broken faithful oaths," and he urges the Trojans to give back Helen and her treasure. Paris refuses to give up Helen, though he offers to return the treasure and add more of his own. The Greeks reject the offer. Notice that the Trojans themselves know which side justice is on. Why doesn't that knowledge end the war?
+The most important scene for us takes place in the Trojan assembly. The elder Antenor says plainly that Troy is fighting in the wrong: "we are fighting now as men who have broken faithful oaths," and he urges the Trojans to give back Helen and her treasure. Paris refuses to give up Helen, though he offers to return the treasure and add more of his own. The Greeks reject the offer. Notice that the Trojans themselves know which side justice is on. Then why do they keep on fighting?
 
 ---
 
