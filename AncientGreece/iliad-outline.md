@@ -479,6 +479,8 @@ Definitions:
 - **Alexander:** Another name for Paris.
 - **Poseidon:** Brother of Zeus, god of the sea, earthquakes and horses. He and Apollo built the walls of Troy for King Laomedon, and he resents the Greeks' new wall as a rival to them.
 
+<figure><img src="../images/iliad-07-poseidon.jpg" class="smaller" alt="Red-figure painting on a black vase: bearded Poseidon seated on a throne, holding his trident upright and a libation bowl"/><figcaption>Poseidon enthroned, holding his trident and a libation bowl: detail of an Athenian red-figure amphora by the Painter of the Louvre Symposium, c. 450&ndash;440 BC, Louvre. Photo &copy; Marie-Lan Nguyen, <a href="https://commons.wikimedia.org/wiki/File:Poseidon_Louvre_G377.jpg">CC BY 4.0, via Wikimedia Commons</a>.</figcaption></figure>
+
 ---
 
 4-6: "Zeus sometimes gives a tailwind to sailors.\
