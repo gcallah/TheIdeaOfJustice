@@ -474,6 +474,10 @@ The most important scene for us takes place in the Trojan assembly. The elder An
 Definitions:
 
 - **Zeus' ancient oak tree:** A great oak sacred to Zeus that stood on the plain near the Scaean Gates of Troy, a landmark in the fighting.
+- **Pheia:** A town on the coast of Elis, in the western Peloponnese, where the young Nestor fought and killed the giant Ereuthalion.
+- **Chine:** The backbone, or a cut of meat along it; the long chine of the ox was the portion of honor given to Ajax at the feast.
+- **Alexander:** Another name for Paris.
+- **Poseidon:** Brother of Zeus, god of the sea, earthquakes and horses. He and Apollo built the walls of Troy for King Laomedon, and he resents the Greeks' new wall as a rival to them.
 
 ---
 
@@ -488,6 +492,21 @@ Sat like vultures in Zeus' tall oak\
 Enjoying the warriors"
 
 The gods view the human world as a sort of entertaining play.
+
+285-286: "He lay curled on his back under his shield,\
+But Apollo quickly put him on his feet again."
+
+Once again, we see the gods directly prompting the activities of individual humans.
+
+350-356: The idea of building defensive fortifications for their ships apparently only occurs to the Greeks after 9 years of besieging Troy.
+
+422-423: "One does not stint the dead, or deny to them\
+The swift consolation of fire."
+
+492-493: "And all night long Zeus the counselor\
+Devised evil for them."
+
+The gods can be downright malicious at times.
 
 ## Zeus Turns the Tide Against the Greeks
 label: Book 8
