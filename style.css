@@ -415,6 +415,15 @@ body.episode main ul {
     margin: 0 0 1.1em;
 }
 
+body.episode main ol {
+    display: block;
+    text-align: left;
+    font-size: 1.2rem;
+    line-height: 1.65;
+    margin: 0 0 1.1em;
+    padding-left: 1.6em;
+}
+
 body.episode main li {
     margin: 0 0 0.3em;
 }

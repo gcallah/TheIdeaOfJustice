@@ -548,7 +548,96 @@ Achilles refuses. He says that the coward and the brave man receive the same hon
 
 ### Notes and Definitions
 
-<!-- Your notes on Book 9 go here. -->
+---
+
+Definitions:
+
+- **Boreas:** The North Wind, personified as a god.
+- **Zephyr:** The West Wind, personified as a god.
+- **Curetes:** A people who, in the story Phoenix tells of Meleager, made war on the Aetolians and besieged Calydon.
+- **Aetolians:** The people of Aetolia, a region of west-central Greece north of the Gulf of Corinth.
+- **Calydon:** The chief city of Aetolia, home of the hero Meleager. Artemis, angry at a neglected sacrifice, sent a great boar to ravage its land.
+- **Eëtion's town:** Thebe, a city near Troy ruled by Eëtion, Andromache's father. Achilles sacked it and killed Eëtion.
+- **Gable:** The triangular upper part of a wall at the end of a sloping roof.
+
+<figure><img src="../images/iliad-09-boar.jpg" alt="Painting of hunters on foot and horseback spearing a huge boar, which has killed a man lying beneath it"/><figcaption>Meleager spears the boar that Artemis sent to ravage Calydon, the start of the quarrel Phoenix recounts: Peter Paul Rubens, <i>The Calydonian Boar Hunt</i>, c. 1611&ndash;12, J. Paul Getty Museum. <a href="https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Calydonian_Boar_Hunt_-_Google_Art_Project.jpg">Public domain, via Wikimedia Commons</a>.</figcaption></figure>
+
+---
+
+44-45: "Do you really think\
+The sons of the Achaeans are unwarlike and weak?"
+
+Today, calling someone "warlike" is typically an insult. But not to the Greeks of Homer's time... or other people living in warrior societies.
+
+74-75: "Your huts are filled with wine, which our ships\
+Transport daily over the sea from Thrace"
+
+The narrowness of the water separating Troy from Greece makes it plausible that the Greeks could maintain a 10-year siege.
+
+162: "Only Hades cannot be appeased."
+
+The other gods can be swayed by prayer and sacrifice. But death comes, in the end, to every mortal.
+
+190-194: "And found him plucking clear notes on a lyre --\
+A beautiful instrument with a silver bridge\
+He had taken when he ransacked Eëtion's town --\
+Accompanying himself as he sang the glories\
+Of heroes in war."
+
+Notable here:
+
+1. No embarrassment about looting the defeated enemy for wealth;
+2. There is nothing more glorious than being a war hero.
+
+260-261: "Steer clear of scheming strife,\
+So the Greeks, young and old, will honor you."
+
+"Scheming strife" would generally be considered wrong today, just as in Homer's time. But the reason is very different: today, we would generally consider both scheming and strife to be intrinsically wrong. But Homer considers them wrong because they lead to people not *honoring* the schemer. (And of course, today, there are still people who primarily care about looking good in the eyes of others. But they will typically hide that fact.)
+
+267-298: These lines exactly duplicate lines 127 to 158.
+This would seem too odd to us in a book of fiction today, but consider a modern pop song.
+
+Question: Achilles has pledged to never join in the war again. So why does he remain on the beach, looking on at the war, when he could sail home instead?
+
+424-428: "Tells me two fates sweep me on to my death.\
+If I stay here and fight, I'll never return home,\
+But my glory will be undying forever.\
+If I return home to my dear fatherland\
+My glory is lost, but my life will be long."
+
+Note that this is a difficult choice for Achilles. Glory is weighed roughly equally against suffering an early death. And his reward for virtuously choosing early death over safety is not anything like "eternal salvation," but instead, is glory.
+
+472-475: "I decided to kill him\
+With a sharp sword, but some god calmed me down --\
+Putting in my mind what people would say,\
+The names they would call me"
+
+Phoenix here is recalling what he was thinking when he was contemplating killing his father.
+
+He does not restrain because the act itself fills him with revulsion, but because he recalls how much obloquy people will heap on him if he is a parricide.
+
+<figure><img src="../images/iliad-09-phoenix.jpg" class="smaller" alt="Inside of a red-figure cup: a white-haired old man seated on a stool holds out a cup as a young woman pours for him"/><figcaption>Old Phoenix, Achilles' tutor, served by Briseis: Attic red-figure cup by the Brygos Painter, c. 490 BC, Louvre. <a href="https://commons.wikimedia.org/wiki/File:Briseis_and_phoenix_cropped_1200px.jpg">Public domain (CC0), via Wikimedia Commons</a>.</figcaption></figure>
+
+501-502: "Unless I set you on my lap and cut your food up\
+And fed it to you and held the wine to your lips."
+
+Notice that infants who cannot cut their own food and will sit on adults' laps to eat are nevertheless given wine to drink.
+
+609-611: "A captured people -- the men killed\
+The town itself burnt, the women and children\
+Led into slavery."
+
+This was simply the expected result if you lost a bitter war against an enemy: all the men in your city would be killed, and all the women and children would become slaves. Being a slave was typically the result of one's polity having lost a war.
+
+624-626: Achilles claims that his honor comes from Zeus. Does this represent the emergence of a post-tribal morality?
+
+631: "Hate him because I hate him. It's as simple as that."
+
+But here Achilles reverts to a pure clan-based morality: you do not ask whether an enemy of someone in your clan is right or wrong. You simply side with the person in your clan.
+
+666: "And Achilles, great runner, answered him:"
+
+Why is it mentioned that Achilles is a "great runner" when he is, in fact, sitting down and having a discussion at this point?
 
 ## Odysseus and Diomedes Raid by Night
 label: Book 10
