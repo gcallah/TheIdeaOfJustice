@@ -614,7 +614,7 @@ The names they would call me"
 
 Phoenix here is recalling what he was thinking when he was contemplating killing his father.
 
-He does not restrain because the act itself fills him with revulsion, but because he recalls how much obloquy people will heap on him if he is a parricide.
+He does not restrain himself because the act itself fills him with revulsion, but because he recalls how much obloquy people will heap on him if he is a parricide.
 
 <figure><img src="../images/iliad-09-phoenix.jpg" class="smaller" alt="Inside of a red-figure cup: a white-haired old man seated on a stool holds out a cup as a young woman pours for him"/><figcaption>Old Phoenix, Achilles' tutor, served by Briseis: Attic red-figure cup by the Brygos Painter, c. 490 BC, Louvre. <a href="https://commons.wikimedia.org/wiki/File:Briseis_and_phoenix_cropped_1200px.jpg">Public domain (CC0), via Wikimedia Commons</a>.</figcaption></figure>
 
