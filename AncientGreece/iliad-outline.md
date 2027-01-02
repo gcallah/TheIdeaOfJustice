@@ -757,7 +757,67 @@ In the middle of the fighting Homer gives us his clearest picture of divine just
 
 ### Notes and Definitions
 
-<!-- Your notes on Book 16 go here. -->
+---
+
+Definitions:
+
+- **God of Dodona:** Zeus, as worshipped at his ancient oracle at Dodona in Epirus, in northwestern Greece, where his will was read in the rustling of a sacred oak.
+- **Pelasgian God:** Zeus again. The Pelasgians were the people thought to have lived in Greece before the Greeks, so the title marks Zeus of Dodona as a god of great antiquity.
+- **Chimaera:** a fire-breathing monster, part lion, part goat and part serpent, killed by the hero Bellerophon.
+- **Leto's son:** Apollo, son of Zeus and the goddess Leto.
+- **Baldric:** a belt worn over one shoulder and across the body, to carry a sword or a shield.
+
+<figure><img src="../images/iliad-16-dodona.jpg" class="smaller" alt="Ruins of the temple of Zeus at Dodona, with an oak tree growing in the middle and mountains behind"/><figcaption>The sanctuary of Zeus at Dodona, with an oak planted where the oracle's sacred tree once stood. Photo by Cosal, 2015. <a href="https://commons.wikimedia.org/wiki/File:Dodona,_Zeus_Temple_with_(replacement)_Oracle_Oak.JPG">CC BY-SA 4.0, via Wikimedia Commons</a>.</figcaption></figure>
+
+---
+
+34-35: "You and your damned honor!"
+
+Our theme sounds again.
+
+102-107:
+"O Patroclus, I wish to Father Zeus\
+And to Athena and Apollo\
+That all of them, Greeks and Trojans alike,\
+Every last man on Troy's dusty plain,\
+Were dead, and only you and I were left\
+To rip Ilion down, stone by sacred stone."
+
+The rage of Achilles!
+
+<figure><img src="../images/iliad-16-sosias.jpg" alt="Red-figure painting inside a cup: Achilles, in a helmet, binds a bandage around the arm of the wounded Patroclus, who sits on his shield"/><figcaption>Achilles binds the wounded Patroclus. Sosias Painter, Attic red-figure cup, c. 500 BC, Altes Museum, Berlin. Photo by ArchaiOptix. <a href="https://commons.wikimedia.org/wiki/File:Sosias_Painter_ARV_21_1_Achilles_tending_Patroklos_-_Herakles_entering_Olympus_(02).jpg">CC BY-SA 4.0, via Wikimedia Commons</a>.</figcaption></figure>
+
+413-423:
+"When the storm finally breaks, on a day\
+During harvest, the black earth is soaked\
+Until it can hold no more, and still the rain\
+Comes down in sheets as Zeus' judgment\
+On men who govern by violence\
+And drive justice out with their crooked verdicts,\
+As if they have never heard of an Angry God.\
+All the rivers flood their banks, and every hill\
+Is rutted with torrents that feed the rivers,\
+And down from the mountains the waters roar\
+And sweep men's tillage into the shining sea."
+
+This is a different Zeus than the capricious one we see in other passages.
+
+446: "His soul crawled off."
+
+The afterlife exists for Homer, but it is certainly not paradise.
+
+561-562: "Glaucus felt the god's strength pulsing through him"
+
+Enthusiasm!
+
+639: "And he was dead, in the hated dark,"
+
+Similar point as line 446.
+
+678-679: "And not once did Zeus\
+Avert his luminous eyes from the combatants."
+
+Human life has entertainment for the gods.
 
 ## The Battle over Patroclus's Body
 label: Book 17
