@@ -762,14 +762,16 @@ In the middle of the fighting Homer gives us his clearest picture of divine just
 Definitions:
 
 - **God of Dodona:** Zeus, as worshipped at his ancient oracle at Dodona in Epirus, in northwestern Greece, where his will was read in the rustling of a sacred oak.
-- **Pelasgian God:** Zeus again. The Pelasgians were the people thought to have lived in Greece before the Greeks, so the title marks Zeus of Dodona as a god of great antiquity.
-- **Chimaera:** a fire-breathing monster, part lion, part goat and part serpent, killed by the hero Bellerophon.
-- **Leto's son:** Apollo, son of Zeus and the goddess Leto.
-- **Baldric:** a belt worn over one shoulder and across the body, to carry a sword or a shield.
 
 <figure><img src="../images/iliad-16-dodona.jpg" class="smaller" alt="Ruins of the temple of Zeus at Dodona, with an oak tree growing in the middle and mountains behind"/><figcaption>The sanctuary of Zeus at Dodona, with an oak planted where the oracle's sacred tree once stood. Photo by Cosal, 2015. <a href="https://commons.wikimedia.org/wiki/File:Dodona,_Zeus_Temple_with_(replacement)_Oracle_Oak.JPG">CC BY-SA 4.0, via Wikimedia Commons</a>.</figcaption></figure>
 
+- **Pelasgian God:** Zeus again. The Pelasgians were the people thought to have lived in Greece before the Greeks, so the title marks Zeus of Dodona as a god of great antiquity.
+- **Chimaera:** a fire-breathing monster, part lion, part goat and part serpent, killed by the hero Bellerophon.
+
 <figure><img src="../images/iliad-16-chimaera.jpg" class="smaller" alt="Bronze statue of the Chimaera: a snarling lion with a goat's head rising from its back and a serpent for a tail"/><figcaption>The <i>Chimaera of Arezzo</i>, Etruscan bronze, c. 400 BC, National Archaeological Museum, Florence. Photo by Lucarelli. <a href="https://commons.wikimedia.org/wiki/File:Chimera_di_Arezzo.jpg">Public domain, via Wikimedia Commons</a>.</figcaption></figure>
+
+- **Leto's son:** Apollo, son of Zeus and the goddess Leto.
+- **Baldric:** a belt worn over one shoulder and across the body, to carry a sword or a shield.
 
 ---
 
