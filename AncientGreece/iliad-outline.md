@@ -769,6 +769,8 @@ Definitions:
 
 <figure><img src="../images/iliad-16-dodona.jpg" class="smaller" alt="Ruins of the temple of Zeus at Dodona, with an oak tree growing in the middle and mountains behind"/><figcaption>The sanctuary of Zeus at Dodona, with an oak planted where the oracle's sacred tree once stood. Photo by Cosal, 2015. <a href="https://commons.wikimedia.org/wiki/File:Dodona,_Zeus_Temple_with_(replacement)_Oracle_Oak.JPG">CC BY-SA 4.0, via Wikimedia Commons</a>.</figcaption></figure>
 
+<figure><img src="../images/iliad-16-chimaera.jpg" class="smaller" alt="Bronze statue of the Chimaera: a snarling lion with a goat's head rising from its back and a serpent for a tail"/><figcaption>The <i>Chimaera of Arezzo</i>, Etruscan bronze, c. 400 BC, National Archaeological Museum, Florence. Photo by Lucarelli. <a href="https://commons.wikimedia.org/wiki/File:Chimera_di_Arezzo.jpg">Public domain, via Wikimedia Commons</a>.</figcaption></figure>
+
 ---
 
 34-35: "You and your damned honor!"
